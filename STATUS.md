@@ -174,3 +174,13 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   Mystical Archive slots), Zendikar Rising (ZNR, full Collector slot list) — 41 sets.
 - Built on the Mac, 41 set files verified inside the APK (md5 b21b57796434046a1d4d95f6bfca6c17),
   copied to Mac ~/Documents/MTGPackOdds-0.2.13.apk.
+
+## v0.3.0 — ALL 45 SETS EXTRACTED (BUILT Dec 13, 2026 ~1:05 AM; distribution still on hold)
+- Final batch: Doctor Who (WHO), Fallout (PIP), March of the Machine: The Aftermath
+  (MAT, full Epilogue structure with 1-in-N rates), Nauctis: The Sunken Realm (NAU,
+  full Booster Pack + Collector structure from the first-look article, God Pack rates).
+- All 45 Collecting-article sets are now in the app. Data extraction is COMPLETE.
+- Built on the Mac, 45 set files verified inside the APK (md5 5f60f0d49f0d3b9ab6f7871879e94c16),
+  copied to Mac ~/Documents/MTGPackOdds-0.3.0.apk.
+- Remaining roadmap: EV (needs per-set Scryfall pool mapping); APK distribution for
+  v0.2.1+ still awaits Shashank's explicit go-ahead (flagged-transfer hold).
