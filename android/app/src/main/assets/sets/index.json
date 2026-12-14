@@ -1,5 +1,6 @@
 {
  "files": [
+  "acr.json",
   "blb.json",
   "dft.json",
   "dsk.json",
@@ -14,7 +15,9 @@
   "ltr.json",
   "mh3.json",
   "mkm.json",
+  "mom.json",
   "msh.json",
+  "one.json",
   "otj.json",
   "rvr.json",
   "sos.json",

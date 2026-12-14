@@ -135,3 +135,10 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   (LTR, Collector only, incl. the Sol Ring / One Ring slot) — 24 sets.
 - Built on the Mac, 24 set files verified inside the APK (md5 7c48bf1be32dc4b4eff84f9c4a05b5c0),
   copied to Mac ~/Documents/MTGPackOdds-0.2.7.apk.
+
+## v0.2.8 — data batch 9 (BUILT Dec 13, 2026 ~12:35 AM; distribution still on hold)
+- Extracted: Assassin's Creed (ACR, Beyond + Collector), March of the Machine (MOM,
+  structural + finish rates), Phyrexia: All Will Be One (ONE, full Collector tables)
+  — 27 sets.
+- Built on the Mac, 27 set files verified inside the APK (md5 9218701524d6026cac23942398ba0a75),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.8.apk.
