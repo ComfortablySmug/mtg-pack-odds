@@ -162,3 +162,9 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   Commander Legends (CMR, full Collector slot list) — 36 sets.
 - Built on the Mac, 36 set files verified inside the APK (md5 38752b94c24fcdf6158ec7d54c367515),
   copied to Mac ~/Documents/MTGPackOdds-0.2.11.apk.
+
+## v0.2.12 — data batch 13 (BUILT Dec 13, 2026 ~12:55 AM; distribution still on hold)
+- Extracted: Innistrad: Crimson Vow (VOW), Kaldheim (KHM, full Collector breakout),
+  Modern Horizons 2 (MH2, full Set/Draft slot lists) — 39 sets.
+- Built on the Mac, 39 set files verified inside the APK (md5 9cdd8117151b0ef7f85025ca6f95821e),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.12.apk.

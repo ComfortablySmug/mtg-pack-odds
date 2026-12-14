@@ -18,8 +18,10 @@
   "fra.json",
   "hob.json",
   "inr.json",
+  "khm.json",
   "lci.json",
   "ltr.json",
+  "mh2.json",
   "mh3.json",
   "mkm.json",
   "mom.json",
@@ -35,6 +37,7 @@
   "tla.json",
   "tmt.json",
   "trk.json",
+  "vow.json",
   "woe.json"
  ]
 }
