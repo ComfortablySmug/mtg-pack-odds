@@ -100,3 +100,9 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
 - Built on the Mac, 9 set files verified inside the APK (md5 6bc21ac826de02a58ec61893582eb600),
   copied to Mac ~/Documents/MTGPackOdds-0.2.2.apk. GitHub/Drive distribution remains
   paused pending Shashank's go-ahead (see v0.2.1 note).
+
+## v0.2.3 — data batch 4 (BUILT Dec 13, 2026 ~11:55 PM; distribution still on hold)
+- Extracted: Lorwyn Eclipsed (ECL), Secrets of Strixhaven (SOS), Edge of Eternities
+  (EOE) — 12 sets total. SOS set code + release date verified against Scryfall.
+- Built on the Mac, 12 set files verified inside the APK (md5 71c7092ef7d5ef1166a7e9ff4cded618),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.3.apk.

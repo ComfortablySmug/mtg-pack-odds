@@ -1,10 +1,13 @@
 {
  "files": [
+  "ecl.json",
+  "eoe.json",
   "fdn.json",
   "fin.json",
   "fra.json",
   "hob.json",
   "msh.json",
+  "sos.json",
   "spm.json",
   "tla.json",
   "tmt.json",
