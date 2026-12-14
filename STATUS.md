@@ -149,3 +149,10 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   structural; published rates are captured, the rest is honestly marked unpublished.
 - Built on the Mac, 30 set files verified inside the APK (md5 8233e6d93e931aaf1fb19f533d035708),
   copied to Mac ~/Documents/MTGPackOdds-0.2.9.apk.
+
+## v0.2.10 — data batch 11 (BUILT Dec 13, 2026 ~12:45 AM; distribution still on hold)
+- Extracted: Dominaria United (DMU), Double Masters 2022 (2X2), Kamigawa: Neon
+  Dynasty (NEO) — 33 sets. DMU and NEO defer full breakouts to companion product
+  articles; modeled only what the Collecting articles themselves publish.
+- Built on the Mac, 33 set files verified inside the APK (md5 2ef1b53f5ddd40df5aba1d339da86045),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.10.apk.

@@ -1,11 +1,13 @@
 {
  "files": [
+  "2x2.json",
   "acr.json",
   "blb.json",
   "clb.json",
   "cmm.json",
   "dft.json",
   "dmr.json",
+  "dmu.json",
   "dsk.json",
   "ecl.json",
   "eoe.json",
@@ -20,6 +22,7 @@
   "mkm.json",
   "mom.json",
   "msh.json",
+  "neo.json",
   "one.json",
   "otj.json",
   "rvr.json",
