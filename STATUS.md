@@ -106,3 +106,10 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   (EOE) — 12 sets total. SOS set code + release date verified against Scryfall.
 - Built on the Mac, 12 set files verified inside the APK (md5 71c7092ef7d5ef1166a7e9ff4cded618),
   copied to Mac ~/Documents/MTGPackOdds-0.2.3.apk.
+
+## v0.2.4 — data batch 5 (BUILT Dec 13, 2026 ~12:05 AM; distribution still on hold)
+- Extracted: Tarkir: Dragonstorm (TDM), Aetherdrift (DFT), Bloomburrow (BLB) — 15 sets.
+  BLB caveat: its article publishes no MSRPs and no Play Booster slot percentages;
+  Play slots are structural there, Collector fully detailed (noted in the set's notes).
+- Built on the Mac, 15 set files verified inside the APK (md5 03beabb78bb5e9ecea4e7fd5d2c642ef),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.4.apk.

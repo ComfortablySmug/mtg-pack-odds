@@ -1,5 +1,7 @@
 {
  "files": [
+  "blb.json",
+  "dft.json",
   "ecl.json",
   "eoe.json",
   "fdn.json",
@@ -9,6 +11,7 @@
   "msh.json",
   "sos.json",
   "spm.json",
+  "tdm.json",
   "tla.json",
   "tmt.json",
   "trk.json"
