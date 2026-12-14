@@ -1,0 +1,327 @@
+{
+ "articleTitle": "Collecting Magic: The Gathering Foundations",
+ "articleUrl": "https://magic.wizards.com/en/news/feature/collecting-foundations",
+ "notes": [
+  "Percentages are WotC's published figures; they may not sum to 100 due to rounding (WotC's own note).",
+  "Per-card odds = category percentage divided by the number of cards in that category; cards within a category are equally likely.",
+  "Main set (FDN): 80 commons, 100 uncommons, 60 rares, 20 mythic rares, plus 10 common dual lands and 10 character lands.",
+  "Mana foil cards appear only in Foundations Collector Boosters, are only in English, and can appear in Collector Boosters of any language."
+ ],
+ "packs": [
+  {
+   "cardsPerPack": 14,
+   "msrp": null,
+   "packsPerBox": 30,
+   "slots": [
+    {
+     "count": "6-7",
+     "name": "Common cards",
+     "outcomes": [
+      {
+       "label": "Common",
+       "pct": null,
+       "pctText": "remainder",
+       "pool": 80
+      },
+      {
+       "label": "Special Guests card (non-foil, replaces a common)",
+       "pct": 1.5,
+       "pctText": "1.5% of packs",
+       "pool": 10
+      }
+     ]
+    },
+    {
+     "count": 3,
+     "name": "Uncommon cards",
+     "outcomes": [
+      {
+       "label": "Uncommon",
+       "pct": 100.0,
+       "pool": 100
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Rare or mythic rare card",
+     "outcomes": [
+      {
+       "label": "Rare",
+       "pct": 78.0,
+       "pool": 60
+      },
+      {
+       "label": "Mythic rare",
+       "pct": 12.8,
+       "pool": 20
+      },
+      {
+       "label": "Borderless rare",
+       "pct": 7.7,
+       "pool": 43
+      },
+      {
+       "label": "Borderless mythic rare",
+       "pct": 1.5,
+       "pool": 17,
+       "poolLabel": "17 borderless mythic rares (incl. 5 borderless planeswalkers)"
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Non-foil wildcard of any rarity",
+     "outcomes": [
+      {
+       "label": "Common (main set)",
+       "pct": 16.7,
+       "pool": 80
+      },
+      {
+       "label": "Uncommon (main set)",
+       "pct": 58.3,
+       "pool": 100
+      },
+      {
+       "label": "Rare (main set)",
+       "pct": 16.3,
+       "pool": 60
+      },
+      {
+       "label": "Mythic rare (main set)",
+       "pct": 2.6,
+       "pool": 20
+      },
+      {
+       "label": "Borderless rare",
+       "pct": 1.6,
+       "pool": 43
+      },
+      {
+       "label": "Borderless mythic rare",
+       "pct": 0.3,
+       "pool": 17
+      },
+      {
+       "label": "Borderless common",
+       "pct": 1.8,
+       "pool": 2
+      },
+      {
+       "label": "Borderless uncommon",
+       "pct": 2.4,
+       "pool": 8
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Traditional foil wildcard of any rarity",
+     "note": "WotC: this slot holds the same range of main set cards as the non-foil wildcard slot; percentages are not published separately for the foil slot.",
+     "outcomes": [
+      {
+       "label": "Any main set card (traditional foil)",
+       "pct": null,
+       "pctText": "not published",
+       "pool": null,
+       "poolLabel": "commons, uncommons, rares, mythic rares and borderless versions, as in the non-foil wildcard slot"
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Land card",
+     "note": "In 20% of boosters, this land is traditional foil.",
+     "outcomes": [
+      {
+       "label": "Character land",
+       "pct": 25.0,
+       "pool": 10
+      },
+      {
+       "label": "Common dual land",
+       "pct": 50.0,
+       "pool": 10
+      },
+      {
+       "label": "Regular frame basic land",
+       "pct": 25.0,
+       "pool": 10
+      }
+     ]
+    }
+   ],
+   "type": "Play Booster"
+  },
+  {
+   "cardsPerPack": 15,
+   "msrp": null,
+   "packsPerBox": 12,
+   "slots": [
+    {
+     "count": 5,
+     "name": "Traditional foil common cards",
+     "outcomes": [
+      {
+       "label": "Common (traditional foil)",
+       "pct": 87.0,
+       "pool": 80
+      },
+      {
+       "label": "Common dual land (traditional foil)",
+       "pct": 10.9,
+       "pool": 10
+      },
+      {
+       "label": "Borderless common (traditional foil)",
+       "pct": 2.1,
+       "pool": 2
+      }
+     ]
+    },
+    {
+     "count": 4,
+     "name": "Traditional foil uncommon cards",
+     "outcomes": [
+      {
+       "label": "Uncommon (traditional foil)",
+       "pct": null,
+       "pctText": "remainder",
+       "pool": 100
+      },
+      {
+       "label": "Borderless uncommon (traditional foil)",
+       "pct": 7.3,
+       "pool": 8
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Traditional foil character land",
+     "outcomes": [
+      {
+       "label": "Character land (traditional foil)",
+       "pct": 100.0,
+       "pool": 10
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "name": "Traditional foil regular frame rare or mythic rare cards",
+     "outcomes": [
+      {
+       "label": "Rare (traditional foil)",
+       "pct": 85.7,
+       "pool": 60
+      },
+      {
+       "label": "Mythic rare (traditional foil)",
+       "pct": 14.3,
+       "pool": 20
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "name": "Non-foil borderless or extended-art rare or mythic rare cards",
+     "outcomes": [
+      {
+       "label": "Borderless rare (non-foil)",
+       "pct": 46.2,
+       "pool": 43
+      },
+      {
+       "label": "Borderless mythic rare (non-foil)",
+       "pct": 9.2,
+       "pool": 17,
+       "poolLabel": "17 borderless mythic rares (incl. 5 borderless planeswalkers)"
+      },
+      {
+       "label": "Extended-art rare (non-foil)",
+       "pct": 39.8,
+       "pool": 37
+      },
+      {
+       "label": "Extended-art mythic rare (non-foil)",
+       "pct": 4.8,
+       "pool": 9
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Traditional foil borderless or extended-art card, mana foil, Japan Showcase, Special Guests, or fracture foil",
+     "outcomes": [
+      {
+       "label": "Borderless rare (traditional foil)",
+       "pct": 34.5,
+       "pool": 43
+      },
+      {
+       "label": "Borderless mythic rare (traditional foil)",
+       "pct": 6.8,
+       "pool": 17,
+       "poolLabel": "17 borderless mythic rares (incl. 5 borderless planeswalkers)"
+      },
+      {
+       "label": "Extended-art rare (traditional foil)",
+       "pct": 29.6,
+       "pool": 37
+      },
+      {
+       "label": "Extended-art mythic rare (traditional foil)",
+       "pct": 3.6,
+       "pool": 9
+      },
+      {
+       "label": "Mana foil rare",
+       "note": "Mana foil = the borderless card overlaid with the five mana symbols. Expected ~1.2 per Collector Booster box across the mana foil outcomes.",
+       "pct": 8.4,
+       "pool": 43
+      },
+      {
+       "label": "Mana foil mythic rare",
+       "note": "Includes 5 planeswalkers.",
+       "pct": 1.6,
+       "pool": 17
+      },
+      {
+       "label": "Special Guests card (traditional foil)",
+       "pct": 5.5,
+       "pool": 10
+      },
+      {
+       "label": "Japan Showcase mythic rare (traditional foil)",
+       "note": "In Japanese Collector Boosters always Japanese text; in other languages, English two thirds of the time and Japanese one third.",
+       "pct": 9.0,
+       "pool": 10
+      },
+      {
+       "label": "Japan Showcase mythic rare (fracture foil)",
+       "pct": 1.0,
+       "pool": 10
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Traditional foil double-sided token",
+     "outcomes": [
+      {
+       "label": "Double-sided token (traditional foil)",
+       "pct": 100.0,
+       "pool": null
+      }
+     ]
+    }
+   ],
+   "type": "Collector Booster"
+  }
+ ],
+ "releaseDate": "2024-11-15",
+ "setCode": "FDN",
+ "setName": "Magic: The Gathering Foundations"
+}

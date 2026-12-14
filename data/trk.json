@@ -1,0 +1,768 @@
+{
+ "articleTitle": "Collecting Magic: The Gathering | Star Trek",
+ "articleUrl": "https://magic.wizards.com/en/news/feature/collecting-star-trek",
+ "notes": [
+  "Percentages are WotC's published figures; they may not sum to 100 due to rounding (WotC's own note).",
+  "Per-card odds = category percentage divided by the number of cards in that category; cards within a category are equally likely.",
+  "Main set (TRK): 81 commons, 110 uncommons, 80 rares, 25 mythic rares, plus 10 common dual lands and 10 default frame basic lands."
+ ],
+ "packs": [
+  {
+   "cardsPerPack": 14,
+   "msrp": 6.99,
+   "packsPerBox": 30,
+   "slots": [
+    {
+     "count": "6-7",
+     "name": "Common cards",
+     "outcomes": [
+      {
+       "label": "Common",
+       "pct": null,
+       "pctText": "remainder",
+       "pool": 81
+      },
+      {
+       "label": "Common Klingon frame card",
+       "pct": 2.9,
+       "pool": 1
+      },
+      {
+       "label": "Stardates card (replaces a common)",
+       "pct": null,
+       "pctText": "1 in 25 packs",
+       "pool": 30,
+       "poolLabel": "30 Stardates (SDS) cards"
+      }
+     ]
+    },
+    {
+     "count": 3,
+     "name": "Uncommon cards",
+     "outcomes": [
+      {
+       "label": "Uncommon",
+       "pct": null,
+       "pctText": "remainder",
+       "pool": 110
+      },
+      {
+       "label": "Uncommon scene card",
+       "pct": 7.7,
+       "pool": 10
+      },
+      {
+       "label": "Uncommon LCARS frame card",
+       "pct": 4.6,
+       "pool": 7
+      },
+      {
+       "label": "Uncommon classic Enterprise card",
+       "pct": 4.6,
+       "pool": 5
+      },
+      {
+       "label": "Uncommon Klingon frame card",
+       "pct": 5.0,
+       "pool": 6
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Wildcard of any rarity",
+     "outcomes": [
+      {
+       "label": "Common (main set)",
+       "pct": 20.8,
+       "pool": 81
+      },
+      {
+       "label": "Uncommon (main set)",
+       "pct": 54.1,
+       "pool": 110
+      },
+      {
+       "label": "Rare (main set)",
+       "pct": 16.7,
+       "pool": 80
+      },
+      {
+       "label": "Mythic rare (main set)",
+       "pct": 2.6,
+       "pool": 25
+      },
+      {
+       "label": "Common Klingon frame card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 1
+      },
+      {
+       "label": "Uncommon Klingon frame card",
+       "pct": 1.0,
+       "pool": 6
+      },
+      {
+       "label": "Rare Klingon frame card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 3
+      },
+      {
+       "label": "Uncommon TRK scene card",
+       "pct": 1.5,
+       "pool": 10
+      },
+      {
+       "label": "Rare TRK scene card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 8
+      },
+      {
+       "label": "Mythic rare TRK scene card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 7
+      },
+      {
+       "label": "Uncommon LCARS frame card",
+       "pct": 1.0,
+       "pool": 7
+      },
+      {
+       "label": "Rare LCARS frame card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 14
+      },
+      {
+       "label": "Mythic rare LCARS frame card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 8
+      },
+      {
+       "label": "Rare classic Enterprise card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "Mythic rare classic Enterprise card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "Rare borderless land card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "Mythic rare borderless land card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "LCARS shock land",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 10
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Rare or mythic rare card",
+     "outcomes": [
+      {
+       "label": "Rare (main set)",
+       "pct": 80.1,
+       "pool": 80
+      },
+      {
+       "label": "Mythic rare (main set)",
+       "pct": 12.4,
+       "pool": 25
+      },
+      {
+       "label": "Rare Klingon frame card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 3
+      },
+      {
+       "label": "Rare TRK scene card",
+       "pct": 1.0,
+       "pool": 8
+      },
+      {
+       "label": "Mythic rare TRK scene card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 7
+      },
+      {
+       "label": "Rare LCARS frame card",
+       "pct": 1.8,
+       "pool": 14
+      },
+      {
+       "label": "Mythic rare LCARS frame card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 8
+      },
+      {
+       "label": "Rare classic Enterprise card",
+       "pct": 1.5,
+       "pool": null
+      },
+      {
+       "label": "Mythic rare classic Enterprise card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "Rare borderless land card",
+       "pct": 1.0,
+       "pool": null
+      },
+      {
+       "label": "Mythic rare borderless land card",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "LCARS shock land",
+       "pct": 1.4,
+       "pool": 10
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Traditional foil card of any rarity",
+     "outcomes": [
+      {
+       "label": "Common (main set, traditional foil)",
+       "pct": 51.2,
+       "pool": 81
+      },
+      {
+       "label": "Uncommon (main set, traditional foil)",
+       "pct": 34.7,
+       "pool": 110
+      },
+      {
+       "label": "Rare (main set, traditional foil)",
+       "pct": 6.3,
+       "pool": 80
+      },
+      {
+       "label": "Mythic rare (main set, traditional foil)",
+       "pct": 1.0,
+       "pool": 25
+      },
+      {
+       "label": "Common Klingon frame card (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 1
+      },
+      {
+       "label": "Uncommon Klingon frame card (traditional foil)",
+       "pct": 1.0,
+       "pool": 6
+      },
+      {
+       "label": "Rare Klingon frame card (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 3
+      },
+      {
+       "label": "Uncommon TRK scene card (traditional foil)",
+       "pct": 1.6,
+       "pool": 10
+      },
+      {
+       "label": "Rare TRK scene card (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 8
+      },
+      {
+       "label": "Mythic rare TRK scene card (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 7
+      },
+      {
+       "label": "Uncommon LCARS frame card (traditional foil)",
+       "pct": 1.1,
+       "pool": 7
+      },
+      {
+       "label": "Rare LCARS frame card (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 14
+      },
+      {
+       "label": "Mythic rare LCARS frame card (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 8
+      },
+      {
+       "label": "Rare classic Enterprise card (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "Mythic rare classic Enterprise card (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "Rare borderless land card (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "Mythic rare borderless land card (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "LCARS shock land (traditional foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": 10
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Land card",
+     "outcomes": [
+      {
+       "label": "Common dual land (non-foil)",
+       "pct": 40.0,
+       "pool": 10
+      },
+      {
+       "label": "Common dual land (traditional foil)",
+       "pct": 10.0,
+       "pool": 10
+      },
+      {
+       "label": "Default frame basic land (non-foil)",
+       "pct": 26.7,
+       "pool": 10
+      },
+      {
+       "label": "Default frame basic land (traditional foil)",
+       "pct": 6.7,
+       "pool": 10
+      },
+      {
+       "label": "Holodeck basic land (non-foil)",
+       "pct": 6.7,
+       "pool": null
+      },
+      {
+       "label": "Holodeck basic land (traditional foil)",
+       "pct": 1.7,
+       "pool": null
+      },
+      {
+       "label": "Away team basic land (non-foil)",
+       "pct": 6.7,
+       "pool": null
+      },
+      {
+       "label": "Away team basic land (traditional foil)",
+       "pct": 1.7,
+       "pool": null
+      }
+     ]
+    }
+   ],
+   "type": "Play Booster"
+  },
+  {
+   "cardsPerPack": 15,
+   "msrp": 37.99,
+   "packsPerBox": 12,
+   "slots": [
+    {
+     "count": 5,
+     "name": "Traditional foil common cards",
+     "outcomes": [
+      {
+       "label": "Common (traditional foil)",
+       "pct": 89.0,
+       "pool": 81
+      },
+      {
+       "label": "Common dual land (traditional foil)",
+       "pct": 11.0,
+       "pool": 10
+      }
+     ]
+    },
+    {
+     "count": 3,
+     "name": "Traditional foil uncommon cards",
+     "outcomes": [
+      {
+       "label": "Uncommon (traditional foil)",
+       "pct": 100.0,
+       "pool": 110
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Foil common or uncommon Booster Fun card",
+     "outcomes": [
+      {
+       "label": "Common Klingon frame card (traditional foil)",
+       "pct": 2.7,
+       "pool": 1
+      },
+      {
+       "label": "Uncommon Klingon frame card (traditional foil)",
+       "pct": 16.1,
+       "pool": 6
+      },
+      {
+       "label": "Common Klingon script card (traditional foil)",
+       "pct": 1.4,
+       "pool": 1
+      },
+      {
+       "label": "Uncommon Klingon script card (traditional foil)",
+       "pct": 8.1,
+       "pool": 6
+      },
+      {
+       "label": "Uncommon scene card (traditional foil)",
+       "pct": 26.9,
+       "pool": 10
+      },
+      {
+       "label": "Uncommon LCARS frame card (traditional foil)",
+       "pct": 18.9,
+       "pool": 7
+      },
+      {
+       "label": "Uncommon classic Enterprise card (traditional foil)",
+       "pct": 13.5,
+       "pool": 5
+      },
+      {
+       "label": "Uncommon LCARS frame card (surge foil)",
+       "pct": 7.3,
+       "pool": 7
+      },
+      {
+       "label": "Uncommon classic Enterprise card (surge foil)",
+       "pct": 5.2,
+       "pool": 5
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Traditional foil basic land",
+     "outcomes": [
+      {
+       "label": "Away team basic land (traditional foil)",
+       "pct": 33.3,
+       "pool": null
+      },
+      {
+       "label": "Away team basic land (surge foil)",
+       "pct": 33.3,
+       "pool": null
+      },
+      {
+       "label": "Holodeck basic land (traditional foil)",
+       "pct": 33.3,
+       "pool": null
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Traditional foil rare or mythic rare card (main set)",
+     "outcomes": [
+      {
+       "label": "Rare (traditional foil)",
+       "pct": 86.5,
+       "pool": 80
+      },
+      {
+       "label": "Mythic rare (traditional foil)",
+       "pct": 13.5,
+       "pool": 25
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Non-foil rare or mythic rare Commander Booster Fun card",
+     "outcomes": [
+      {
+       "label": "Rare extended-art Commander card (non-foil)",
+       "pct": 93.1,
+       "pool": 197,
+       "poolLabel": "197 rare extended-art cards (145 new-to-Magic + 52 reprints)"
+      },
+      {
+       "label": "Mythic rare extended-art reprint (non-foil)",
+       "pct": 2.1,
+       "pool": 9
+      },
+      {
+       "label": "Mythic rare borderless commander (non-foil)",
+       "pct": 1.0,
+       "pool": 4
+      },
+      {
+       "label": "Rare borderless new-to-Magic Commander card (non-foil)",
+       "pct": 2.8,
+       "pool": null
+      },
+      {
+       "label": "Mythic rare borderless new-to-Magic Commander card (non-foil)",
+       "pct": 1.0,
+       "pool": null
+      }
+     ]
+    },
+    {
+     "count": 2,
+     "name": "Rare or mythic rare Booster Fun cards",
+     "outcomes": [
+      {
+       "label": "Rare Klingon frame card (non-foil)",
+       "pct": 1.9,
+       "pool": 3
+      },
+      {
+       "label": "Rare TRK scene card (non-foil)",
+       "pct": 4.2,
+       "pool": 8
+      },
+      {
+       "label": "Mythic rare TRK scene card (non-foil)",
+       "pct": 1.7,
+       "pool": 7
+      },
+      {
+       "label": "Rare TRC Scene Box card (non-foil)",
+       "pct": 4.6,
+       "pool": null
+      },
+      {
+       "label": "Rare LCARS frame card (non-foil)",
+       "pct": 10.4,
+       "pool": 14
+      },
+      {
+       "label": "Mythic rare LCARS frame card (non-foil)",
+       "pct": 2.3,
+       "pool": 8
+      },
+      {
+       "label": "LCARS shock land (non-foil)",
+       "pct": 7.7,
+       "pool": 10
+      },
+      {
+       "label": "Rare borderless land (non-foil)",
+       "pct": 3.5,
+       "pool": null
+      },
+      {
+       "label": "Mythic rare borderless land (non-foil)",
+       "pct": null,
+       "pctText": "<1%",
+       "pool": null
+      },
+      {
+       "label": "Rare classic Enterprise card (non-foil)",
+       "pct": 8.5,
+       "pool": null
+      },
+      {
+       "label": "Mythic rare classic Enterprise card (non-foil)",
+       "pct": 2.1,
+       "pool": null
+      },
+      {
+       "label": "Rare extended-art TRK card (non-foil)",
+       "pct": 21.5,
+       "pool": null
+      },
+      {
+       "label": "Mythic rare extended-art TRK card (non-foil)",
+       "pct": 3.1,
+       "pool": null
+      },
+      {
+       "label": "Stardates card (non-foil)",
+       "pct": 23.1,
+       "pool": 30,
+       "poolLabel": "30 Stardates (SDS) cards"
+      },
+      {
+       "label": "Stardates card (traditional foil)",
+       "pct": 5.0,
+       "pool": 30,
+       "poolLabel": "30 Stardates (SDS) cards"
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Foil rare or mythic rare Booster Fun card",
+     "outcomes": [
+      {
+       "label": "Rare Klingon frame card (traditional foil)",
+       "pct": 2.2,
+       "pool": 3
+      },
+      {
+       "label": "Rare Klingon script card (traditional foil)",
+       "pct": 2.7,
+       "pool": 3
+      },
+      {
+       "label": "Rare TRK scene card (traditional foil)",
+       "pct": 4.9,
+       "pool": 8
+      },
+      {
+       "label": "Mythic rare TRK scene card (traditional foil)",
+       "pct": 2.0,
+       "pool": 7
+      },
+      {
+       "label": "Rare LCARS frame card (traditional foil)",
+       "pct": 12.0,
+       "pool": 14
+      },
+      {
+       "label": "Mythic rare LCARS frame card (traditional foil)",
+       "pct": 2.7,
+       "pool": 8
+      },
+      {
+       "label": "LCARS shock land (traditional foil)",
+       "pct": 8.9,
+       "pool": 10
+      },
+      {
+       "label": "Rare LCARS frame card (surge foil)",
+       "pct": 3.2,
+       "pool": 14
+      },
+      {
+       "label": "Mythic rare LCARS frame card (surge foil)",
+       "pct": 1.0,
+       "pool": 8
+      },
+      {
+       "label": "LCARS shock land (surge foil)",
+       "pct": 4.6,
+       "pool": 10
+      },
+      {
+       "label": "Rare classic Enterprise card (traditional foil)",
+       "pct": 9.8,
+       "pool": null
+      },
+      {
+       "label": "Mythic rare classic Enterprise card (traditional foil)",
+       "pct": 2.4,
+       "pool": null
+      },
+      {
+       "label": "Rare classic Enterprise card (surge foil)",
+       "pct": 3.0,
+       "pool": null
+      },
+      {
+       "label": "Mythic rare classic Enterprise card (surge foil)",
+       "pct": 1.0,
+       "pool": null
+      },
+      {
+       "label": "Rare extended-art TRK card (traditional foil)",
+       "pct": 24.9,
+       "pool": null
+      },
+      {
+       "label": "Mythic rare extended-art TRK card (traditional foil)",
+       "pct": 3.6,
+       "pool": null
+      },
+      {
+       "label": "Rare borderless new-to-Magic Commander card (traditional foil)",
+       "pct": 5.3,
+       "pool": null
+      },
+      {
+       "label": "Mythic rare borderless new-to-Magic Commander card (traditional foil)",
+       "pct": 1.8,
+       "pool": null
+      },
+      {
+       "label": "Signed headliner card",
+       "note": "7 different signed headliner cards; fewer than 250 copies of each exist. Always in English.",
+       "pct": null,
+       "pctText": "extremely low quantity",
+       "pool": 7
+      }
+     ]
+    },
+    {
+     "count": 1,
+     "name": "Art card or traditional foil double-sided token",
+     "outcomes": [
+      {
+       "label": "Art card",
+       "note": "1 in 7 art cards is gold-stamped with an artist signature or the Planeswalker symbol.",
+       "pct": 35.0,
+       "pool": null
+      },
+      {
+       "label": "Traditional foil double-sided token",
+       "pct": 65.0,
+       "pool": null
+      }
+     ]
+    }
+   ],
+   "type": "Collector Booster"
+  }
+ ],
+ "releaseDate": "2026-11-13",
+ "setCode": "TRK",
+ "setName": "Magic: The Gathering | Star Trek"
+}

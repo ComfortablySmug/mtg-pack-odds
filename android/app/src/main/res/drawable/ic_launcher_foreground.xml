@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple barcode glyph as the adaptive-icon foreground. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="24" android:translateY="29">
+        <path android:fillColor="#FFFFFF" android:pathData="M0,0h6v50h-6z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M10,0h3v50h-3z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M17,0h8v50h-8z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M29,0h3v50h-3z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M36,0h6v50h-6z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M46,0h3v50h-3z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M53,0h7v50h-7z" />
+    </group>
+</vector>
