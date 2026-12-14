@@ -168,3 +168,9 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   Modern Horizons 2 (MH2, full Set/Draft slot lists) — 39 sets.
 - Built on the Mac, 39 set files verified inside the APK (md5 9cdd8117151b0ef7f85025ca6f95821e),
   copied to Mac ~/Documents/MTGPackOdds-0.2.12.apk.
+
+## v0.2.13 — data batch 14 (BUILT Dec 13, 2026 ~1:00 AM; distribution still on hold)
+- Extracted: Strixhaven: School of Mages (STX, full Collector slot list incl. the
+  Mystical Archive slots), Zendikar Rising (ZNR, full Collector slot list) — 41 sets.
+- Built on the Mac, 41 set files verified inside the APK (md5 b21b57796434046a1d4d95f6bfca6c17),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.13.apk.

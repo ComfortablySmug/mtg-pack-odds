@@ -33,11 +33,13 @@
   "snc.json",
   "sos.json",
   "spm.json",
+  "stx.json",
   "tdm.json",
   "tla.json",
   "tmt.json",
   "trk.json",
   "vow.json",
-  "woe.json"
+  "woe.json",
+  "znr.json"
  ]
 }
