@@ -55,10 +55,17 @@ private sealed interface Screen {
         val outcomeLabel: String
     ) : Screen
     data class Tracker(val setCode: String?, val packType: String?) : Screen
+    data class BreakWatch(val setCode: String?, val packType: String?) : Screen
 }
 
 @Composable
-fun PackOddsApp() {
+fun PackOddsApp(
+    glassesVm: com.mtgpackodds.glasses.GlassesViewModel,
+    onEnsureGlassesReady: () -> Unit,
+    onRegisterGlasses: () -> Unit,
+    onUnregisterGlasses: () -> Unit,
+    onRequestDatPermission: ((Boolean) -> Unit) -> Unit
+) {
     val context = LocalContext.current
     var sets by remember { mutableStateOf<List<OddsSet>>(emptyList()) }
     var screen by remember { mutableStateOf<Screen>(Screen.SetList) }
@@ -73,7 +80,8 @@ fun PackOddsApp() {
         is Screen.SetList -> SetListScreen(
             sets = sets,
             onOpenSet = { screen = Screen.SetDetail(it.setCode) },
-            onOpenTracker = { screen = Screen.Tracker(null, null) }
+            onOpenTracker = { screen = Screen.Tracker(null, null) },
+            onOpenBreakWatch = { screen = Screen.BreakWatch(null, null) }
         )
         is Screen.SetDetail -> {
             val set = setByCode(s.setCode)
@@ -116,6 +124,20 @@ fun PackOddsApp() {
             initialPackType = s.packType,
             onBack = {
                 screen = if (s.setCode != null) Screen.SetDetail(s.setCode) else Screen.SetList
+            },
+            onOpenBreakWatch = { sc, pt -> screen = Screen.BreakWatch(sc, pt) }
+        )
+        is Screen.BreakWatch -> BreakWatchScreen(
+            sets = sets,
+            glassesVm = glassesVm,
+            onEnsureGlassesReady = onEnsureGlassesReady,
+            onRegisterGlasses = onRegisterGlasses,
+            onUnregisterGlasses = onUnregisterGlasses,
+            onRequestDatPermission = onRequestDatPermission,
+            initialSetCode = s.setCode,
+            initialPackType = s.packType,
+            onBack = {
+                screen = if (s.setCode != null) Screen.Tracker(s.setCode, s.packType) else Screen.SetList
             }
         )
     }
@@ -146,7 +168,12 @@ private fun Header(title: String, subtitle: String?, onBack: (() -> Unit)?) {
 }
 
 @Composable
-private fun SetListScreen(sets: List<OddsSet>, onOpenSet: (OddsSet) -> Unit, onOpenTracker: () -> Unit) {
+private fun SetListScreen(
+    sets: List<OddsSet>,
+    onOpenSet: (OddsSet) -> Unit,
+    onOpenTracker: () -> Unit,
+    onOpenBreakWatch: () -> Unit
+) {
     var query by remember { mutableStateOf("") }
     val filtered = remember(sets, query) {
         if (query.isBlank()) sets
@@ -170,6 +197,13 @@ private fun SetListScreen(sets: List<OddsSet>, onOpenSet: (OddsSet) -> Unit, onO
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp)
         ) {
             Text("Live Box Tracker — odds that update as a box is opened")
+        }
+        Spacer(Modifier.height(8.dp))
+        OutlinedButton(
+            onClick = onOpenBreakWatch,
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp)
+        ) {
+            Text("Break Watch — camera + glasses call the odds as hits land")
         }
         Spacer(Modifier.height(8.dp))
         if (sets.isEmpty()) {
@@ -439,62 +473,15 @@ private fun OutcomeDetailScreen(
 }
 
 // ------------------------- Live Box Tracker -------------------------
-
-private data class TrackerState(
-    val setCode: String,
-    val packType: String,
-    val opened: Int,
-    val hits: Map<String, Int>
-)
-
-private fun trackerFile(context: Context): File = File(context.filesDir, "tracker.json")
-
-private fun loadTracker(context: Context): TrackerState? {
-    return try {
-        val f = trackerFile(context)
-        if (!f.exists()) return null
-        val o = JSONObject(f.readText())
-        val hits = mutableMapOf<String, Int>()
-        val h = o.optJSONObject("hits")
-        if (h != null) {
-            val keys = h.keys()
-            while (keys.hasNext()) {
-                val k = keys.next()
-                hits[k] = h.optInt(k)
-            }
-        }
-        TrackerState(
-            setCode = o.optString("setCode", ""),
-            packType = o.optString("packType", ""),
-            opened = o.optInt("opened", 0),
-            hits = hits
-        )
-    } catch (e: Exception) {
-        null
-    }
-}
-
-private fun saveTracker(context: Context, state: TrackerState) {
-    try {
-        val hits = JSONObject()
-        for ((k, v) in state.hits) hits.put(k, v)
-        val o = JSONObject()
-        o.put("setCode", state.setCode)
-        o.put("packType", state.packType)
-        o.put("opened", state.opened)
-        o.put("hits", hits)
-        trackerFile(context).writeText(o.toString())
-    } catch (e: Exception) {
-        // Non-fatal: tracker still works in memory.
-    }
-}
+// State + persistence live in TrackerStore.kt, shared with Break Watch.
 
 @Composable
 private fun TrackerScreen(
     sets: List<OddsSet>,
     initialSetCode: String?,
     initialPackType: String?,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    onOpenBreakWatch: (String?, String?) -> Unit
 ) {
     val context = LocalContext.current
     var setCode by remember { mutableStateOf(initialSetCode ?: sets.firstOrNull()?.setCode ?: "") }
@@ -598,6 +585,13 @@ private fun TrackerScreen(
                             }) { Icon(Icons.Filled.Add, contentDescription = "One more pack opened") }
                         }
                     }
+                }
+                Spacer(Modifier.height(6.dp))
+                Button(
+                    onClick = { onOpenBreakWatch(set?.setCode, pack?.type) },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text("Watch this break — camera + glasses log the hits")
                 }
                 Spacer(Modifier.height(6.dp))
                 Text(

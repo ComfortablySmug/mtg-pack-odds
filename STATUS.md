@@ -58,3 +58,28 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   Release v0.1.0: https://github.com/ComfortablySmug/mtg-pack-odds/releases/tag/v0.1.0
   Drive: MTGPackOdds-0.1.0.apk in the MTG folder. Mac: ~/Documents/MTGPackOdds-0.1.0.apk.
 - NOT installed or device-tested yet.
+
+## v0.2.0 — BREAK WATCH, BUILT & PUBLISHED Dec 13, 2026 ~11:35 PM
+- Shashank's ask (Dec 13, 11:14 PM): glasses + phone camera watching a break live,
+  odds for hits as they land.
+- Ported from MTG Master Scanner (package-renamed): glasses/DatSdk.kt (callback scheme
+  now "mtgpackodds"), GlassesViewModel, GlassesCameraSource, GlassesTts, PhotoDecode,
+  CardOcr.kt, ScryfallApi.kt (extended with frame_effects / border_color / lang /
+  full_art for classification). Deps added: CameraX 1.3.4, ML Kit text-recognition,
+  exifinterface, mwdat-core/camera 1.1.0 (+ mockdevice debug). Manifest: CAMERA,
+  BLUETOOTH(_CONNECT), DAT meta-data placeholders, mtgpackodds callback scheme.
+- BreakWatch.kt: set/pack chips + shared tracker state (TrackerStore.kt, extracted from
+  App.kt; Tracker and Break Watch read/write the same tracker.json). Capture -> OCR ->
+  Scryfall exact/fuzzy resolve (family set codes FRA->FRC, TRK->TRC/SDS, +SPG) ->
+  classify() ranks tracker categories from treatment signals (shatteredglass->fracture,
+  ja lang->Japan Showcase, spg->Special Guests, showcase, borderless + mana-foil
+  ambiguity, extendedart; rarity fallback; finish siblings always offered since a photo
+  can't prove foil) -> one-tap confirm -> hit logged -> speakDue() speaks top-3 due
+  categories' next-pack % via TTS. Phone: CameraX preview + manual capture + auto-watch
+  (~6s). Glasses: register/start/capture via DAT (snapshot limit ~10/min, noted in UI).
+  Manual name lookup fallback included.
+- One compile fix during build: fully-qualified AutoMirrored ArrowBack -> import.
+- APK: 91,098,108 bytes, md5 1a0da49c177c8b71b51fd6e12d7e9a12. GitHub release v0.2.0,
+  Drive (MTG folder), Mac ~/Documents/MTGPackOdds-0.2.0.apk. Installs over v0.1.0.
+- NOT device-tested: glasses registration for THIS app (new callback scheme) happens in
+  the Meta AI app on first Connect; OCR accuracy on stream frames is the open question.
