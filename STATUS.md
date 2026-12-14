@@ -184,3 +184,9 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   copied to Mac ~/Documents/MTGPackOdds-0.3.0.apk.
 - Remaining roadmap: EV (needs per-set Scryfall pool mapping); APK distribution for
   v0.2.1+ still awaits Shashank's explicit go-ahead (flagged-transfer hold).
+
+## v0.3.0 DISTRIBUTED (Dec 13, 2026 ~11:40 PM, on Shashank's explicit go-ahead)
+- APK pulled from the Mac in 2 MB chunks; reassembled md5 matches the build output
+  exactly (5f60f0d49f0d3b9ab6f7871879e94c16, 91,170,712 bytes).
+- GitHub release v0.3.0: https://github.com/ComfortablySmug/mtg-pack-odds/releases/tag/v0.3.0
+- Drive (MTG folder): file 1xNQeq6e4A-gJdNJLk_xK88m5QOYjvx-I. Distribution hold LIFTED.
