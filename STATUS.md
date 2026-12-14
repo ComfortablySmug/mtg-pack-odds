@@ -142,3 +142,10 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   — 27 sets.
 - Built on the Mac, 27 set files verified inside the APK (md5 9218701524d6026cac23942398ba0a75),
   copied to Mac ~/Documents/MTGPackOdds-0.2.8.apk.
+
+## v0.2.9 — data batch 10 (BUILT Dec 13, 2026 ~12:40 AM; distribution still on hold)
+- Extracted: Commander Masters (CMM), Commander Legends: Battle for Baldur's Gate
+  (CLB), Dominaria Remastered (DMR) — 30 sets. These three articles are mostly
+  structural; published rates are captured, the rest is honestly marked unpublished.
+- Built on the Mac, 30 set files verified inside the APK (md5 8233e6d93e931aaf1fb19f533d035708),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.9.apk.

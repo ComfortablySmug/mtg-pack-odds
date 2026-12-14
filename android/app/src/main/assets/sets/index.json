@@ -2,7 +2,10 @@
  "files": [
   "acr.json",
   "blb.json",
+  "clb.json",
+  "cmm.json",
   "dft.json",
+  "dmr.json",
   "dsk.json",
   "ecl.json",
   "eoe.json",
