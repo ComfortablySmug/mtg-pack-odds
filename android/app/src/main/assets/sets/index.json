@@ -2,6 +2,9 @@
  "files": [
   "fdn.json",
   "fra.json",
+  "hob.json",
+  "msh.json",
+  "tmt.json",
   "trk.json"
  ]
 }

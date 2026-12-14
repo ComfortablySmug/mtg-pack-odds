@@ -83,3 +83,13 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   Drive (MTG folder), Mac ~/Documents/MTGPackOdds-0.2.0.apk. Installs over v0.1.0.
 - NOT device-tested: glasses registration for THIS app (new callback scheme) happens in
   the Meta AI app on first Connect; OCR accuracy on stream frames is the open question.
+
+## v0.2.1 — data batch 2 (BUILT Dec 13, 2026 ~11:40 PM; distribution on hold)
+- Extracted: The Hobbit (HOB), Teenage Mutant Ninja Turtles (TMT), Marvel Super Heroes
+  (MSH) — 6 sets total now. TMNT note: the article's Play uncommon slot says "51 commons"
+  (apparent typo); Collector section + Scryfall agree on 55 uncommons, used 55.
+- APK built on the Mac (91,104,490 bytes, md5 92ec18fc6d3ec43b14002d1c71e3d1db, all 6 set
+  files verified inside) and copied to Mac ~/Documents/MTGPackOdds-0.2.1.apk.
+- HOLD: the sandbox-side APK retrieval tripped an execution-risk check on the transfer
+  result, so the GitHub release + Drive upload of v0.2.1 are paused pending Shashank's
+  go-ahead. The Mac Documents copy came straight from the Mac build output.
