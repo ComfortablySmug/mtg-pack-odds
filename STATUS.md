@@ -121,3 +121,10 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   published combined and are halved per card with a note.
 - Built on the Mac, 18 set files verified inside the APK (md5 18e6838202f4b2be3a5cf656ffffb1ed),
   copied to Mac ~/Documents/MTGPackOdds-0.2.5.apk.
+
+## v0.2.6 — data batch 7 (BUILT Dec 13, 2026 ~12:25 AM; distribution still on hold)
+- Extracted: Outlaws of Thunder Junction (OTJ), Innistrad Remastered (INR), Ravnica
+  Remastered (RVR) — 21 sets. RVR uses Draft Boosters (36/box) with the mana slot;
+  INR/OTJ publish several odds only as combined cross-slot chances, kept as notes.
+- Built on the Mac, 21 set files verified inside the APK (md5 250d610d3eccbaedf15eb95f78f742f4),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.6.apk.
