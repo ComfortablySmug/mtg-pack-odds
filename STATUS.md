@@ -113,3 +113,11 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   Play slots are structural there, Collector fully detailed (noted in the set's notes).
 - Built on the Mac, 15 set files verified inside the APK (md5 03beabb78bb5e9ecea4e7fd5d2c642ef),
   copied to Mac ~/Documents/MTGPackOdds-0.2.4.apk.
+
+## v0.2.5 — data batch 6 (BUILT Dec 13, 2026 ~12:15 AM; distribution still on hold)
+- Extracted: Duskmourn (DSK), Murders at Karlov Manor (MKM), Modern Horizons 3 (MH3)
+  — 18 sets. MH3/MKM articles are prose-heavy: combined-category percentages are kept
+  combined with pool labels rather than split; MH3's two-card slot percentages were
+  published combined and are halved per card with a note.
+- Built on the Mac, 18 set files verified inside the APK (md5 18e6838202f4b2be3a5cf656ffffb1ed),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.5.apk.
