@@ -93,3 +93,10 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
 - HOLD: the sandbox-side APK retrieval tripped an execution-risk check on the transfer
   result, so the GitHub release + Drive upload of v0.2.1 are paused pending Shashank's
   go-ahead. The Mac Documents copy came straight from the Mac build output.
+
+## v0.2.2 — data batch 3 (BUILT Dec 13, 2026 ~11:45 PM; distribution still on hold)
+- Extracted: Marvel's Spider-Man (SPM), Avatar: The Last Airbender (TLA), FINAL FANTASY
+  (FIN) — 9 sets total. SPM/TLA release dates verified from their articles.
+- Built on the Mac, 9 set files verified inside the APK (md5 6bc21ac826de02a58ec61893582eb600),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.2.apk. GitHub/Drive distribution remains
+  paused pending Shashank's go-ahead (see v0.2.1 note).

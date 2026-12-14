@@ -1,9 +1,12 @@
 {
  "files": [
   "fdn.json",
+  "fin.json",
   "fra.json",
   "hob.json",
   "msh.json",
+  "spm.json",
+  "tla.json",
   "tmt.json",
   "trk.json"
  ]
