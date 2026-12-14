@@ -128,3 +128,10 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   INR/OTJ publish several odds only as combined cross-slot chances, kept as notes.
 - Built on the Mac, 21 set files verified inside the APK (md5 250d610d3eccbaedf15eb95f78f742f4),
   copied to Mac ~/Documents/MTGPackOdds-0.2.6.apk.
+
+## v0.2.7 — data batch 8 (BUILT Dec 13, 2026 ~12:30 AM; distribution still on hold)
+- Extracted: The Lost Caverns of Ixalan (LCI, all three pack types), Wilds of Eldraine
+  (WOE, Collector only — Draft/Set breakdowns were graphics), The Lord of the Rings
+  (LTR, Collector only, incl. the Sol Ring / One Ring slot) — 24 sets.
+- Built on the Mac, 24 set files verified inside the APK (md5 7c48bf1be32dc4b4eff84f9c4a05b5c0),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.7.apk.
