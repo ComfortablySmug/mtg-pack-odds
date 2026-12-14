@@ -1,0 +1,177 @@
+{
+ "setCode": "ONE",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Draft Booster",
+   "evPerPack": 5.18,
+   "evPerBox": 186.36,
+   "coveragePct": 80,
+   "pricedOutcomes": 4,
+   "totalOutcomes": 5,
+   "outcomes": [
+    {
+     "slot": "Common cards",
+     "label": "Traditional foil card of any rarity (replaces a common)",
+     "ev": 0.8172,
+     "avgPrice": 0.25,
+     "poolMatched": 106
+    },
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 0.8311,
+     "avgPrice": 0.28,
+     "poolMatched": 81
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare or mythic rare",
+     "ev": 3.2625,
+     "avgPrice": 3.26,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Basic land",
+     "label": "Basic land",
+     "ev": 0.266,
+     "avgPrice": 0.27,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Set Booster",
+   "evPerPack": 10.9,
+   "evPerBox": 326.85,
+   "coveragePct": 100,
+   "pricedOutcomes": 5,
+   "totalOutcomes": 5,
+   "outcomes": [
+    {
+     "slot": "Common cards",
+     "label": "Common",
+     "ev": 1.0925,
+     "avgPrice": 0.22,
+     "poolMatched": 106
+    },
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 1.3852,
+     "avgPrice": 0.28,
+     "poolMatched": 81
+    },
+    {
+     "slot": "Rare or higher cards",
+     "label": "Rare or mythic rare",
+     "ev": 8.1562,
+     "avgPrice": 3.26,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Basic land",
+     "label": "Basic land (non-foil)",
+     "ev": 0.2128,
+     "avgPrice": 0.27,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Basic land",
+     "label": "Basic land (traditional foil)",
+     "ev": 0.0484,
+     "avgPrice": 0.24,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 11.45,
+   "evPerBox": 137.44,
+   "coveragePct": 42,
+   "pricedOutcomes": 11,
+   "totalOutcomes": 26,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 0.9906,
+     "avgPrice": 0.25,
+     "poolMatched": 106
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.6817,
+     "avgPrice": 0.34,
+     "poolMatched": 81
+    },
+    {
+     "slot": "Traditional foil basic land",
+     "label": "Panorama full-art basic land (traditional foil)",
+     "ev": 0.18,
+     "avgPrice": 0.36,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil basic land",
+     "label": "Phyrexianized full-art basic land (traditional foil)",
+     "ev": 0.18,
+     "avgPrice": 0.36,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Rare (traditional foil)",
+     "ev": 0.9734,
+     "avgPrice": 1.13,
+     "poolMatched": 65
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 1.8902,
+     "avgPrice": 13.5,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Extended-art rare (non-foil)",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 1.0576,
+     "avgPrice": 1.06,
+     "poolMatched": 34
+    },
+    {
+     "slot": "Extended-art Commander or Jumpstart rare or mythic rare (non-foil)",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 0.973,
+     "avgPrice": 1.06,
+     "poolMatched": 34
+    },
+    {
+     "slot": "Step-and-compleat foil card",
+     "label": "Step-and-compleat mythic rare",
+     "ev": 1.4852,
+     "avgPrice": 13.5,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Foil Booster Fun or extended-art rare or mythic rare",
+     "label": "Extended-art rare or mythic rare (foil)",
+     "ev": 0.9798,
+     "avgPrice": 2.0,
+     "poolMatched": 29
+    },
+    {
+     "slot": "Foil Booster Fun or extended-art rare or mythic rare",
+     "label": "Booster Fun rare or mythic rare (foil)",
+     "ev": 2.0616,
+     "avgPrice": 4.04,
+     "poolMatched": 85
+    }
+   ]
+  }
+ ]
+}

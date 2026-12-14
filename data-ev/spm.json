@@ -1,0 +1,174 @@
+{
+ "setCode": "SPM",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 2.72,
+   "evPerBox": 81.71,
+   "coveragePct": 32,
+   "pricedOutcomes": 12,
+   "totalOutcomes": 37,
+   "outcomes": [
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.1263,
+     "avgPrice": 0.18,
+     "poolMatched": 70
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.0089,
+     "avgPrice": 0.22,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare (main set)",
+     "ev": 0.1775,
+     "avgPrice": 0.85,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare (main set)",
+     "ev": 0.2318,
+     "avgPrice": 7.99,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 0.7108,
+     "avgPrice": 0.85,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (main set)",
+     "ev": 0.9351,
+     "avgPrice": 7.99,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common (main set, traditional foil)",
+     "ev": 0.1353,
+     "avgPrice": 0.21,
+     "poolMatched": 70
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon (main set, traditional foil)",
+     "ev": 0.0614,
+     "avgPrice": 0.25,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.0819,
+     "avgPrice": 1.05,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 0.1228,
+     "avgPrice": 11.16,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Land card",
+     "label": "Spiderweb basic land",
+     "ev": 0.066,
+     "avgPrice": 0.26,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land",
+     "ev": 0.066,
+     "avgPrice": 0.26,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 6.42,
+   "evPerBox": 76.99,
+   "coveragePct": 27,
+   "pricedOutcomes": 9,
+   "totalOutcomes": 33,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 0.8819,
+     "avgPrice": 0.21,
+     "poolMatched": 70
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.8895,
+     "avgPrice": 0.25,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Traditional foil spiderweb basic land",
+     "label": "Spiderweb basic land (traditional foil)",
+     "ev": 0.288,
+     "avgPrice": 0.29,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil default frame rare or mythic rare",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.8175,
+     "avgPrice": 1.05,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Traditional foil default frame rare or mythic rare",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 1.228,
+     "avgPrice": 11.16,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare cards",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 0.8482,
+     "avgPrice": 0.83,
+     "poolMatched": 33
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare cards",
+     "label": "Extended-art mythic rare (non-foil)",
+     "ev": 0.4996,
+     "avgPrice": 4.63,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Extended-art rare (foil)",
+     "ev": 0.5978,
+     "avgPrice": 1.11,
+     "poolMatched": 33
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Extended-art mythic rare (foil)",
+     "ev": 0.3654,
+     "avgPrice": 6.41,
+     "poolMatched": 7
+    }
+   ]
+  }
+ ]
+}

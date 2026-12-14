@@ -1,0 +1,405 @@
+{
+ "setCode": "HOB",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 2.82,
+   "evPerBox": 84.49,
+   "coveragePct": 69,
+   "pricedOutcomes": 29,
+   "totalOutcomes": 42,
+   "outcomes": [
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.1125,
+     "avgPrice": 0.15,
+     "poolMatched": 70
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.0074,
+     "avgPrice": 0.19,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare (main set)",
+     "ev": 0.1052,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare (main set)",
+     "ev": 0.1853,
+     "avgPrice": 8.06,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare HOB scene card",
+     "ev": 0.0061,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare Dragon hoard card",
+     "ev": 0.0061,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare Dragon hoard card",
+     "ev": 0.0806,
+     "avgPrice": 8.06,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare book cover card",
+     "ev": 0.0061,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare book cover card",
+     "ev": 0.0806,
+     "avgPrice": 8.06,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 0.504,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (main set)",
+     "ev": 0.8945,
+     "avgPrice": 8.06,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare scene card",
+     "ev": 0.0109,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare Dragon hoard card",
+     "ev": 0.014,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare Dragon hoard card",
+     "ev": 0.0806,
+     "avgPrice": 8.06,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare book cover card",
+     "ev": 0.0061,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare book cover card",
+     "ev": 0.0806,
+     "avgPrice": 8.06,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Common (main set, traditional foil)",
+     "ev": 0.142,
+     "avgPrice": 0.24,
+     "poolMatched": 70
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Uncommon (main set, traditional foil)",
+     "ev": 0.0769,
+     "avgPrice": 0.26,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.0461,
+     "avgPrice": 0.65,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 0.0855,
+     "avgPrice": 8.55,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Rare HOB scene card (traditional foil)",
+     "ev": 0.0065,
+     "avgPrice": 0.65,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Rare Dragon hoard card (traditional foil)",
+     "ev": 0.0065,
+     "avgPrice": 0.65,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Mythic rare Dragon hoard card (traditional foil)",
+     "ev": 0.0855,
+     "avgPrice": 8.55,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Rare book cover card (traditional foil)",
+     "ev": 0.0065,
+     "avgPrice": 0.65,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Mythic rare book cover card (traditional foil)",
+     "ev": 0.0855,
+     "avgPrice": 8.55,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (non-foil)",
+     "ev": 0.0465,
+     "avgPrice": 0.17,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (traditional foil)",
+     "ev": 0.017,
+     "avgPrice": 0.25,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Middle-earth journey basic land (non-foil)",
+     "ev": 0.0231,
+     "avgPrice": 0.17,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Middle-earth journey basic land (traditional foil)",
+     "ev": 0.0084,
+     "avgPrice": 0.25,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 15.24,
+   "evPerBox": 182.89,
+   "coveragePct": 74,
+   "pricedOutcomes": 25,
+   "totalOutcomes": 34,
+   "outcomes": [
+    {
+     "slot": "Traditional foil common cards",
+     "label": "Common (traditional foil)",
+     "ev": 1.0637,
+     "avgPrice": 0.24,
+     "poolMatched": 70
+    },
+    {
+     "slot": "Foil uncommon cards",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.8878,
+     "avgPrice": 0.26,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Traditional foil Middle-earth journey basic land",
+     "label": "Middle-earth journey basic land (traditional foil)",
+     "ev": 0.254,
+     "avgPrice": 0.25,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare cards",
+     "label": "Rare (traditional foil)",
+     "ev": 1.1385,
+     "avgPrice": 0.65,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare cards",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 2.1196,
+     "avgPrice": 8.55,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Non-foil Booster Fun cards",
+     "label": "Rare HOB scene card (non-foil)",
+     "ev": 0.1228,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Non-foil Booster Fun cards",
+     "label": "Rare HOC scene card (non-foil)",
+     "ev": 0.1727,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Non-foil Booster Fun cards",
+     "label": "Rare Dragon hoard card (non-foil)",
+     "ev": 0.1593,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Non-foil Booster Fun cards",
+     "label": "Mythic rare Dragon hoard card (non-foil)",
+     "ev": 0.7253,
+     "avgPrice": 8.06,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Non-foil Booster Fun cards",
+     "label": "Rare book cover card (non-foil)",
+     "ev": 0.0511,
+     "avgPrice": 0.61,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Non-foil Booster Fun cards",
+     "label": "Mythic rare book cover card (non-foil)",
+     "ev": 0.5319,
+     "avgPrice": 8.06,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Non-foil Booster Fun cards",
+     "label": "Rare extended-art HOB card (non-foil)",
+     "ev": 0.6344,
+     "avgPrice": 1.03,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Non-foil Booster Fun cards",
+     "label": "Mythic rare extended-art HOB card (non-foil)",
+     "ev": 0.0596,
+     "avgPrice": 2.49,
+     "poolMatched": 2
+    },
+    {
+     "slot": "Non-foil Booster Fun cards",
+     "label": "Mythic rare extended-art HOC card (non-foil)",
+     "ev": 0.2634,
+     "avgPrice": 2.49,
+     "poolMatched": 2
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Rare HOB scene card (traditional foil)",
+     "ev": 0.0715,
+     "avgPrice": 0.65,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Rare Dragon hoard card (traditional foil)",
+     "ev": 0.0929,
+     "avgPrice": 0.65,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Mythic rare Dragon hoard card (traditional foil)",
+     "ev": 0.4188,
+     "avgPrice": 8.55,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Rare Dragon hoard card (surge foil)",
+     "ev": 0.9833,
+     "avgPrice": 15.13,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Mythic rare Dragon hoard card (surge foil)",
+     "ev": 2.409,
+     "avgPrice": 100.38,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Rare book cover card (traditional foil)",
+     "ev": 0.0299,
+     "avgPrice": 0.65,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Mythic rare book cover card (traditional foil)",
+     "ev": 0.3077,
+     "avgPrice": 8.55,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Rare book cover card (surge foil)",
+     "ev": 0.3631,
+     "avgPrice": 15.13,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Mythic rare book cover card (surge foil)",
+     "ev": 1.8068,
+     "avgPrice": 100.38,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Rare extended-art HOB card (traditional foil)",
+     "ev": 0.5279,
+     "avgPrice": 1.56,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Mythic rare extended-art HOB card (traditional foil)",
+     "ev": 0.0463,
+     "avgPrice": 3.56,
+     "poolMatched": 2
+    }
+   ]
+  }
+ ]
+}

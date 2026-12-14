@@ -1,0 +1,31 @@
+{
+ "setCode": "AFR",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Collector Booster",
+   "evPerPack": 6.89,
+   "evPerBox": 82.65,
+   "coveragePct": 67,
+   "pricedOutcomes": 2,
+   "totalOutcomes": 3,
+   "outcomes": [
+    {
+     "slot": "Non-foil extended-art rare or mythic rare (main set)",
+     "label": "Extended-art rare or mythic rare (non-foil)",
+     "ev": 2.4514,
+     "avgPrice": 2.45,
+     "poolMatched": 37
+    },
+    {
+     "slot": "Non-foil extended-art rare or mythic rare (Commander set)",
+     "label": "Commander extended-art rare or mythic rare (non-foil)",
+     "ev": 4.4361,
+     "avgPrice": 4.44,
+     "poolMatched": 56
+    }
+   ]
+  }
+ ]
+}

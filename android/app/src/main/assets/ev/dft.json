@@ -1,0 +1,230 @@
+{
+ "setCode": "DFT",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 5.05,
+   "evPerBox": 151.57,
+   "coveragePct": 86,
+   "pricedOutcomes": 19,
+   "totalOutcomes": 22,
+   "outcomes": [
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 0.7734,
+     "avgPrice": 0.26,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.0152,
+     "avgPrice": 0.18,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.1611,
+     "avgPrice": 0.26,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare or mythic rare (main set)",
+     "ev": 0.3554,
+     "avgPrice": 1.71,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Borderless revved up common or uncommon card",
+     "ev": 0.0185,
+     "avgPrice": 0.22,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 1.1987,
+     "avgPrice": 1.54,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (main set)",
+     "ev": 0.3681,
+     "avgPrice": 2.83,
+     "poolMatched": 23
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Borderless rare",
+     "ev": 0.1379,
+     "avgPrice": 1.72,
+     "poolMatched": 45
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Borderless mythic rare",
+     "ev": 1.3609,
+     "avgPrice": 136.09,
+     "poolMatched": 14
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common (main set, traditional foil)",
+     "ev": 0.1543,
+     "avgPrice": 0.26,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon (main set, traditional foil)",
+     "ev": 0.1034,
+     "avgPrice": 0.34,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.11,
+     "avgPrice": 1.72,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 0.0368,
+     "avgPrice": 3.34,
+     "poolMatched": 23
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Borderless common (traditional foil)",
+     "ev": 0.001,
+     "avgPrice": 0.2,
+     "poolMatched": 9
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Borderless uncommon (traditional foil)",
+     "ev": 0.0013,
+     "avgPrice": 0.25,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Borderless rare (traditional foil)",
+     "ev": 0.0211,
+     "avgPrice": 2.35,
+     "poolMatched": 45
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Borderless mythic rare (traditional foil)",
+     "ev": 0.1375,
+     "avgPrice": 137.51,
+     "poolMatched": 14
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land",
+     "ev": 0.066,
+     "avgPrice": 0.18,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Full-art driver's seat basic land",
+     "ev": 0.0318,
+     "avgPrice": 0.25,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 12.53,
+   "evPerBox": 150.42,
+   "coveragePct": 50,
+   "pricedOutcomes": 10,
+   "totalOutcomes": 20,
+   "outcomes": [
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.0341,
+     "avgPrice": 0.34,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Non-foil revved up card",
+     "label": "Revved up common (non-foil)",
+     "ev": 0.086,
+     "avgPrice": 0.18,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Non-foil revved up card",
+     "label": "Revved up uncommon (non-foil)",
+     "ev": 0.1369,
+     "avgPrice": 0.26,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil revved up card",
+     "label": "Revved up common (traditional foil)",
+     "ev": 0.1196,
+     "avgPrice": 0.26,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil revved up card",
+     "label": "Revved up uncommon (traditional foil)",
+     "ev": 0.183,
+     "avgPrice": 0.34,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil default frame rare or mythic rare",
+     "label": "Rare (traditional foil)",
+     "ev": 1.4723,
+     "avgPrice": 1.72,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil default frame rare or mythic rare",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 0.4779,
+     "avgPrice": 3.34,
+     "poolMatched": 23
+    },
+    {
+     "slot": "Commander (DRC) card",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 1.5609,
+     "avgPrice": 1.85,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Commander (DRC) card",
+     "label": "Borderless mythic rare (non-foil)",
+     "ev": 0.2445,
+     "avgPrice": 2.33,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Commander (DRC) card",
+     "label": "Borderless mythic rare (traditional foil)",
+     "ev": 7.2195,
+     "avgPrice": 137.51,
+     "poolMatched": 14
+    }
+   ]
+  }
+ ]
+}

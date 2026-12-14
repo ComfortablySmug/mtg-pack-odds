@@ -1,0 +1,62 @@
+{
+ "setCode": "NAU",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Booster Pack",
+   "evPerPack": 81.15,
+   "evPerBox": 2434.54,
+   "coveragePct": 25,
+   "pricedOutcomes": 2,
+   "totalOutcomes": 8,
+   "outcomes": [
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare or mythic rare",
+     "ev": 40.5757,
+     "avgPrice": 40.58,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Uncommon, rare, or mythic rare card",
+     "label": "Uncommon, rare, or mythic rare",
+     "ev": 40.5757,
+     "avgPrice": 40.58,
+     "poolMatched": 7
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 150.18,
+   "evPerBox": 1802.18,
+   "coveragePct": 43,
+   "pricedOutcomes": 3,
+   "totalOutcomes": 7,
+   "outcomes": [
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Rare or mythic rare (traditional foil)",
+     "ev": 30.6925,
+     "avgPrice": 30.69,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare cards",
+     "label": "Booster Fun rare or mythic rare (non-foil)",
+     "ev": 88.7967,
+     "avgPrice": 44.4,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Booster Fun rare or mythic rare (foil)",
+     "ev": 30.6925,
+     "avgPrice": 30.69,
+     "poolMatched": 7
+    }
+   ]
+  }
+ ]
+}

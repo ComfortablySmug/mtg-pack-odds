@@ -1,0 +1,489 @@
+{
+ "setCode": "EOE",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 16.63,
+   "evPerBox": 498.96,
+   "coveragePct": 94,
+   "pricedOutcomes": 30,
+   "totalOutcomes": 32,
+   "outcomes": [
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 0.7623,
+     "avgPrice": 0.25,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.021,
+     "avgPrice": 0.17,
+     "poolMatched": 86
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.1588,
+     "avgPrice": 0.25,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare (main set)",
+     "ev": 0.2216,
+     "avgPrice": 2.09,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare (main set)",
+     "ev": 0.1701,
+     "avgPrice": 17.01,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare Stellar Sights land",
+     "ev": 0.2091,
+     "avgPrice": 2.09,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare Stellar Sights land",
+     "ev": 0.4252,
+     "avgPrice": 17.01,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare borderless viewport land",
+     "ev": 0.0412,
+     "avgPrice": 4.12,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare borderless viewport land",
+     "ev": 1.4831,
+     "avgPrice": 148.31,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare borderless triumphant or surreal space card",
+     "ev": 0.0412,
+     "avgPrice": 4.12,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare borderless triumphant or surreal space card",
+     "ev": 1.4831,
+     "avgPrice": 148.31,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 1.681,
+     "avgPrice": 2.09,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (main set)",
+     "ev": 2.4154,
+     "avgPrice": 17.01,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare borderless triumphant card",
+     "ev": 0.0825,
+     "avgPrice": 4.12,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare borderless triumphant card",
+     "ev": 1.4831,
+     "avgPrice": 148.31,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare borderless surreal space card",
+     "ev": 0.0825,
+     "avgPrice": 4.12,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare borderless surreal space card",
+     "ev": 1.4831,
+     "avgPrice": 148.31,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare borderless viewport land",
+     "ev": 1.4831,
+     "avgPrice": 148.31,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common (main set, traditional foil)",
+     "ev": 0.1378,
+     "avgPrice": 0.24,
+     "poolMatched": 86
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon (main set, traditional foil)",
+     "ev": 0.1293,
+     "avgPrice": 0.4,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.1534,
+     "avgPrice": 2.4,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 0.1971,
+     "avgPrice": 17.92,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare Stellar Sights land (traditional foil)",
+     "ev": 0.024,
+     "avgPrice": 2.4,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare Stellar Sights land (traditional foil)",
+     "ev": 0.1792,
+     "avgPrice": 17.92,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare borderless viewport, triumphant, or surreal space card (traditional foil)",
+     "ev": 0.0563,
+     "avgPrice": 5.63,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare borderless viewport, triumphant, or surreal space card (traditional foil)",
+     "ev": 1.5661,
+     "avgPrice": 156.61,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (non-foil)",
+     "ev": 0.1664,
+     "avgPrice": 0.26,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (traditional foil)",
+     "ev": 0.032,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Borderless celestial basic land (non-foil)",
+     "ev": 0.1984,
+     "avgPrice": 1.24,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Borderless celestial basic land (traditional foil)",
+     "ev": 0.0644,
+     "avgPrice": 1.61,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 33.34,
+   "evPerBox": 400.14,
+   "coveragePct": 86,
+   "pricedOutcomes": 36,
+   "totalOutcomes": 42,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.1878,
+     "avgPrice": 0.24,
+     "poolMatched": 86
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.616,
+     "avgPrice": 0.4,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Celestial basic land",
+     "label": "Celestial basic land (traditional foil)",
+     "ev": 0.1332,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Celestial basic land",
+     "label": "Celestial basic land (galaxy foil)",
+     "ev": 0.0666,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil default frame rare or mythic rare",
+     "label": "Rare (traditional foil)",
+     "ev": 2.0613,
+     "avgPrice": 2.4,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil default frame rare or mythic rare",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 2.5085,
+     "avgPrice": 17.92,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Non-foil Booster Fun card",
+     "label": "Extended-art rare (main set, non-foil)",
+     "ev": 1.2176,
+     "avgPrice": 2.59,
+     "poolMatched": 33
+    },
+    {
+     "slot": "Non-foil Booster Fun card",
+     "label": "Extended-art mythic rare (main set, non-foil)",
+     "ev": 0.8068,
+     "avgPrice": 16.14,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Non-foil Booster Fun card",
+     "label": "Rare borderless viewport land (non-foil)",
+     "ev": 0.2887,
+     "avgPrice": 4.12,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Non-foil Booster Fun card",
+     "label": "Mythic rare borderless viewport land (non-foil)",
+     "ev": 0.5882,
+     "avgPrice": 14.71,
+     "poolMatched": 12
+    },
+    {
+     "slot": "Non-foil Booster Fun card",
+     "label": "Rare borderless triumphant card (non-foil)",
+     "ev": 0.701,
+     "avgPrice": 4.12,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Non-foil Booster Fun card",
+     "label": "Mythic rare borderless triumphant card (non-foil)",
+     "ev": 0.4411,
+     "avgPrice": 14.71,
+     "poolMatched": 12
+    },
+    {
+     "slot": "Non-foil Booster Fun card",
+     "label": "Rare borderless surreal space card (non-foil)",
+     "ev": 0.6186,
+     "avgPrice": 4.12,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Non-foil Booster Fun card",
+     "label": "Mythic rare borderless surreal space card (non-foil)",
+     "ev": 0.2941,
+     "avgPrice": 14.71,
+     "poolMatched": 12
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Stellar Sights land (non-foil rare)",
+     "ev": 0.7527,
+     "avgPrice": 2.09,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Stellar Sights land (non-foil mythic rare)",
+     "ev": 0.9976,
+     "avgPrice": 11.08,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Poster Stellar Sights land (non-foil rare)",
+     "ev": 0.3763,
+     "avgPrice": 2.09,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Poster Stellar Sights land (non-foil mythic rare)",
+     "ev": 0.4434,
+     "avgPrice": 11.08,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Stellar Sights land (traditional foil rare)",
+     "ev": 0.2876,
+     "avgPrice": 2.4,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Stellar Sights land (traditional foil mythic rare)",
+     "ev": 0.5375,
+     "avgPrice": 17.92,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Poster Stellar Sights land (traditional foil rare)",
+     "ev": 0.1438,
+     "avgPrice": 2.4,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Poster Stellar Sights land (traditional foil mythic rare)",
+     "ev": 0.2688,
+     "avgPrice": 17.92,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Stellar Sights land (galaxy foil rare)",
+     "ev": 0.1438,
+     "avgPrice": 2.4,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Stellar Sights land (galaxy foil mythic rare)",
+     "ev": 0.2688,
+     "avgPrice": 17.92,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Poster Stellar Sights land (galaxy foil rare)",
+     "ev": 0.0719,
+     "avgPrice": 2.4,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Stellar Sights land",
+     "label": "Poster Stellar Sights land (galaxy foil mythic rare)",
+     "ev": 0.1792,
+     "avgPrice": 17.92,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Extended-art rare (main set, traditional foil)",
+     "ev": 1.1666,
+     "avgPrice": 3.07,
+     "poolMatched": 33
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Extended-art mythic rare (main set, traditional foil)",
+     "ev": 0.7907,
+     "avgPrice": 19.77,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Rare borderless viewport land (traditional foil)",
+     "ev": 0.3378,
+     "avgPrice": 5.63,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Mythic rare borderless viewport land (traditional foil)",
+     "ev": 4.6983,
+     "avgPrice": 156.61,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Rare borderless triumphant card (traditional foil)",
+     "ev": 0.7318,
+     "avgPrice": 5.63,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Mythic rare borderless triumphant card (traditional foil)",
+     "ev": 3.1322,
+     "avgPrice": 156.61,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Rare borderless surreal space card (traditional foil)",
+     "ev": 0.6755,
+     "avgPrice": 5.63,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Mythic rare borderless surreal space card (traditional foil)",
+     "ev": 3.1322,
+     "avgPrice": 156.61,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Rare borderless viewport land (galaxy foil)",
+     "ev": 0.1126,
+     "avgPrice": 5.63,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Foil Booster Fun card",
+     "label": "Mythic rare borderless viewport land (galaxy foil)",
+     "ev": 1.5661,
+     "avgPrice": 156.61,
+     "poolMatched": 13
+    }
+   ]
+  }
+ ]
+}

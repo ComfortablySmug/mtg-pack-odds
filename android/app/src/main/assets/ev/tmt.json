@@ -1,0 +1,349 @@
+{
+ "setCode": "TMT",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 1.8,
+   "evPerBox": 53.9,
+   "coveragePct": 49,
+   "pricedOutcomes": 23,
+   "totalOutcomes": 47,
+   "outcomes": [
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.0373,
+     "avgPrice": 0.15,
+     "poolMatched": 72
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.1366,
+     "avgPrice": 0.22,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare (main set)",
+     "ev": 0.0719,
+     "avgPrice": 0.95,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common scene card",
+     "ev": 0.0015,
+     "avgPrice": 0.15,
+     "poolMatched": 72
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon scene card",
+     "ev": 0.0029,
+     "avgPrice": 0.22,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare scene card",
+     "ev": 0.0095,
+     "avgPrice": 0.95,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare scene card",
+     "ev": 0.0619,
+     "avgPrice": 6.19,
+     "poolMatched": 21
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare sewer card",
+     "ev": 0.0095,
+     "avgPrice": 0.95,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare sewer card",
+     "ev": 0.0619,
+     "avgPrice": 6.19,
+     "poolMatched": 21
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 0.8033,
+     "avgPrice": 0.95,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare scene card",
+     "ev": 0.0095,
+     "avgPrice": 0.95,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare sewer card",
+     "ev": 0.0388,
+     "avgPrice": 0.95,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare sewer card",
+     "ev": 0.0619,
+     "avgPrice": 6.19,
+     "poolMatched": 21
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common (main set, traditional foil)",
+     "ev": 0.1537,
+     "avgPrice": 0.25,
+     "poolMatched": 72
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon (main set, traditional foil)",
+     "ev": 0.0817,
+     "avgPrice": 0.3,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.0745,
+     "avgPrice": 1.11,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common scene card (traditional foil)",
+     "ev": 0.0025,
+     "avgPrice": 0.25,
+     "poolMatched": 72
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon scene card (traditional foil)",
+     "ev": 0.003,
+     "avgPrice": 0.3,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare scene card (traditional foil)",
+     "ev": 0.0111,
+     "avgPrice": 1.11,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare sewer card (traditional foil)",
+     "ev": 0.0111,
+     "avgPrice": 1.11,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare sewer card (traditional foil)",
+     "ev": 0.0659,
+     "avgPrice": 6.59,
+     "poolMatched": 21
+    },
+    {
+     "slot": "Land card",
+     "label": "Rooftop basic land (non-foil)",
+     "ev": 0.0608,
+     "avgPrice": 0.19,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Rooftop basic land (traditional foil)",
+     "ev": 0.0259,
+     "avgPrice": 0.32,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 7.43,
+   "evPerBox": 89.18,
+   "coveragePct": 56,
+   "pricedOutcomes": 23,
+   "totalOutcomes": 41,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.1044,
+     "avgPrice": 0.25,
+     "poolMatched": 72
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.7162,
+     "avgPrice": 0.3,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Reprint from the Turtle Power! Commander deck",
+     "label": "Common reprint (non-foil)",
+     "ev": 0.0777,
+     "avgPrice": 0.15,
+     "poolMatched": 72
+    },
+    {
+     "slot": "Reprint from the Turtle Power! Commander deck",
+     "label": "Common reprint (surge foil)",
+     "ev": 0.1723,
+     "avgPrice": 0.75,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Reprint from the Turtle Power! Commander deck",
+     "label": "Uncommon reprint (non-foil)",
+     "ev": 0.0381,
+     "avgPrice": 0.22,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Basic land",
+     "label": "Pizza basic land (traditional foil)",
+     "ev": 0.2161,
+     "avgPrice": 0.32,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Basic land",
+     "label": "Pizza basic land (surge foil)",
+     "ev": 0.0828,
+     "avgPrice": 0.75,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Basic land",
+     "label": "Rooftop basic land (surge foil)",
+     "ev": 0.1656,
+     "avgPrice": 0.75,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Rare (traditional foil)",
+     "ev": 0.9735,
+     "avgPrice": 1.11,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Booster Fun or TMC cards",
+     "label": "Rare scene card (non-foil)",
+     "ev": 0.1098,
+     "avgPrice": 0.95,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Booster Fun or TMC cards",
+     "label": "Rare sewer card (non-foil)",
+     "ev": 0.2498,
+     "avgPrice": 0.95,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Booster Fun or TMC cards",
+     "label": "Mythic rare sewer card (non-foil)",
+     "ev": 0.1167,
+     "avgPrice": 4.17,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Booster Fun or TMC cards",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 0.5701,
+     "avgPrice": 1.77,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Booster Fun or TMC cards",
+     "label": "Extended-art mythic rare (non-foil)",
+     "ev": 0.0392,
+     "avgPrice": 1.96,
+     "poolMatched": 1
+    },
+    {
+     "slot": "Booster Fun or TMC cards",
+     "label": "Borderless mythic rare from Turtle Power! Commander deck (non-foil)",
+     "ev": 0.3728,
+     "avgPrice": 8.47,
+     "poolMatched": 12
+    },
+    {
+     "slot": "Booster Fun or TMC cards",
+     "label": "New-to-Magic rare from Turtle Power! Commander deck (non-foil)",
+     "ev": 0.4958,
+     "avgPrice": 0.95,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Booster Fun or TMC cards",
+     "label": "New-to-Magic mythic rare from Turtle Power! Commander deck (non-foil)",
+     "ev": 0.0834,
+     "avgPrice": 4.17,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Booster Fun or TMC cards",
+     "label": "Rare reprint from Turtle Power! Commander deck (non-foil)",
+     "ev": 0.3596,
+     "avgPrice": 0.95,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Rare scene card (traditional foil)",
+     "ev": 0.1467,
+     "avgPrice": 1.11,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Rare sewer card (traditional foil)",
+     "ev": 0.3301,
+     "avgPrice": 1.11,
+     "poolMatched": 53
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Mythic rare sewer card (traditional foil)",
+     "ev": 0.2176,
+     "avgPrice": 6.59,
+     "poolMatched": 21
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Extended-art rare (traditional foil)",
+     "ev": 0.7715,
+     "avgPrice": 2.13,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Extended-art mythic rare (traditional foil)",
+     "ev": 0.0221,
+     "avgPrice": 2.21,
+     "poolMatched": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "setCode": "TDM",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 4.93,
+   "evPerBox": 147.85,
+   "coveragePct": 85,
+   "pricedOutcomes": 40,
+   "totalOutcomes": 47,
+   "outcomes": [
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 0.702,
+     "avgPrice": 0.23,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.0225,
+     "avgPrice": 0.18,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.1364,
+     "avgPrice": 0.23,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare (main set)",
+     "ev": 0.2141,
+     "avgPrice": 1.37,
+     "poolMatched": 65
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare (main set)",
+     "ev": 0.2699,
+     "avgPrice": 10.38,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common showcase draconic frame card",
+     "ev": 0.012,
+     "avgPrice": 0.26,
+     "poolMatched": 6
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon showcase draconic frame card",
+     "ev": 0.0141,
+     "avgPrice": 0.37,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare showcase draconic frame card",
+     "ev": 0.003,
+     "avgPrice": 1.5,
+     "poolMatched": 41
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare showcase draconic frame card",
+     "ev": 0.0196,
+     "avgPrice": 19.55,
+     "poolMatched": 24
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare borderless clan card",
+     "ev": 0.0197,
+     "avgPrice": 1.52,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare borderless clan card",
+     "ev": 0.0222,
+     "avgPrice": 11.11,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Borderless rare (Saga, Siege, or land)",
+     "ev": 0.0091,
+     "avgPrice": 1.52,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare borderless reversible dragon",
+     "ev": 0.003,
+     "avgPrice": 1.52,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare borderless reversible dragon",
+     "ev": 0.0111,
+     "avgPrice": 11.11,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 1.0293,
+     "avgPrice": 1.37,
+     "poolMatched": 65
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (main set)",
+     "ev": 1.2978,
+     "avgPrice": 10.38,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare showcase draconic frame card",
+     "ev": 0.012,
+     "avgPrice": 1.5,
+     "poolMatched": 41
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare showcase draconic frame card",
+     "ev": 0.1173,
+     "avgPrice": 19.55,
+     "poolMatched": 24
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare borderless clan card",
+     "ev": 0.0971,
+     "avgPrice": 1.52,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare borderless clan card",
+     "ev": 0.1333,
+     "avgPrice": 11.11,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Borderless rare (Saga, Siege, or land)",
+     "ev": 0.041,
+     "avgPrice": 1.52,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare borderless reversible dragon",
+     "ev": 0.0121,
+     "avgPrice": 1.52,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare borderless reversible dragon",
+     "ev": 0.0999,
+     "avgPrice": 11.11,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common (main set, traditional foil)",
+     "ev": 0.1348,
+     "avgPrice": 0.24,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon (main set, traditional foil)",
+     "ev": 0.1014,
+     "avgPrice": 0.32,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.1131,
+     "avgPrice": 1.77,
+     "poolMatched": 65
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 0.1272,
+     "avgPrice": 11.57,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common showcase draconic frame card (traditional foil)",
+     "ev": 0.0042,
+     "avgPrice": 0.26,
+     "poolMatched": 6
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon showcase draconic frame card (traditional foil)",
+     "ev": 0.005,
+     "avgPrice": 0.36,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare showcase draconic frame card (traditional foil)",
+     "ev": 0.0027,
+     "avgPrice": 2.67,
+     "poolMatched": 41
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare showcase draconic frame card (traditional foil)",
+     "ev": 0.0229,
+     "avgPrice": 22.86,
+     "poolMatched": 24
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare borderless clan card (traditional foil)",
+     "ev": 0.0134,
+     "avgPrice": 2.68,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare borderless clan card (traditional foil)",
+     "ev": 0.0137,
+     "avgPrice": 13.72,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Borderless rare (Saga, Siege, or land, traditional foil)",
+     "ev": 0.0054,
+     "avgPrice": 2.68,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare borderless reversible dragon (traditional foil)",
+     "ev": 0.0027,
+     "avgPrice": 2.68,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare borderless reversible dragon (traditional foil)",
+     "ev": 0.0137,
+     "avgPrice": 13.72,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (non-foil)",
+     "ev": 0.015,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (traditional foil)",
+     "ev": 0.0039,
+     "avgPrice": 0.23,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Full-art dragon's presence basic land (non-foil)",
+     "ev": 0.0394,
+     "avgPrice": 1.13,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Full-art dragon's presence basic land (traditional foil)",
+     "ev": 0.0114,
+     "avgPrice": 1.27,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 15.02,
+   "evPerBox": 180.22,
+   "coveragePct": 71,
+   "pricedOutcomes": 24,
+   "totalOutcomes": 34,
+   "outcomes": [
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.951,
+     "avgPrice": 0.32,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Non-foil showcase draconic frame card",
+     "label": "Common showcase draconic frame card (non-foil)",
+     "ev": 0.142,
+     "avgPrice": 0.26,
+     "poolMatched": 6
+    },
+    {
+     "slot": "Non-foil showcase draconic frame card",
+     "label": "Uncommon showcase draconic frame card (non-foil)",
+     "ev": 0.1689,
+     "avgPrice": 0.37,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil showcase draconic frame card",
+     "label": "Common showcase draconic frame card (traditional foil)",
+     "ev": 0.1429,
+     "avgPrice": 0.26,
+     "poolMatched": 6
+    },
+    {
+     "slot": "Traditional foil showcase draconic frame card",
+     "label": "Uncommon showcase draconic frame card (traditional foil)",
+     "ev": 0.1622,
+     "avgPrice": 0.36,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Booster Fun basic land",
+     "label": "Dragon's eye full-art basic land (non-foil)",
+     "ev": 0.188,
+     "avgPrice": 1.13,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Booster Fun basic land",
+     "label": "Dragon's eye full-art basic land (traditional foil)",
+     "ev": 0.1052,
+     "avgPrice": 1.27,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Booster Fun basic land",
+     "label": "Dragon's presence full-art basic land (traditional foil)",
+     "ev": 0.951,
+     "avgPrice": 1.27,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Rare (traditional foil)",
+     "ev": 1.514,
+     "avgPrice": 1.77,
+     "poolMatched": 65
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 1.6539,
+     "avgPrice": 11.57,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun cards",
+     "label": "Rare showcase draconic frame card (non-foil)",
+     "ev": 0.1922,
+     "avgPrice": 1.5,
+     "poolMatched": 41
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun cards",
+     "label": "Mythic rare showcase draconic frame card (non-foil)",
+     "ev": 0.6515,
+     "avgPrice": 7.08,
+     "poolMatched": 18
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun cards",
+     "label": "Rare borderless clan card (non-foil)",
+     "ev": 1.5623,
+     "avgPrice": 1.52,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun cards",
+     "label": "Mythic rare borderless clan card (non-foil)",
+     "ev": 1.8212,
+     "avgPrice": 11.11,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun cards",
+     "label": "Borderless rare (Saga, Siege, or land, non-foil)",
+     "ev": 0.6522,
+     "avgPrice": 1.52,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun cards",
+     "label": "Rare borderless reversible dragon (non-foil)",
+     "ev": 0.1941,
+     "avgPrice": 1.52,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun cards",
+     "label": "Mythic rare borderless reversible dragon (non-foil)",
+     "ev": 0.1555,
+     "avgPrice": 11.11,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare Booster Fun card",
+     "label": "Rare showcase draconic frame card (traditional foil)",
+     "ev": 0.1415,
+     "avgPrice": 2.67,
+     "poolMatched": 41
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare showcase draconic frame card (traditional foil)",
+     "ev": 0.8916,
+     "avgPrice": 22.86,
+     "poolMatched": 24
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare Booster Fun card",
+     "label": "Rare borderless clan card (traditional foil)",
+     "ev": 1.1431,
+     "avgPrice": 2.68,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare borderless clan card (traditional foil)",
+     "ev": 0.9331,
+     "avgPrice": 13.72,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare Booster Fun card",
+     "label": "Borderless rare (Saga, Siege, or land, traditional foil)",
+     "ev": 0.4765,
+     "avgPrice": 2.68,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare Booster Fun card",
+     "label": "Rare borderless reversible dragon (traditional foil)",
+     "ev": 0.1419,
+     "avgPrice": 2.68,
+     "poolMatched": 56
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare borderless reversible dragon (traditional foil)",
+     "ev": 0.0823,
+     "avgPrice": 13.72,
+     "poolMatched": 16
+    }
+   ]
+  }
+ ]
+}

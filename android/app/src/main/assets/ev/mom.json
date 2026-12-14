@@ -1,0 +1,184 @@
+{
+ "setCode": "MOM",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Draft Booster",
+   "evPerPack": 5.01,
+   "evPerBox": 180.39,
+   "coveragePct": 56,
+   "pricedOutcomes": 5,
+   "totalOutcomes": 9,
+   "outcomes": [
+    {
+     "slot": "Common cards",
+     "label": "Traditional foil card of any rarity (replaces a common)",
+     "ev": 0.7026,
+     "avgPrice": 0.25,
+     "poolMatched": 126
+    },
+    {
+     "slot": "Uncommon cards (incl. DFCs, battles, Multiverse Legends)",
+     "label": "Uncommon",
+     "ev": 1.2433,
+     "avgPrice": 0.31,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare or mythic rare",
+     "ev": 2.8104,
+     "avgPrice": 2.81,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Basic land",
+     "label": "Full-art basic land",
+     "ev": 0.1287,
+     "avgPrice": 0.39,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Basic land",
+     "label": "Regular basic land",
+     "ev": 0.126,
+     "avgPrice": 0.19,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Set Booster",
+   "evPerPack": 4.49,
+   "evPerBox": 134.69,
+   "coveragePct": 56,
+   "pricedOutcomes": 5,
+   "totalOutcomes": 9,
+   "outcomes": [
+    {
+     "slot": "Connected commons",
+     "label": "Connected common",
+     "ev": 0.4178,
+     "avgPrice": 0.21,
+     "poolMatched": 126
+    },
+    {
+     "slot": "Connected uncommons",
+     "label": "Connected uncommon",
+     "ev": 0.6216,
+     "avgPrice": 0.31,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Double-faced Phyrexian common or uncommon",
+     "label": "Double-faced Phyrexian common or uncommon",
+     "ev": 0.25,
+     "avgPrice": 0.25,
+     "poolMatched": 211
+    },
+    {
+     "slot": "Rare or mythic rare cards",
+     "label": "Rare or mythic rare",
+     "ev": 2.8104,
+     "avgPrice": 2.81,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Basic land or full-art harbinger basic land",
+     "label": "Basic land or full-art harbinger basic land (traditional foil or non-foil)",
+     "ev": 0.39,
+     "avgPrice": 0.39,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 16.9,
+   "evPerBox": 202.74,
+   "coveragePct": 79,
+   "pricedOutcomes": 11,
+   "totalOutcomes": 14,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.2524,
+     "avgPrice": 0.25,
+     "poolMatched": 126
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.7673,
+     "avgPrice": 0.38,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Traditional foil full-art basic land",
+     "label": "Full-art basic land (traditional foil)",
+     "ev": 0.528,
+     "avgPrice": 0.53,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Multiverse Legends rare or mythic rare (foil)",
+     "label": "Multiverse Legends rare or mythic rare (traditional foil)",
+     "ev": 4.736,
+     "avgPrice": 6.31,
+     "poolMatched": 45
+    },
+    {
+     "slot": "Multiverse Legends rare or mythic rare (foil)",
+     "label": "Multiverse Legends rare or mythic rare (foil-etched)",
+     "ev": 1.4287,
+     "avgPrice": 10.2,
+     "poolMatched": 45
+    },
+    {
+     "slot": "Multiverse Legends rare or mythic rare (foil)",
+     "label": "Multiverse Legends rare or mythic rare (Halo foil)",
+     "ev": 0.6315,
+     "avgPrice": 6.31,
+     "poolMatched": 45
+    },
+    {
+     "slot": "Non-foil extended-art rare or mythic rare (Jumpstart or Commander)",
+     "label": "Extended-art rare or mythic rare (non-foil)",
+     "ev": 3.1421,
+     "avgPrice": 3.14,
+     "poolMatched": 38
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare (main set or Set Booster Commander cards)",
+     "label": "Rare or mythic rare (traditional foil)",
+     "ev": 3.8342,
+     "avgPrice": 3.83,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Foil uncommon Multiverse Legends card",
+     "label": "Multiverse Legends uncommon (foil-etched)",
+     "ev": 0.2235,
+     "avgPrice": 0.3,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Foil uncommon Multiverse Legends card",
+     "label": "Multiverse Legends uncommon (Halo foil)",
+     "ev": 0.068,
+     "avgPrice": 0.28,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil uncommon Multiverse Legends card",
+     "label": "Multiverse Legends uncommon (traditional foil)",
+     "ev": 0.2835,
+     "avgPrice": 0.28,
+     "poolMatched": 20
+    }
+   ]
+  }
+ ]
+}

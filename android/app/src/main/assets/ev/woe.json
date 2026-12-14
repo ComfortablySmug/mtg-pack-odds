@@ -1,0 +1,171 @@
+{
+ "setCode": "WOE",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Collector Booster",
+   "evPerPack": 35.71,
+   "evPerBox": 428.55,
+   "coveragePct": 79,
+   "pricedOutcomes": 22,
+   "totalOutcomes": 28,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.157,
+     "avgPrice": 0.29,
+     "poolMatched": 106
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.1837,
+     "avgPrice": 0.39,
+     "poolMatched": 90
+    },
+    {
+     "slot": "Traditional foil full-art basic land",
+     "label": "Full-art basic land (traditional foil)",
+     "ev": 0.712,
+     "avgPrice": 0.71,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Non-foil Enchanting Tales uncommon",
+     "label": "Enchanting Tales uncommon (non-foil)",
+     "ev": 0.6622,
+     "avgPrice": 0.66,
+     "poolMatched": 18
+    },
+    {
+     "slot": "Traditional foil Enchanting Tales uncommon",
+     "label": "Enchanting Tales uncommon (traditional foil)",
+     "ev": 0.8594,
+     "avgPrice": 0.86,
+     "poolMatched": 18
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Rare (traditional foil)",
+     "ev": 0.7022,
+     "avgPrice": 0.82,
+     "poolMatched": 65
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 1.1174,
+     "avgPrice": 7.81,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Extended-art rare or mythic rare (non-foil or traditional foil)",
+     "label": "Extended-art rare or mythic rare (non-foil)",
+     "ev": 3.4673,
+     "avgPrice": 3.87,
+     "poolMatched": 52
+    },
+    {
+     "slot": "Extended-art rare or mythic rare (non-foil or traditional foil)",
+     "label": "Extended-art rare or mythic rare (traditional foil)",
+     "ev": 0.7151,
+     "avgPrice": 6.81,
+     "poolMatched": 47
+    },
+    {
+     "slot": "Non-foil showcase or borderless rare or mythic rare",
+     "label": "Showcase rare (non-foil)",
+     "ev": 0.2443,
+     "avgPrice": 0.45,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Non-foil showcase or borderless rare or mythic rare",
+     "label": "Showcase mythic rare (non-foil)",
+     "ev": 0.5255,
+     "avgPrice": 4.2,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Non-foil showcase or borderless rare or mythic rare",
+     "label": "Borderless rare (non-foil)",
+     "ev": 0.1123,
+     "avgPrice": 0.54,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Non-foil showcase or borderless rare or mythic rare",
+     "label": "Borderless mythic rare (non-foil)",
+     "ev": 0.3689,
+     "avgPrice": 3.55,
+     "poolMatched": 6
+    },
+    {
+     "slot": "Non-foil Enchanting Tales rare or mythic rare",
+     "label": "Enchanting Tales rare (non-foil)",
+     "ev": 3.1888,
+     "avgPrice": 4.35,
+     "poolMatched": 30
+    },
+    {
+     "slot": "Non-foil Enchanting Tales rare or mythic rare",
+     "label": "Enchanting Tales mythic rare (non-foil)",
+     "ev": 4.7961,
+     "avgPrice": 47.96,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Non-foil Enchanting Tales rare or mythic rare",
+     "label": "Anime borderless Enchanting Tales mythic rare (non-foil)",
+     "ev": 4.7961,
+     "avgPrice": 47.96,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Extended-art rare (traditional foil)",
+     "ev": 0.7101,
+     "avgPrice": 1.83,
+     "poolMatched": 39
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Extended-art mythic rare (traditional foil)",
+     "ev": 1.2435,
+     "avgPrice": 31.09,
+     "poolMatched": 8
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Enchanting Tales rare (traditional foil)",
+     "ev": 1.9073,
+     "avgPrice": 7.82,
+     "poolMatched": 30
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Enchanting Tales mythic rare (traditional foil)",
+     "ev": 3.5675,
+     "avgPrice": 108.11,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Anime borderless Enchanting Tales mythic rare (traditional foil)",
+     "ev": 1.8378,
+     "avgPrice": 108.11,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Confetti foil anime borderless Enchanting Tales mythic rare",
+     "ev": 1.8378,
+     "avgPrice": 108.11,
+     "poolMatched": 15
+    }
+   ]
+  }
+ ]
+}

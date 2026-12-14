@@ -1,0 +1,174 @@
+{
+ "setCode": "FDN",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 0.62,
+   "evPerBox": 18.53,
+   "coveragePct": 32,
+   "pricedOutcomes": 6,
+   "totalOutcomes": 19,
+   "outcomes": [
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Borderless rare",
+     "ev": 0.2852,
+     "avgPrice": 3.7,
+     "poolMatched": 43
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Borderless mythic rare",
+     "ev": 0.1949,
+     "avgPrice": 12.99,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Non-foil wildcard of any rarity",
+     "label": "Borderless rare",
+     "ev": 0.0593,
+     "avgPrice": 3.7,
+     "poolMatched": 43
+    },
+    {
+     "slot": "Non-foil wildcard of any rarity",
+     "label": "Borderless mythic rare",
+     "ev": 0.039,
+     "avgPrice": 12.99,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Non-foil wildcard of any rarity",
+     "label": "Borderless common",
+     "ev": 0.0045,
+     "avgPrice": 0.25,
+     "poolMatched": 2
+    },
+    {
+     "slot": "Non-foil wildcard of any rarity",
+     "label": "Borderless uncommon",
+     "ev": 0.035,
+     "avgPrice": 1.46,
+     "poolMatched": 8
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 34.23,
+   "evPerBox": 410.81,
+   "coveragePct": 71,
+   "pricedOutcomes": 15,
+   "totalOutcomes": 21,
+   "outcomes": [
+    {
+     "slot": "Traditional foil common cards",
+     "label": "Common (traditional foil)",
+     "ev": 1.5656,
+     "avgPrice": 0.36,
+     "poolMatched": 99
+    },
+    {
+     "slot": "Traditional foil common cards",
+     "label": "Borderless common (traditional foil)",
+     "ev": 0.0294,
+     "avgPrice": 0.28,
+     "poolMatched": 2
+    },
+    {
+     "slot": "Traditional foil uncommon cards",
+     "label": "Borderless uncommon (traditional foil)",
+     "ev": 0.6953,
+     "avgPrice": 2.38,
+     "poolMatched": 8
+    },
+    {
+     "slot": "Traditional foil regular frame rare or mythic rare cards",
+     "label": "Rare (traditional foil)",
+     "ev": 3.0781,
+     "avgPrice": 1.8,
+     "poolMatched": 65
+    },
+    {
+     "slot": "Traditional foil regular frame rare or mythic rare cards",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 4.7163,
+     "avgPrice": 16.49,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Non-foil borderless or extended-art rare or mythic rare cards",
+     "label": "Borderless rare (non-foil)",
+     "ev": 3.4225,
+     "avgPrice": 3.7,
+     "poolMatched": 43
+    },
+    {
+     "slot": "Non-foil borderless or extended-art rare or mythic rare cards",
+     "label": "Borderless mythic rare (non-foil)",
+     "ev": 2.3904,
+     "avgPrice": 12.99,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Non-foil borderless or extended-art rare or mythic rare cards",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 1.9186,
+     "avgPrice": 2.41,
+     "poolMatched": 37
+    },
+    {
+     "slot": "Non-foil borderless or extended-art rare or mythic rare cards",
+     "label": "Extended-art mythic rare (non-foil)",
+     "ev": 1.0959,
+     "avgPrice": 11.42,
+     "poolMatched": 9
+    },
+    {
+     "slot": "Traditional foil borderless or extended-art card, mana foil, Japan Showcase, Special Guests, or fracture foil",
+     "label": "Borderless rare (traditional foil)",
+     "ev": 2.8526,
+     "avgPrice": 8.27,
+     "poolMatched": 43
+    },
+    {
+     "slot": "Traditional foil borderless or extended-art card, mana foil, Japan Showcase, Special Guests, or fracture foil",
+     "label": "Borderless mythic rare (traditional foil)",
+     "ev": 1.5334,
+     "avgPrice": 22.55,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Traditional foil borderless or extended-art card, mana foil, Japan Showcase, Special Guests, or fracture foil",
+     "label": "Extended-art rare (traditional foil)",
+     "ev": 0.9608,
+     "avgPrice": 3.25,
+     "poolMatched": 38
+    },
+    {
+     "slot": "Traditional foil borderless or extended-art card, mana foil, Japan Showcase, Special Guests, or fracture foil",
+     "label": "Extended-art mythic rare (traditional foil)",
+     "ev": 0.5011,
+     "avgPrice": 13.92,
+     "poolMatched": 9
+    },
+    {
+     "slot": "Traditional foil borderless or extended-art card, mana foil, Japan Showcase, Special Guests, or fracture foil",
+     "label": "Japan Showcase mythic rare (traditional foil)",
+     "ev": 8.5267,
+     "avgPrice": 94.74,
+     "poolMatched": 10
+    },
+    {
+     "slot": "Traditional foil borderless or extended-art card, mana foil, Japan Showcase, Special Guests, or fracture foil",
+     "label": "Japan Showcase mythic rare (fracture foil)",
+     "ev": 0.9474,
+     "avgPrice": 94.74,
+     "poolMatched": 10
+    }
+   ]
+  }
+ ]
+}

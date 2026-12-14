@@ -1,0 +1,62 @@
+{
+ "setCode": "MH2",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Draft Booster",
+   "evPerPack": 7.24,
+   "evPerBox": 260.52,
+   "coveragePct": 50,
+   "pricedOutcomes": 3,
+   "totalOutcomes": 6,
+   "outcomes": [
+    {
+     "slot": "Common cards",
+     "label": "Traditional foil card of any rarity (replaces a common)",
+     "ev": 1.0292,
+     "avgPrice": 0.31,
+     "poolMatched": 106
+    },
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 1.2051,
+     "avgPrice": 0.4,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare or mythic rare (regular)",
+     "ev": 5.0023,
+     "avgPrice": 5.5,
+     "poolMatched": 105
+    }
+   ]
+  },
+  {
+   "type": "Set Booster",
+   "evPerPack": 2.06,
+   "evPerBox": 61.81,
+   "coveragePct": 22,
+   "pricedOutcomes": 2,
+   "totalOutcomes": 9,
+   "outcomes": [
+    {
+     "slot": "Common or uncommon cards",
+     "label": "Common or uncommon",
+     "ev": 1.8451,
+     "avgPrice": 0.31,
+     "poolMatched": 206
+    },
+    {
+     "slot": "Wildcard card",
+     "label": "Common or uncommon",
+     "ev": 0.2153,
+     "avgPrice": 0.31,
+     "poolMatched": 206
+    }
+   ]
+  }
+ ]
+}

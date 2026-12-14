@@ -1,0 +1,97 @@
+{
+ "setCode": "2X2",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Draft Booster",
+   "evPerPack": 20.73,
+   "evPerBox": 497.41,
+   "coveragePct": 60,
+   "pricedOutcomes": 3,
+   "totalOutcomes": 5,
+   "outcomes": [
+    {
+     "slot": "Common cards",
+     "label": "Common",
+     "ev": 1.9817,
+     "avgPrice": 0.25,
+     "poolMatched": 92
+    },
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 1.362,
+     "avgPrice": 0.45,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Rare and/or mythic rare cards",
+     "label": "Rare or mythic rare",
+     "ev": 17.3818,
+     "avgPrice": 8.69,
+     "poolMatched": 160
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 68.74,
+   "evPerBox": 274.97,
+   "coveragePct": 70,
+   "pricedOutcomes": 7,
+   "totalOutcomes": 10,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.3736,
+     "avgPrice": 0.27,
+     "poolMatched": 91
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.0383,
+     "avgPrice": 0.52,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Non-foil borderless commons and/or uncommons",
+     "label": "Borderless common or uncommon (non-foil)",
+     "ev": 2.3807,
+     "avgPrice": 1.19,
+     "poolMatched": 30
+    },
+    {
+     "slot": "Traditional foil borderless commons and/or uncommons",
+     "label": "Borderless common or uncommon (traditional foil)",
+     "ev": 3.688,
+     "avgPrice": 1.84,
+     "poolMatched": 30
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Rare or mythic rare (traditional foil)",
+     "ev": 10.9748,
+     "avgPrice": 10.97,
+     "poolMatched": 160
+    },
+    {
+     "slot": "Foil-etched rare or mythic rare",
+     "label": "Rare or mythic rare (foil-etched)",
+     "ev": 18.3929,
+     "avgPrice": 18.39,
+     "poolMatched": 160
+    },
+    {
+     "slot": "Traditional foil borderless rare or mythic rare, or textured foil mythic rare",
+     "label": "Borderless rare or mythic rare (traditional foil)",
+     "ev": 30.8951,
+     "avgPrice": 31.85,
+     "poolMatched": 50
+    }
+   ]
+  }
+ ]
+}

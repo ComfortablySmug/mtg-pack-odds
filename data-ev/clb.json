@@ -1,0 +1,86 @@
+{
+ "setCode": "CLB",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Draft Booster",
+   "evPerPack": 3.58,
+   "evPerBox": 86.03,
+   "coveragePct": 20,
+   "pricedOutcomes": 1,
+   "totalOutcomes": 5,
+   "outcomes": [
+    {
+     "slot": "Nonlegendary rare or mythic rare",
+     "label": "Nonlegendary rare or mythic rare",
+     "ev": 3.5846,
+     "avgPrice": 3.58,
+     "poolMatched": 301
+    }
+   ]
+  },
+  {
+   "type": "Set Booster",
+   "evPerPack": 9.43,
+   "evPerBox": 282.89,
+   "coveragePct": 50,
+   "pricedOutcomes": 4,
+   "totalOutcomes": 8,
+   "outcomes": [
+    {
+     "slot": "Foil-etched legend or Background card",
+     "label": "Foil-etched legend or Background (rare or mythic rare)",
+     "ev": 0.4334,
+     "avgPrice": 1.3,
+     "poolMatched": 36
+    },
+    {
+     "slot": "Foil-etched legend or Background card",
+     "label": "Foil-etched legend or Background (common or uncommon)",
+     "ev": 0.4179,
+     "avgPrice": 0.63,
+     "poolMatched": 50
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare or mythic rare",
+     "ev": 3.5846,
+     "avgPrice": 3.58,
+     "poolMatched": 301
+    },
+    {
+     "slot": "Common and uncommon cards",
+     "label": "Common or uncommon",
+     "ev": 4.9937,
+     "avgPrice": 0.62,
+     "poolMatched": 349
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 1.93,
+   "evPerBox": 23.14,
+   "coveragePct": 67,
+   "pricedOutcomes": 2,
+   "totalOutcomes": 3,
+   "outcomes": [
+    {
+     "slot": "Foil-etched legend (common or uncommon)",
+     "label": "Foil-etched legend (common or uncommon)",
+     "ev": 0.6266,
+     "avgPrice": 0.63,
+     "poolMatched": 50
+    },
+    {
+     "slot": "Foil-etched legend (rare or mythic rare)",
+     "label": "Foil-etched legend (rare or mythic rare)",
+     "ev": 1.3014,
+     "avgPrice": 1.3,
+     "poolMatched": 36
+    }
+   ]
+  }
+ ]
+}

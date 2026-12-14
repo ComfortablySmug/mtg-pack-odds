@@ -190,3 +190,73 @@ object OddsRepository {
         return sorted
     }
 }
+
+// ---------- Expected value (Scryfall prices, precomputed per set) ----------
+
+data class EvPack(
+    val type: String,
+    val evPerPack: Double,
+    val evPerBox: Double?,
+    val coveragePct: Int,
+    val pricedOutcomes: Int,
+    val totalOutcomes: Int
+)
+
+data class EvSet(
+    val setCode: String,
+    val generatedAt: String?,
+    val packs: List<EvPack>
+)
+
+fun formatMoney(v: Double): String =
+    "$" + String.format(java.util.Locale.US, "%,.2f", v)
+
+object EvRepository {
+    @Volatile
+    private var cached: Map<String, EvSet>? = null
+
+    fun load(context: Context): Map<String, EvSet> {
+        cached?.let { return it }
+        val result = mutableMapOf<String, EvSet>()
+        try {
+            val indexText = context.assets.open("ev/index.json").bufferedReader().use { it.readText() }
+            val files = JSONObject(indexText).optJSONArray("files")
+            if (files != null) {
+                for (i in 0 until files.length()) {
+                    val name = files.optString(i)
+                    try {
+                        val text = context.assets.open("ev/$name").bufferedReader().use { it.readText() }
+                        val o = JSONObject(text)
+                        val packs = mutableListOf<EvPack>()
+                        val pArr = o.optJSONArray("packs")
+                        if (pArr != null) {
+                            for (j in 0 until pArr.length()) {
+                                val p = pArr.getJSONObject(j)
+                                packs.add(
+                                    EvPack(
+                                        type = p.optString("type", ""),
+                                        evPerPack = p.optDouble("evPerPack", 0.0),
+                                        evPerBox = if (p.has("evPerBox") && !p.isNull("evPerBox")) p.optDouble("evPerBox") else null,
+                                        coveragePct = p.optInt("coveragePct", 0),
+                                        pricedOutcomes = p.optInt("pricedOutcomes", 0),
+                                        totalOutcomes = p.optInt("totalOutcomes", 0)
+                                    )
+                                )
+                            }
+                        }
+                        val code = o.optString("setCode", "")
+                        if (code.isNotEmpty()) {
+                            result[code] = EvSet(code, optStringOrNull(o, "generatedAt"), packs)
+                        }
+                    } catch (e: Exception) {
+                        // Skip a malformed EV file.
+                    }
+                }
+            }
+        } catch (e: Exception) {
+            // No EV data bundled: cards simply don't show.
+        }
+        cached = result
+        return result
+    }
+}

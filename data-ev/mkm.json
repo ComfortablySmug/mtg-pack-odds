@@ -1,0 +1,160 @@
+{
+ "setCode": "MKM",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 1.15,
+   "evPerBox": 34.62,
+   "coveragePct": 29,
+   "pricedOutcomes": 4,
+   "totalOutcomes": 14,
+   "outcomes": [
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 0.7188,
+     "avgPrice": 0.24,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare dual land (borderless)",
+     "ev": 0.3143,
+     "avgPrice": 15.11,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Basic land card",
+     "label": "Full-art impossible basic land (non-foil)",
+     "ev": 0.0949,
+     "avgPrice": 0.36,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Basic land card",
+     "label": "Full-art impossible basic land (traditional foil)",
+     "ev": 0.0258,
+     "avgPrice": 0.41,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 15.57,
+   "evPerBox": 186.79,
+   "coveragePct": 38,
+   "pricedOutcomes": 15,
+   "totalOutcomes": 40,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 0.8879,
+     "avgPrice": 0.22,
+     "poolMatched": 86
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.0497,
+     "avgPrice": 0.35,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil full-art impossible basic land",
+     "label": "Full-art impossible basic land (traditional foil)",
+     "ev": 0.408,
+     "avgPrice": 0.41,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Rare (traditional foil)",
+     "ev": 2.074,
+     "avgPrice": 2.77,
+     "poolMatched": 70
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 0.448,
+     "avgPrice": 3.58,
+     "poolMatched": 23
+    },
+    {
+     "slot": "Non-foil extended-art rare or mythic rare",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 0.9955,
+     "avgPrice": 1.06,
+     "poolMatched": 29
+    },
+    {
+     "slot": "Non-foil extended-art rare or mythic rare",
+     "label": "Extended-art mythic rare (non-foil)",
+     "ev": 0.0753,
+     "avgPrice": 1.17,
+     "poolMatched": 4
+    },
+    {
+     "slot": "Commander (MKC) extended-art rare or mythic rare",
+     "label": "Commander extended-art rare (non-foil)",
+     "ev": 0.8312,
+     "avgPrice": 1.06,
+     "poolMatched": 29
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Borderless rare (non-foil)",
+     "ev": 3.778,
+     "avgPrice": 15.11,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Borderless mythic rare (non-foil)",
+     "ev": 0.0062,
+     "avgPrice": 0.54,
+     "poolMatched": 1
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Showcase dossier mythic rare with invisible ink",
+     "ev": 0.5303,
+     "avgPrice": 6.31,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Borderless rare (traditional foil)",
+     "ev": 3.8944,
+     "avgPrice": 29.73,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Borderless mythic rare (traditional foil)",
+     "ev": 0.0052,
+     "avgPrice": 0.86,
+     "poolMatched": 1
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Extended-art rare (traditional foil)",
+     "ev": 0.5379,
+     "avgPrice": 1.62,
+     "poolMatched": 30
+    },
+    {
+     "slot": "Traditional foil Booster Fun rare or mythic rare",
+     "label": "Extended-art mythic rare (traditional foil)",
+     "ev": 0.0444,
+     "avgPrice": 1.48,
+     "poolMatched": 4
+    }
+   ]
+  }
+ ]
+}

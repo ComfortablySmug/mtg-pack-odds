@@ -1,0 +1,65 @@
+{
+ "setCode": "NEO",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Draft Booster",
+   "evPerPack": 0.94,
+   "evPerBox": 33.76,
+   "coveragePct": 33,
+   "pricedOutcomes": 1,
+   "totalOutcomes": 3,
+   "outcomes": [
+    {
+     "slot": "Basic land slot",
+     "label": "Full-art ukiyo-e basic land (non-foil)",
+     "ev": 0.9377,
+     "avgPrice": 2.82,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Set Booster",
+   "evPerPack": 0.99,
+   "evPerBox": 29.84,
+   "coveragePct": 50,
+   "pricedOutcomes": 2,
+   "totalOutcomes": 4,
+   "outcomes": [
+    {
+     "slot": "Basic land slot",
+     "label": "Full-art ukiyo-e basic land (non-foil)",
+     "ev": 0.9377,
+     "avgPrice": 2.82,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Basic land slot",
+     "label": "Basic land (traditional foil)",
+     "ev": 0.0568,
+     "avgPrice": 0.28,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 4.34,
+   "evPerBox": 52.08,
+   "coveragePct": 50,
+   "pricedOutcomes": 1,
+   "totalOutcomes": 2,
+   "outcomes": [
+    {
+     "slot": "Full-art ukiyo-e basic land (traditional foil)",
+     "label": "Full-art ukiyo-e basic land (traditional foil)",
+     "ev": 4.34,
+     "avgPrice": 4.34,
+     "poolMatched": 5
+    }
+   ]
+  }
+ ]
+}

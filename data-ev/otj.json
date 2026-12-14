@@ -1,0 +1,188 @@
+{
+ "setCode": "OTJ",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 11.78,
+   "evPerBox": 353.47,
+   "coveragePct": 44,
+   "pricedOutcomes": 7,
+   "totalOutcomes": 16,
+   "outcomes": [
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 0.93,
+     "avgPrice": 0.31,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Wildcard is a rare or mythic rare",
+     "ev": 0.195,
+     "avgPrice": 2.34,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Booster Fun rare or mythic rare",
+     "ev": 0.0585,
+     "avgPrice": 2.34,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Breaking News (OTP) card",
+     "label": "Breaking News uncommon",
+     "ev": 0.1081,
+     "avgPrice": 0.16,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Breaking News (OTP) card",
+     "label": "Breaking News rare or mythic rare",
+     "ev": 10.4574,
+     "avgPrice": 31.4,
+     "poolMatched": 45
+    },
+    {
+     "slot": "Land card",
+     "label": "Western landscape basic land (non-foil)",
+     "ev": 0.0258,
+     "avgPrice": 0.19,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Western landscape basic land (traditional foil)",
+     "ev": 0.0075,
+     "avgPrice": 0.23,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 24.44,
+   "evPerBox": 293.23,
+   "coveragePct": 76,
+   "pricedOutcomes": 16,
+   "totalOutcomes": 21,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 0.9121,
+     "avgPrice": 0.23,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.3329,
+     "avgPrice": 0.44,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil full-art Western landscape basic land",
+     "label": "Full-art Western landscape basic land (traditional foil)",
+     "ev": 0.426,
+     "avgPrice": 0.43,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Non-foil Breaking News (OTP) uncommon",
+     "label": "Breaking News uncommon (non-foil)",
+     "ev": 0.162,
+     "avgPrice": 0.16,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil Breaking News (OTP) uncommon",
+     "label": "Breaking News uncommon (traditional foil)",
+     "ev": 0.2285,
+     "avgPrice": 0.23,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare from OTJ or BIG",
+     "label": "Rare or mythic rare from OTJ or BIG (traditional foil)",
+     "ev": 2.7919,
+     "avgPrice": 2.79,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Non-foil Breaking News (OTP) rare or mythic rare",
+     "label": "Breaking News rare or mythic rare (non-foil)",
+     "ev": 3.4233,
+     "avgPrice": 3.42,
+     "poolMatched": 45
+    },
+    {
+     "slot": "Traditional foil Booster Fun / OTP / SPG rare or mythic rare",
+     "label": "OTJ extended-art rare or mythic rare (traditional foil)",
+     "ev": 2.42,
+     "avgPrice": 5.76,
+     "poolMatched": 61
+    },
+    {
+     "slot": "Traditional foil Booster Fun / OTP / SPG rare or mythic rare",
+     "label": "Breaking News (OTP) rare or mythic rare (traditional foil)",
+     "ev": 9.324,
+     "avgPrice": 32.15,
+     "poolMatched": 45
+    },
+    {
+     "slot": "Traditional foil Booster Fun / OTP / SPG rare or mythic rare",
+     "label": "Wanted poster rare or mythic rare (traditional foil)",
+     "ev": 0.1675,
+     "avgPrice": 2.79,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil Booster Fun / OTP / SPG rare or mythic rare",
+     "label": "BIG extended-art mythic rare (traditional foil)",
+     "ev": 0.9097,
+     "avgPrice": 18.19,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Traditional foil Booster Fun / OTP / SPG rare or mythic rare",
+     "label": "BIG vault frame mythic rare (traditional foil)",
+     "ev": 0.3389,
+     "avgPrice": 6.78,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil Booster Fun / OTP / SPG rare or mythic rare",
+     "label": "Borderless rare or mythic rare (traditional foil)",
+     "ev": 0.2044,
+     "avgPrice": 5.11,
+     "poolMatched": 19
+    },
+    {
+     "slot": "Traditional foil Booster Fun / OTP / SPG rare or mythic rare",
+     "label": "Special Guests (SPG) mythic rare (traditional foil)",
+     "ev": 0.8123,
+     "avgPrice": 27.08,
+     "poolMatched": 136
+    },
+    {
+     "slot": "Traditional foil Booster Fun / OTP / SPG rare or mythic rare",
+     "label": "Textured foil Breaking News (OTP) mythic rare",
+     "ev": 0.9145,
+     "avgPrice": 91.45,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil Booster Fun / OTP / SPG rare or mythic rare",
+     "label": "Raised foil vault frame mythic rare",
+     "ev": 0.0678,
+     "avgPrice": 6.78,
+     "poolMatched": 20
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "setCode": "RVR",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Draft Booster",
+   "evPerPack": 8.71,
+   "evPerBox": 313.59,
+   "coveragePct": 33,
+   "pricedOutcomes": 3,
+   "totalOutcomes": 9,
+   "outcomes": [
+    {
+     "slot": "Common cards",
+     "label": "Traditional foil card of any rarity (replaces a common)",
+     "ev": 0.8389,
+     "avgPrice": 0.28,
+     "poolMatched": 111
+    },
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 2.4878,
+     "avgPrice": 0.71,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare or mythic rare",
+     "ev": 5.384,
+     "avgPrice": 5.38,
+     "poolMatched": 102
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 28.1,
+   "evPerBox": 337.18,
+   "coveragePct": 39,
+   "pricedOutcomes": 12,
+   "totalOutcomes": 31,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.1298,
+     "avgPrice": 0.28,
+     "poolMatched": 111
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 2.8731,
+     "avgPrice": 0.96,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil retro frame common or uncommon",
+     "label": "Retro frame common (traditional foil)",
+     "ev": 0.3241,
+     "avgPrice": 0.58,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Non-foil retro frame commons and/or uncommons",
+     "label": "Retro frame common (non-foil)",
+     "ev": 0.3045,
+     "avgPrice": 0.27,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 1.5719,
+     "avgPrice": 13.1,
+     "poolMatched": 23
+    },
+    {
+     "slot": "Non-foil retro frame rare or mythic rare",
+     "label": "Retro frame rare (non-foil)",
+     "ev": 4.0173,
+     "avgPrice": 5.28,
+     "poolMatched": 58
+    },
+    {
+     "slot": "Non-foil retro frame rare or mythic rare",
+     "label": "Retro frame mythic rare (non-foil)",
+     "ev": 0.8838,
+     "avgPrice": 12.11,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Non-foil borderless rare or mythic rare",
+     "label": "Borderless anime rare (non-foil)",
+     "ev": 5.7138,
+     "avgPrice": 10.99,
+     "poolMatched": 27
+    },
+    {
+     "slot": "Non-foil borderless rare or mythic rare",
+     "label": "Borderless anime mythic rare (non-foil)",
+     "ev": 2.7512,
+     "avgPrice": 18.34,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Traditional foil retro frame, borderless, or serialized rare or mythic rare",
+     "label": "Retro frame rare (traditional foil)",
+     "ev": 6.1962,
+     "avgPrice": 11.23,
+     "poolMatched": 59
+    },
+    {
+     "slot": "Traditional foil retro frame, borderless, or serialized rare or mythic rare",
+     "label": "Retro frame mythic rare (traditional foil)",
+     "ev": 0.8326,
+     "avgPrice": 15.71,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Traditional foil retro frame, borderless, or serialized rare or mythic rare",
+     "label": "Borderless anime mythic rare (traditional foil)",
+     "ev": 1.4998,
+     "avgPrice": 37.49,
+     "poolMatched": 13
+    }
+   ]
+  }
+ ]
+}

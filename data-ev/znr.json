@@ -1,0 +1,59 @@
+{
+ "setCode": "ZNR",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Collector Booster",
+   "evPerPack": 10.48,
+   "evPerBox": 125.75,
+   "coveragePct": 60,
+   "pricedOutcomes": 6,
+   "totalOutcomes": 10,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons (standard frame)",
+     "label": "Common (traditional foil)",
+     "ev": 1.0972,
+     "avgPrice": 0.22,
+     "poolMatched": 106
+    },
+    {
+     "slot": "Traditional foil uncommons (standard frame)",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.357,
+     "avgPrice": 0.68,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil showcase common or uncommon",
+     "label": "Showcase common or uncommon (traditional foil)",
+     "ev": 0.324,
+     "avgPrice": 0.32,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Non-foil showcase commons or uncommons",
+     "label": "Showcase common or uncommon (non-foil)",
+     "ev": 0.448,
+     "avgPrice": 0.22,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare (standard frame)",
+     "label": "Rare or mythic rare (traditional foil)",
+     "ev": 3.26,
+     "avgPrice": 3.26,
+     "poolMatched": 84
+    },
+    {
+     "slot": "Non-foil extended-art rare or mythic rare",
+     "label": "Extended-art rare or mythic rare (non-foil)",
+     "ev": 3.993,
+     "avgPrice": 3.99,
+     "poolMatched": 66
+    }
+   ]
+  }
+ ]
+}

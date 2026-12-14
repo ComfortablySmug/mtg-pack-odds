@@ -1,0 +1,545 @@
+{
+ "setCode": "TLA",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 4.84,
+   "evPerBox": 145.32,
+   "coveragePct": 84,
+   "pricedOutcomes": 43,
+   "totalOutcomes": 51,
+   "outcomes": [
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.0077,
+     "avgPrice": 0.18,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.1752,
+     "avgPrice": 0.24,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare (main set)",
+     "ev": 0.1923,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare (main set)",
+     "ev": 0.209,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare scene card",
+     "ev": 0.0115,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare scene card",
+     "ev": 0.0804,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare field notes card",
+     "ev": 0.0115,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare field notes card",
+     "ev": 0.0804,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare battle pose card",
+     "ev": 0.0115,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare battle pose card",
+     "ev": 0.0804,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare elemental frame card",
+     "ev": 0.0115,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare elemental frame card",
+     "ev": 0.0804,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare borderless double-faced Saga card",
+     "ev": 0.1644,
+     "avgPrice": 16.44,
+     "poolMatched": 19
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 0.9213,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (main set)",
+     "ev": 1.013,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare scene card",
+     "ev": 0.0184,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare scene card",
+     "ev": 0.0804,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare field notes card",
+     "ev": 0.0161,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare field notes card",
+     "ev": 0.0804,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare battle pose card",
+     "ev": 0.0115,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare battle pose card",
+     "ev": 0.0804,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare elemental frame card",
+     "ev": 0.0276,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare elemental frame card",
+     "ev": 0.0804,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare borderless double-faced Saga card",
+     "ev": 0.1644,
+     "avgPrice": 16.44,
+     "poolMatched": 19
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common (main set, traditional foil)",
+     "ev": 0.155,
+     "avgPrice": 0.29,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon (main set, traditional foil)",
+     "ev": 0.1248,
+     "avgPrice": 0.34,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.0924,
+     "avgPrice": 1.38,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 0.1123,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare scene card (traditional foil)",
+     "ev": 0.0138,
+     "avgPrice": 1.38,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare scene card (traditional foil)",
+     "ev": 0.0936,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare field notes card (traditional foil)",
+     "ev": 0.0138,
+     "avgPrice": 1.38,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare field notes card (traditional foil)",
+     "ev": 0.0936,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare battle pose card (traditional foil)",
+     "ev": 0.0138,
+     "avgPrice": 1.38,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare battle pose card (traditional foil)",
+     "ev": 0.0936,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare elemental frame card (traditional foil)",
+     "ev": 0.0138,
+     "avgPrice": 1.38,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare elemental frame card (traditional foil)",
+     "ev": 0.0936,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare borderless double-faced Saga card (traditional foil)",
+     "ev": 0.2146,
+     "avgPrice": 21.46,
+     "poolMatched": 19
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (non-foil)",
+     "ev": 0.0388,
+     "avgPrice": 0.19,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Avatar's journey basic land (non-foil)",
+     "ev": 0.0194,
+     "avgPrice": 0.19,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Appa basic land (non-foil)",
+     "ev": 0.0194,
+     "avgPrice": 0.19,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (traditional foil)",
+     "ev": 0.0136,
+     "avgPrice": 0.27,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Avatar's journey basic land (traditional foil)",
+     "ev": 0.0068,
+     "avgPrice": 0.27,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Appa basic land (traditional foil)",
+     "ev": 0.0068,
+     "avgPrice": 0.27,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 10.67,
+   "evPerBox": 128.0,
+   "coveragePct": 67,
+   "pricedOutcomes": 31,
+   "totalOutcomes": 46,
+   "outcomes": [
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.0203,
+     "avgPrice": 0.34,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Traditional foil basic land",
+     "label": "Full-art Appa basic land (traditional foil)",
+     "ev": 0.199,
+     "avgPrice": 0.4,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil basic land",
+     "label": "Avatar's journey basic land (traditional foil)",
+     "ev": 0.136,
+     "avgPrice": 0.27,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare (main set)",
+     "label": "Rare (traditional foil)",
+     "ev": 1.1819,
+     "avgPrice": 1.38,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare (main set)",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 1.3385,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil TLE rare or mythic rare",
+     "label": "Extended-art TLE rare from Jumpstart (traditional foil)",
+     "ev": 0.7475,
+     "avgPrice": 2.31,
+     "poolMatched": 29
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Rare scene card (non-foil)",
+     "ev": 0.0898,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Mythic rare scene card (non-foil)",
+     "ev": 0.0884,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Rare field notes card (non-foil)",
+     "ev": 0.0795,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Mythic rare field notes card (non-foil)",
+     "ev": 0.2412,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Rare battle pose card (non-foil)",
+     "ev": 0.015,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Mythic rare battle pose card (non-foil)",
+     "ev": 0.0804,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Rare elemental frame card (non-foil)",
+     "ev": 0.1347,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Mythic rare elemental frame card (non-foil)",
+     "ev": 0.0884,
+     "avgPrice": 8.04,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Mythic rare borderless double-faced Saga card (non-foil)",
+     "ev": 0.3617,
+     "avgPrice": 16.44,
+     "poolMatched": 19
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Extended-art rare from main set (non-foil)",
+     "ev": 0.5805,
+     "avgPrice": 2.4,
+     "poolMatched": 28
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Extended-art mythic rare from main set (non-foil)",
+     "ev": 0.1116,
+     "avgPrice": 11.16,
+     "poolMatched": 1
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Extended-art rare from Jumpstart (non-foil)",
+     "ev": 0.5805,
+     "avgPrice": 2.4,
+     "poolMatched": 28
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Extended-art mythic rare from Jumpstart (non-foil)",
+     "ev": 0.5357,
+     "avgPrice": 11.16,
+     "poolMatched": 1
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare",
+     "label": "Rare new-to-Magic card from Scene Boxes (non-foil)",
+     "ev": 0.1198,
+     "avgPrice": 1.15,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Rare scene card (foil)",
+     "ev": 0.1765,
+     "avgPrice": 1.38,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Mythic rare scene card (foil)",
+     "ev": 0.1685,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Rare field notes card (foil)",
+     "ev": 0.1572,
+     "avgPrice": 1.38,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Mythic rare field notes card (foil)",
+     "ev": 0.468,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Rare battle pose card (traditional foil)",
+     "ev": 0.029,
+     "avgPrice": 1.38,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Mythic rare battle pose card (traditional foil)",
+     "ev": 0.131,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Rare elemental frame card (foil)",
+     "ev": 0.2648,
+     "avgPrice": 1.38,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Mythic rare elemental frame card (foil)",
+     "ev": 0.1685,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Mythic rare double-faced Saga card (foil)",
+     "ev": 0.337,
+     "avgPrice": 9.36,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Extended-art rare from main set (foil)",
+     "ev": 0.9206,
+     "avgPrice": 2.31,
+     "poolMatched": 29
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare",
+     "label": "Extended-art mythic rare from main set (foil)",
+     "ev": 0.1152,
+     "avgPrice": 11.52,
+     "poolMatched": 1
+    }
+   ]
+  }
+ ]
+}

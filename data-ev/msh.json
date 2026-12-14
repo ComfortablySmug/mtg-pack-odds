@@ -1,0 +1,489 @@
+{
+ "setCode": "MSH",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 3.1,
+   "evPerBox": 92.97,
+   "coveragePct": 75,
+   "pricedOutcomes": 36,
+   "totalOutcomes": 48,
+   "outcomes": [
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.0164,
+     "avgPrice": 0.13,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.1234,
+     "avgPrice": 0.19,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare (main set)",
+     "ev": 0.0953,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare (main set)",
+     "ev": 0.1363,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare scene card",
+     "ev": 0.0057,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare scene card",
+     "ev": 0.0649,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare logo card",
+     "ev": 0.0057,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare logo card",
+     "ev": 0.0649,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare panel card",
+     "ev": 0.0057,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare panel card",
+     "ev": 0.0649,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare borderless land",
+     "ev": 0.0275,
+     "avgPrice": 2.75,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 0.4315,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (main set)",
+     "ev": 1.0771,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare scene card",
+     "ev": 0.0057,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare scene card",
+     "ev": 0.0519,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare logo card",
+     "ev": 0.0136,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare logo card",
+     "ev": 0.0454,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare panel card",
+     "ev": 0.0108,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare panel card",
+     "ev": 0.0649,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common (main set, traditional foil)",
+     "ev": 0.137,
+     "avgPrice": 0.23,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon (main set, traditional foil)",
+     "ev": 0.098,
+     "avgPrice": 0.33,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.0481,
+     "avgPrice": 0.81,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 0.1077,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare scene card (traditional foil)",
+     "ev": 0.0081,
+     "avgPrice": 0.81,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare scene card (traditional foil)",
+     "ev": 0.0897,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare logo card (traditional foil)",
+     "ev": 0.0081,
+     "avgPrice": 0.81,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare logo card (traditional foil)",
+     "ev": 0.0897,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare panel card (traditional foil)",
+     "ev": 0.0081,
+     "avgPrice": 0.81,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare panel card (traditional foil)",
+     "ev": 0.0897,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare borderless land (traditional foil)",
+     "ev": 0.0336,
+     "avgPrice": 3.36,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (non-foil)",
+     "ev": 0.028,
+     "avgPrice": 0.14,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (traditional foil)",
+     "ev": 0.0068,
+     "avgPrice": 0.14,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "City calm basic land (non-foil)",
+     "ev": 0.014,
+     "avgPrice": 0.14,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "City calm basic land (traditional foil)",
+     "ev": 0.0034,
+     "avgPrice": 0.14,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "City chaos basic land (non-foil)",
+     "ev": 0.014,
+     "avgPrice": 0.14,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "City chaos basic land (traditional foil)",
+     "ev": 0.0034,
+     "avgPrice": 0.14,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 7.04,
+   "evPerBox": 84.53,
+   "coveragePct": 67,
+   "pricedOutcomes": 30,
+   "totalOutcomes": 45,
+   "outcomes": [
+    {
+     "slot": "Traditional foil common cards",
+     "label": "Common (traditional foil)",
+     "ev": 0.6105,
+     "avgPrice": 0.23,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil uncommon cards",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.6622,
+     "avgPrice": 0.33,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil basic land",
+     "label": "City calm basic land (traditional foil)",
+     "ev": 0.068,
+     "avgPrice": 0.14,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil basic land",
+     "label": "City chaos basic land (traditional foil)",
+     "ev": 0.068,
+     "avgPrice": 0.14,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.3666,
+     "avgPrice": 0.81,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 0.8436,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Double-faced mythic rare scene card (traditional foil)",
+     "ev": 0.1256,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Double-faced mythic rare logo card (traditional foil)",
+     "ev": 0.1256,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Rare new-to-Magic card from Jumpstart Boosters (traditional foil)",
+     "ev": 0.2754,
+     "avgPrice": 0.81,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Mythic rare new-to-Magic card from Jumpstart Boosters (traditional foil)",
+     "ev": 0.368,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Rare reprint card from Jumpstart Boosters (traditional foil)",
+     "ev": 0.0244,
+     "avgPrice": 0.81,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Mythic rare new-to-Magic card from Welcome Decks (traditional foil)",
+     "ev": 0.1705,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun card",
+     "label": "Extended-art rare (main set, non-foil)",
+     "ev": 0.2543,
+     "avgPrice": 0.91,
+     "poolMatched": 24
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun card",
+     "label": "Extended-art mythic rare (main set, non-foil)",
+     "ev": 0.0765,
+     "avgPrice": 3.33,
+     "poolMatched": 4
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun card",
+     "label": "Rare scene card (non-foil)",
+     "ev": 0.0363,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare scene card (non-foil)",
+     "ev": 0.318,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun card",
+     "label": "Rare logo card (non-foil)",
+     "ev": 0.0856,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare logo card (non-foil)",
+     "ev": 0.2985,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun card",
+     "label": "Rare panel card (non-foil)",
+     "ev": 0.0686,
+     "avgPrice": 0.57,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare panel card (non-foil)",
+     "ev": 0.1687,
+     "avgPrice": 6.49,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun card",
+     "label": "Borderless rare land (non-foil)",
+     "ev": 0.0959,
+     "avgPrice": 1.65,
+     "poolMatched": 34
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Extended-art rare (main set, traditional foil)",
+     "ev": 0.3502,
+     "avgPrice": 1.1,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Extended-art mythic rare (main set, traditional foil)",
+     "ev": 0.0976,
+     "avgPrice": 3.62,
+     "poolMatched": 4
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Rare scene card (traditional foil)",
+     "ev": 0.0595,
+     "avgPrice": 0.81,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Mythic rare scene card (traditional foil)",
+     "ev": 0.359,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Rare logo card (traditional foil)",
+     "ev": 0.1401,
+     "avgPrice": 0.81,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Mythic rare logo card (traditional foil)",
+     "ev": 0.3231,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Rare panel card (traditional foil)",
+     "ev": 0.1132,
+     "avgPrice": 0.81,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Mythic rare panel card (traditional foil)",
+     "ev": 0.2692,
+     "avgPrice": 8.97,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Borderless rare land (traditional foil)",
+     "ev": 0.2217,
+     "avgPrice": 3.36,
+     "poolMatched": 35
+    }
+   ]
+  }
+ ]
+}

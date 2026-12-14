@@ -1,0 +1,233 @@
+{
+ "setCode": "CMM",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Draft Booster",
+   "evPerPack": 18.68,
+   "evPerBox": 448.32,
+   "coveragePct": 75,
+   "pricedOutcomes": 6,
+   "totalOutcomes": 8,
+   "outcomes": [
+    {
+     "slot": "Nonlegendary uncommon cards",
+     "label": "Nonlegendary uncommon",
+     "ev": 2.7091,
+     "avgPrice": 0.9,
+     "poolMatched": 218
+    },
+    {
+     "slot": "Legendary uncommon cards",
+     "label": "Legendary uncommon",
+     "ev": 1.8061,
+     "avgPrice": 0.9,
+     "poolMatched": 218
+    },
+    {
+     "slot": "Legendary rare or mythic rare card",
+     "label": "Legendary rare or mythic rare",
+     "ev": 5.8133,
+     "avgPrice": 5.81,
+     "poolMatched": 347
+    },
+    {
+     "slot": "Nonlegendary rare or mythic rare card",
+     "label": "Nonlegendary rare or mythic rare",
+     "ev": 5.8133,
+     "avgPrice": 5.81,
+     "poolMatched": 347
+    },
+    {
+     "slot": "Nonlegendary uncommon or rare/mythic rare card",
+     "label": "Nonlegendary uncommon",
+     "ev": 0.6023,
+     "avgPrice": 0.9,
+     "poolMatched": 218
+    },
+    {
+     "slot": "Nonlegendary uncommon or rare/mythic rare card",
+     "label": "Nonlegendary rare or mythic rare",
+     "ev": 1.9358,
+     "avgPrice": 5.81,
+     "poolMatched": 347
+    }
+   ]
+  },
+  {
+   "type": "Set Booster",
+   "evPerPack": 22.31,
+   "evPerBox": 669.4,
+   "coveragePct": 83,
+   "pricedOutcomes": 10,
+   "totalOutcomes": 12,
+   "outcomes": [
+    {
+     "slot": "Basic land (retro frame)",
+     "label": "Retro frame basic land (non-foil)",
+     "ev": 0.3808,
+     "avgPrice": 0.48,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Basic land (retro frame)",
+     "label": "Retro frame basic land (traditional foil)",
+     "ev": 0.2072,
+     "avgPrice": 1.04,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Borderless common or uncommon",
+     "label": "Borderless common or uncommon",
+     "ev": 2.1833,
+     "avgPrice": 2.18,
+     "poolMatched": 30
+    },
+    {
+     "slot": "Common cards",
+     "label": "Common",
+     "ev": 1.848,
+     "avgPrice": 0.46,
+     "poolMatched": 171
+    },
+    {
+     "slot": "Nonlegendary uncommon cards",
+     "label": "Nonlegendary uncommon",
+     "ev": 1.8061,
+     "avgPrice": 0.9,
+     "poolMatched": 218
+    },
+    {
+     "slot": "Legendary uncommon card",
+     "label": "Legendary uncommon",
+     "ev": 0.903,
+     "avgPrice": 0.9,
+     "poolMatched": 218
+    },
+    {
+     "slot": "Legendary uncommon or nonlegendary rare/mythic rare card",
+     "label": "Legendary uncommon",
+     "ev": 0.4515,
+     "avgPrice": 0.9,
+     "poolMatched": 218
+    },
+    {
+     "slot": "Legendary uncommon or nonlegendary rare/mythic rare card",
+     "label": "Nonlegendary rare or mythic rare",
+     "ev": 2.9067,
+     "avgPrice": 5.81,
+     "poolMatched": 347
+    },
+    {
+     "slot": "Legendary rare or mythic rare card",
+     "label": "Legendary rare or mythic rare",
+     "ev": 5.8133,
+     "avgPrice": 5.81,
+     "poolMatched": 347
+    },
+    {
+     "slot": "Nonlegendary rare or mythic rare card",
+     "label": "Nonlegendary rare or mythic rare",
+     "ev": 5.8133,
+     "avgPrice": 5.81,
+     "poolMatched": 347
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 84.66,
+   "evPerBox": 1015.97,
+   "coveragePct": 100,
+   "pricedOutcomes": 12,
+   "totalOutcomes": 12,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 2.12,
+     "avgPrice": 0.53,
+     "poolMatched": 135
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 2.0521,
+     "avgPrice": 1.03,
+     "poolMatched": 135
+    },
+    {
+     "slot": "Traditional foil retro frame basic land",
+     "label": "Retro frame basic land (traditional foil)",
+     "ev": 1.036,
+     "avgPrice": 1.04,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Non-foil borderless commons or uncommons",
+     "label": "Borderless common or uncommon (non-foil)",
+     "ev": 4.3667,
+     "avgPrice": 2.18,
+     "poolMatched": 30
+    },
+    {
+     "slot": "Traditional foil borderless common or uncommon",
+     "label": "Borderless common or uncommon (traditional foil)",
+     "ev": 4.611,
+     "avgPrice": 4.61,
+     "poolMatched": 30
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Rare or mythic rare (traditional foil)",
+     "ev": 10.6343,
+     "avgPrice": 10.63,
+     "poolMatched": 206
+    },
+    {
+     "slot": "Foil-etched rare or mythic rare",
+     "label": "Rare or mythic rare (foil-etched)",
+     "ev": 18.2568,
+     "avgPrice": 18.26,
+     "poolMatched": 174
+    },
+    {
+     "slot": "Extended-art rare or mythic rare (incl. Commander decks)",
+     "label": "Extended-art rare or mythic rare (non-foil)",
+     "ev": 6.4976,
+     "avgPrice": 8.12,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Extended-art rare or mythic rare (incl. Commander decks)",
+     "label": "Extended-art rare or mythic rare (traditional foil)",
+     "ev": 2.9636,
+     "avgPrice": 14.82,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Non-foil borderless rare or mythic rare",
+     "label": "Borderless rare or mythic rare (non-foil)",
+     "ev": 21.4917,
+     "avgPrice": 21.49,
+     "poolMatched": 52
+    },
+    {
+     "slot": "Traditional foil or textured foil rare or mythic rare",
+     "label": "Rare or mythic rare (traditional foil)",
+     "ev": 10.2089,
+     "avgPrice": 10.63,
+     "poolMatched": 206
+    },
+    {
+     "slot": "Traditional foil or textured foil rare or mythic rare",
+     "label": "Rare or mythic rare (textured foil)",
+     "ev": 0.4254,
+     "avgPrice": 10.63,
+     "poolMatched": 206
+    }
+   ]
+  }
+ ]
+}

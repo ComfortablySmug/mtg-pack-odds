@@ -1,0 +1,55 @@
+{
+ "setCode": "DMU",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Set Booster",
+   "evPerPack": 0.45,
+   "evPerBox": 13.42,
+   "coveragePct": 60,
+   "pricedOutcomes": 3,
+   "totalOutcomes": 5,
+   "outcomes": [
+    {
+     "slot": "Showcase stained-glass legendary uncommon (non-foil)",
+     "label": "Showcase stained-glass legendary uncommon (non-foil)",
+     "ev": 0.2225,
+     "avgPrice": 0.22,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Basic land slot",
+     "label": "Basic land (non-foil)",
+     "ev": 0.1785,
+     "avgPrice": 0.23,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Basic land slot",
+     "label": "Basic land (traditional foil)",
+     "ev": 0.0462,
+     "avgPrice": 0.22,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 0.25,
+   "evPerBox": 3.01,
+   "coveragePct": 14,
+   "pricedOutcomes": 1,
+   "totalOutcomes": 7,
+   "outcomes": [
+    {
+     "slot": "Showcase stained-glass legendary uncommon (traditional foil)",
+     "label": "Showcase stained-glass legendary uncommon (traditional foil)",
+     "ev": 0.2505,
+     "avgPrice": 0.25,
+     "poolMatched": 20
+    }
+   ]
+  }
+ ]
+}

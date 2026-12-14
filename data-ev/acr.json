@@ -1,0 +1,195 @@
+{
+ "setCode": "ACR",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Beyond Booster",
+   "evPerPack": 4.45,
+   "evPerBox": 106.79,
+   "coveragePct": 53,
+   "pricedOutcomes": 10,
+   "totalOutcomes": 19,
+   "outcomes": [
+    {
+     "slot": "Uncommon cards (non-foil)",
+     "label": "Uncommon (non-foil)",
+     "ev": 2.1623,
+     "avgPrice": 0.72,
+     "poolMatched": 64
+    },
+    {
+     "slot": "Rare or mythic rare (non-foil)",
+     "label": "Mythic rare (non-foil)",
+     "ev": 0.9079,
+     "avgPrice": 5.06,
+     "poolMatched": 14
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.6687,
+     "avgPrice": 0.8,
+     "poolMatched": 54
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 0.1843,
+     "avgPrice": 6.16,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Booster Fun card (non-foil or traditional foil)",
+     "label": "Showcase memory corridor uncommon (non-foil)",
+     "ev": 0.1667,
+     "avgPrice": 0.24,
+     "poolMatched": 9
+    },
+    {
+     "slot": "Booster Fun card (non-foil or traditional foil)",
+     "label": "Showcase memory corridor rare (non-foil)",
+     "ev": 0.133,
+     "avgPrice": 1.54,
+     "poolMatched": 14
+    },
+    {
+     "slot": "Booster Fun card (non-foil or traditional foil)",
+     "label": "Showcase memory corridor mythic rare (non-foil)",
+     "ev": 0.1223,
+     "avgPrice": 7.94,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Booster Fun card (non-foil or traditional foil)",
+     "label": "Showcase memory corridor uncommon (traditional foil)",
+     "ev": 0.042,
+     "avgPrice": 0.3,
+     "poolMatched": 9
+    },
+    {
+     "slot": "Booster Fun card (non-foil or traditional foil)",
+     "label": "Showcase memory corridor rare (traditional foil)",
+     "ev": 0.0326,
+     "avgPrice": 1.89,
+     "poolMatched": 14
+    },
+    {
+     "slot": "Booster Fun card (non-foil or traditional foil)",
+     "label": "Showcase memory corridor mythic rare (traditional foil)",
+     "ev": 0.0299,
+     "avgPrice": 9.64,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 25.1,
+   "evPerBox": 301.18,
+   "coveragePct": 74,
+   "pricedOutcomes": 14,
+   "totalOutcomes": 19,
+   "outcomes": [
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 2.4072,
+     "avgPrice": 0.8,
+     "poolMatched": 54
+    },
+    {
+     "slot": "Traditional foil showcase memory corridor uncommon",
+     "label": "Showcase memory corridor uncommon (traditional foil)",
+     "ev": 0.3022,
+     "avgPrice": 0.3,
+     "poolMatched": 9
+    },
+    {
+     "slot": "Foil-etched uncommon",
+     "label": "Uncommon (foil-etched)",
+     "ev": 3.359,
+     "avgPrice": 3.36,
+     "poolMatched": 49
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Rare (traditional foil)",
+     "ev": 3.3073,
+     "avgPrice": 4.03,
+     "poolMatched": 38
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 1.1062,
+     "avgPrice": 6.16,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Non-foil extended-art rare or mythic rare",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 4.7694,
+     "avgPrice": 4.92,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Non-foil extended-art rare or mythic rare",
+     "label": "Extended-art mythic rare (non-foil)",
+     "ev": 0.0951,
+     "avgPrice": 3.17,
+     "poolMatched": 1
+    },
+    {
+     "slot": "Traditional foil alternate-frame, extended-art, or borderless rare or mythic rare",
+     "label": "Showcase memory corridor rare (traditional foil)",
+     "ev": 0.6543,
+     "avgPrice": 1.89,
+     "poolMatched": 14
+    },
+    {
+     "slot": "Traditional foil alternate-frame, extended-art, or borderless rare or mythic rare",
+     "label": "Showcase memory corridor mythic rare (traditional foil)",
+     "ev": 0.5966,
+     "avgPrice": 9.64,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil alternate-frame, extended-art, or borderless rare or mythic rare",
+     "label": "Extended-art rare (traditional foil)",
+     "ev": 2.3965,
+     "avgPrice": 6.05,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Traditional foil alternate-frame, extended-art, or borderless rare or mythic rare",
+     "label": "Extended-art mythic rare (traditional foil)",
+     "ev": 0.0413,
+     "avgPrice": 3.33,
+     "poolMatched": 1
+    },
+    {
+     "slot": "Traditional foil alternate-frame, extended-art, or borderless rare or mythic rare",
+     "label": "Textured foil showcase memory corridor mythic rare",
+     "ev": 0.3132,
+     "avgPrice": 9.64,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Foil-etched rare or mythic rare",
+     "label": "Rare (foil-etched)",
+     "ev": 4.0692,
+     "avgPrice": 4.96,
+     "poolMatched": 32
+    },
+    {
+     "slot": "Foil-etched rare or mythic rare",
+     "label": "Mythic rare (foil-etched)",
+     "ev": 1.6808,
+     "avgPrice": 9.36,
+     "poolMatched": 14
+    }
+   ]
+  }
+ ]
+}

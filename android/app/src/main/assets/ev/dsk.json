@@ -1,0 +1,104 @@
+{
+ "setCode": "DSK",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 5.27,
+   "evPerBox": 157.98,
+   "coveragePct": 24,
+   "pricedOutcomes": 4,
+   "totalOutcomes": 17,
+   "outcomes": [
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 1.0053,
+     "avgPrice": 0.34,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 1.834,
+     "avgPrice": 2.45,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (main set)",
+     "ev": 2.2261,
+     "avgPrice": 17.67,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Booster Fun rare",
+     "ev": 0.2005,
+     "avgPrice": 2.45,
+     "poolMatched": 60
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 12.93,
+   "evPerBox": 155.15,
+   "coveragePct": 23,
+   "pricedOutcomes": 7,
+   "totalOutcomes": 30,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.2217,
+     "avgPrice": 0.28,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.7057,
+     "avgPrice": 0.46,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Rare (traditional foil)",
+     "ev": 2.1833,
+     "avgPrice": 2.84,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 2.4391,
+     "avgPrice": 19.06,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Commander (DSC) rare or mythic rare",
+     "label": "Extended-art Commander rare (non-foil)",
+     "ev": 3.2848,
+     "avgPrice": 4.01,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Non-foil Booster Fun and/or extended-art cards",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 1.508,
+     "avgPrice": 4.01,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Non-foil Booster Fun and/or extended-art cards",
+     "label": "Extended-art mythic rare (non-foil)",
+     "ev": 0.5867,
+     "avgPrice": 8.15,
+     "poolMatched": 5
+    }
+   ]
+  }
+ ]
+}

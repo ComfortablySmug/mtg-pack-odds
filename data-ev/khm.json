@@ -1,0 +1,73 @@
+{
+ "setCode": "KHM",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Collector Booster",
+   "evPerPack": 8.64,
+   "evPerBox": 103.71,
+   "coveragePct": 57,
+   "pricedOutcomes": 8,
+   "totalOutcomes": 14,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons and common snow dual lands",
+     "label": "Common or common snow dual land (traditional foil)",
+     "ev": 1.9554,
+     "avgPrice": 0.39,
+     "poolMatched": 121
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.0413,
+     "avgPrice": 0.52,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Rare Saga or Commander rare/mythic rare (non-foil)",
+     "label": "Rare Saga or Commander rare/mythic rare (non-foil)",
+     "ev": 1.5119,
+     "avgPrice": 1.51,
+     "poolMatched": 43
+    },
+    {
+     "slot": "Traditional foil snow basic land",
+     "label": "Snow basic land (traditional foil)",
+     "ev": 1.055,
+     "avgPrice": 1.06,
+     "poolMatched": 10
+    },
+    {
+     "slot": "Extended-art rare or mythic rare",
+     "label": "Extended-art rare",
+     "ev": 2.0129,
+     "avgPrice": 2.13,
+     "poolMatched": 36
+    },
+    {
+     "slot": "Extended-art rare or mythic rare",
+     "label": "Extended-art mythic rare",
+     "ev": 0.4679,
+     "avgPrice": 8.83,
+     "poolMatched": 4
+    },
+    {
+     "slot": "Showcase Viking uncommon (non-foil)",
+     "label": "Showcase Viking uncommon (non-foil)",
+     "ev": 0.245,
+     "avgPrice": 0.24,
+     "poolMatched": 12
+    },
+    {
+     "slot": "Showcase Viking uncommon (traditional foil)",
+     "label": "Showcase Viking uncommon (traditional foil)",
+     "ev": 0.3533,
+     "avgPrice": 0.35,
+     "poolMatched": 12
+    }
+   ]
+  }
+ ]
+}

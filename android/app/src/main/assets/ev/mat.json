@@ -1,0 +1,125 @@
+{
+ "setCode": "MAT",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Epilogue Booster",
+   "evPerPack": 5.11,
+   "evPerBox": 122.54,
+   "coveragePct": 83,
+   "pricedOutcomes": 5,
+   "totalOutcomes": 6,
+   "outcomes": [
+    {
+     "slot": "Non-foil uncommons",
+     "label": "Uncommon (non-foil)",
+     "ev": 0.5227,
+     "avgPrice": 0.26,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Non-foil rare or mythic rare",
+     "label": "Rare or mythic rare (non-foil)",
+     "ev": 3.5731,
+     "avgPrice": 3.57,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Traditional foil rare or mythic rare",
+     "ev": 0.6653,
+     "avgPrice": 3.98,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Traditional foil common or uncommon",
+     "ev": 0.2332,
+     "avgPrice": 0.28,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Booster Fun card of any rarity",
+     "label": "Booster Fun rare or mythic rare (traditional foil)",
+     "ev": 0.1116,
+     "avgPrice": 3.98,
+     "poolMatched": 35
+    }
+   ]
+  },
+  {
+   "type": "Epilogue Collector Booster",
+   "evPerPack": 18.62,
+   "evPerBox": 223.41,
+   "coveragePct": 100,
+   "pricedOutcomes": 9,
+   "totalOutcomes": 9,
+   "outcomes": [
+    {
+     "slot": "Traditional foil or Halo foil uncommon",
+     "label": "Uncommon (Halo foil)",
+     "ev": 0.0468,
+     "avgPrice": 0.28,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil or Halo foil uncommon",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.2332,
+     "avgPrice": 0.28,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Foil-etched uncommon",
+     "label": "Uncommon (foil-etched)",
+     "ev": 0.3653,
+     "avgPrice": 0.37,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Rare or mythic rare (traditional foil)",
+     "ev": 3.984,
+     "avgPrice": 3.98,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Extended-art rare or mythic rare",
+     "label": "Extended-art rare or mythic rare (traditional foil)",
+     "ev": 2.1969,
+     "avgPrice": 6.6,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Extended-art rare or mythic rare",
+     "label": "Extended-art rare or mythic rare (non-foil)",
+     "ev": 3.4116,
+     "avgPrice": 5.11,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Traditional foil or Halo foil Booster Fun rare or mythic rare",
+     "label": "Booster Fun rare or mythic rare (Halo foil)",
+     "ev": 0.6653,
+     "avgPrice": 3.98,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Traditional foil or Halo foil Booster Fun rare or mythic rare",
+     "label": "Booster Fun rare or mythic rare (traditional foil)",
+     "ev": 3.3187,
+     "avgPrice": 3.98,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Foil-etched rare or mythic rare",
+     "label": "Rare or mythic rare (foil-etched)",
+     "ev": 4.3957,
+     "avgPrice": 4.4,
+     "poolMatched": 35
+    }
+   ]
+  }
+ ]
+}

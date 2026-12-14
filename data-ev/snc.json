@@ -1,0 +1,55 @@
+{
+ "setCode": "SNC",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Set Booster",
+   "evPerPack": 0.34,
+   "evPerBox": 10.2,
+   "coveragePct": 67,
+   "pricedOutcomes": 2,
+   "totalOutcomes": 3,
+   "outcomes": [
+    {
+     "slot": "Set Booster contents",
+     "label": "Gilded common or uncommon appears in this booster",
+     "ev": 0.0904,
+     "avgPrice": 0.25,
+     "poolMatched": 186
+    },
+    {
+     "slot": "Set Booster contents",
+     "label": "Gilded rare or mythic rare appears in this booster",
+     "ev": 0.2496,
+     "avgPrice": 2.08,
+     "poolMatched": 80
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 4.66,
+   "evPerBox": 55.98,
+   "coveragePct": 50,
+   "pricedOutcomes": 2,
+   "totalOutcomes": 4,
+   "outcomes": [
+    {
+     "slot": "Remaining Collector Booster contents",
+     "label": "Gilded common or uncommon appears in this booster",
+     "ev": 0.8791,
+     "avgPrice": 0.25,
+     "poolMatched": 186
+    },
+    {
+     "slot": "Remaining Collector Booster contents",
+     "label": "Gilded rare or mythic rare appears in this booster",
+     "ev": 3.7858,
+     "avgPrice": 2.08,
+     "poolMatched": 80
+    }
+   ]
+  }
+ ]
+}

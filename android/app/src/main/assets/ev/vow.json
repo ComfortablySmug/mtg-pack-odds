@@ -1,0 +1,31 @@
+{
+ "setCode": "VOW",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Set Booster",
+   "evPerPack": 0.18,
+   "evPerBox": 5.44,
+   "coveragePct": 67,
+   "pricedOutcomes": 2,
+   "totalOutcomes": 3,
+   "outcomes": [
+    {
+     "slot": "Showcase eternal night basic land",
+     "label": "Eternal night basic land (non-foil)",
+     "ev": 0.1496,
+     "avgPrice": 0.18,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Showcase eternal night basic land",
+     "label": "Eternal night basic land (traditional foil)",
+     "ev": 0.0318,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    }
+   ]
+  }
+ ]
+}

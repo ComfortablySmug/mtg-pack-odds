@@ -1,0 +1,80 @@
+{
+ "setCode": "CMR",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Collector Booster",
+   "evPerPack": 42.0,
+   "evPerBox": 504.01,
+   "coveragePct": 82,
+   "pricedOutcomes": 9,
+   "totalOutcomes": 11,
+   "outcomes": [
+    {
+     "slot": "Foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 2.5219,
+     "avgPrice": 0.5,
+     "poolMatched": 146
+    },
+    {
+     "slot": "Foil legendary uncommon, rare, and/or mythic rare cards",
+     "label": "Legendary card (traditional foil)",
+     "ev": 7.2797,
+     "avgPrice": 3.64,
+     "poolMatched": 233
+    },
+    {
+     "slot": "Foil nonlegendary rare or mythic rare",
+     "label": "Nonlegendary rare or mythic rare (traditional foil)",
+     "ev": 4.8791,
+     "avgPrice": 6.97,
+     "poolMatched": 102
+    },
+    {
+     "slot": "Foil nonlegendary rare or mythic rare",
+     "label": "Nonlegendary rare or mythic rare, extended-art (traditional foil)",
+     "ev": 6.7517,
+     "avgPrice": 22.51,
+     "poolMatched": 69
+    },
+    {
+     "slot": "Extended-art common or uncommon, nonlegendary (non-foil)",
+     "label": "Extended-art common or uncommon (non-foil)",
+     "ev": 3.0206,
+     "avgPrice": 3.02,
+     "poolMatched": 33
+    },
+    {
+     "slot": "Extended-art rare or mythic rare, nonlegendary (non-foil)",
+     "label": "Extended-art rare or mythic rare (non-foil)",
+     "ev": 10.9068,
+     "avgPrice": 10.91,
+     "poolMatched": 69
+    },
+    {
+     "slot": "Foil nonlegendary uncommons",
+     "label": "Uncommon, nonlegendary (traditional foil)",
+     "ev": 1.675,
+     "avgPrice": 1.05,
+     "poolMatched": 131
+    },
+    {
+     "slot": "Foil nonlegendary uncommons",
+     "label": "Extended-art common or uncommon (traditional foil)",
+     "ev": 2.3248,
+     "avgPrice": 5.81,
+     "poolMatched": 33
+    },
+    {
+     "slot": "Foil-etched uncommon legendary creature",
+     "label": "Uncommon legendary creature (foil-etched)",
+     "ev": 2.641,
+     "avgPrice": 2.64,
+     "poolMatched": 40
+    }
+   ]
+  }
+ ]
+}

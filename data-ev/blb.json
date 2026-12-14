@@ -1,0 +1,188 @@
+{
+ "setCode": "BLB",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 1.29,
+   "evPerBox": 38.76,
+   "coveragePct": 64,
+   "pricedOutcomes": 9,
+   "totalOutcomes": 14,
+   "outcomes": [
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 1.0812,
+     "avgPrice": 0.36,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Seasonal full-art basic land",
+     "label": "Spring basic land (non-foil)",
+     "ev": 0.0685,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Seasonal full-art basic land",
+     "label": "Spring basic land (traditional foil)",
+     "ev": 0.0158,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Seasonal full-art basic land",
+     "label": "Summer basic land (non-foil)",
+     "ev": 0.0514,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Seasonal full-art basic land",
+     "label": "Summer basic land (traditional foil)",
+     "ev": 0.0119,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Seasonal full-art basic land",
+     "label": "Autumn basic land (non-foil)",
+     "ev": 0.0342,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Seasonal full-art basic land",
+     "label": "Autumn basic land (traditional foil)",
+     "ev": 0.0079,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Seasonal full-art basic land",
+     "label": "Winter basic land (non-foil)",
+     "ev": 0.0171,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Seasonal full-art basic land",
+     "label": "Winter basic land (traditional foil)",
+     "ev": 0.004,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 34.3,
+   "evPerBox": 411.65,
+   "coveragePct": 35,
+   "pricedOutcomes": 14,
+   "totalOutcomes": 40,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.3703,
+     "avgPrice": 0.27,
+     "poolMatched": 86
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.9796,
+     "avgPrice": 0.49,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil seasonal basic land",
+     "label": "Spring basic land (traditional foil)",
+     "ev": 0.0792,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil seasonal basic land",
+     "label": "Summer basic land (traditional foil)",
+     "ev": 0.0594,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil seasonal basic land",
+     "label": "Autumn basic land (traditional foil)",
+     "ev": 0.0396,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil seasonal basic land",
+     "label": "Winter basic land (traditional foil)",
+     "ev": 0.0198,
+     "avgPrice": 0.2,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Rare (traditional foil)",
+     "ev": 2.1035,
+     "avgPrice": 2.45,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 1.2094,
+     "avgPrice": 8.4,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Non-foil alternate-border rares or mythic rares",
+     "label": "Showcase woodland rare (non-foil)",
+     "ev": 3.7466,
+     "avgPrice": 2.03,
+     "poolMatched": 35
+    },
+    {
+     "slot": "Non-foil alternate-border rares or mythic rares",
+     "label": "Showcase woodland mythic rare (non-foil)",
+     "ev": 0.916,
+     "avgPrice": 4.97,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Non-foil alternate-border rares or mythic rares",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 0.985,
+     "avgPrice": 1.44,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Traditional foil alternate-border or raised foil rare or mythic rare",
+     "label": "Showcase woodland rare (traditional foil)",
+     "ev": 14.4611,
+     "avgPrice": 33.67,
+     "poolMatched": 40
+    },
+    {
+     "slot": "Traditional foil alternate-border or raised foil rare or mythic rare",
+     "label": "Showcase woodland mythic rare (traditional foil)",
+     "ev": 6.9902,
+     "avgPrice": 162.56,
+     "poolMatched": 9
+    },
+    {
+     "slot": "Traditional foil alternate-border or raised foil rare or mythic rare",
+     "label": "Extended-art rare (traditional foil)",
+     "ev": 0.3449,
+     "avgPrice": 2.16,
+     "poolMatched": 13
+    }
+   ]
+  }
+ ]
+}

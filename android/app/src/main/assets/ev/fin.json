@@ -1,0 +1,272 @@
+{
+ "setCode": "FIN",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 5.24,
+   "evPerBox": 157.24,
+   "coveragePct": 75,
+   "pricedOutcomes": 21,
+   "totalOutcomes": 28,
+   "outcomes": [
+    {
+     "slot": "Uncommon cards",
+     "label": "Borderless woodblock or borderless character uncommon (double-faced)",
+     "ev": 0.0045,
+     "avgPrice": 0.5,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.0315,
+     "avgPrice": 0.19,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.1712,
+     "avgPrice": 0.29,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Borderless woodblock common",
+     "ev": 0.0087,
+     "avgPrice": 0.33,
+     "poolMatched": 3
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Borderless woodblock or borderless character uncommon",
+     "ev": 0.0286,
+     "avgPrice": 0.5,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare or mythic rare (main set)",
+     "ev": 0.6273,
+     "avgPrice": 3.76,
+     "poolMatched": 106
+    },
+    {
+     "slot": "Non-foil rare or mythic rare",
+     "label": "Default frame rare",
+     "ev": 1.2569,
+     "avgPrice": 1.57,
+     "poolMatched": 84
+    },
+    {
+     "slot": "Non-foil rare or mythic rare",
+     "label": "Default frame mythic rare",
+     "ev": 1.3257,
+     "avgPrice": 13.26,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Non-foil rare or mythic rare",
+     "label": "Borderless rare",
+     "ev": 0.3788,
+     "avgPrice": 4.74,
+     "poolMatched": 55
+    },
+    {
+     "slot": "Non-foil rare or mythic rare",
+     "label": "Borderless mythic rare",
+     "ev": 0.366,
+     "avgPrice": 36.6,
+     "poolMatched": 18
+    },
+    {
+     "slot": "Non-foil rare or mythic rare",
+     "label": "FINAL FANTASY artist rare",
+     "ev": 0.0079,
+     "avgPrice": 1.57,
+     "poolMatched": 84
+    },
+    {
+     "slot": "Non-foil rare or mythic rare",
+     "label": "FINAL FANTASY artist mythic rare",
+     "ev": 0.0663,
+     "avgPrice": 13.26,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Default frame common (traditional foil)",
+     "ev": 0.1627,
+     "avgPrice": 0.29,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Default frame uncommon (traditional foil)",
+     "ev": 0.1728,
+     "avgPrice": 0.48,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Default frame rare (traditional foil)",
+     "ev": 0.2482,
+     "avgPrice": 4.51,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Default frame mythic rare (traditional foil)",
+     "ev": 0.1085,
+     "avgPrice": 14.46,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Booster Fun common (traditional foil)",
+     "ev": 0.0003,
+     "avgPrice": 0.29,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Booster Fun uncommon (traditional foil)",
+     "ev": 0.0024,
+     "avgPrice": 0.48,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Booster Fun rare (traditional foil)",
+     "ev": 0.0451,
+     "avgPrice": 4.51,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Booster Fun mythic rare (traditional foil)",
+     "ev": 0.0362,
+     "avgPrice": 14.46,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Land card",
+     "label": "Basic land",
+     "ev": 0.192,
+     "avgPrice": 0.43,
+     "poolMatched": 6
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 28.51,
+   "evPerBox": 342.1,
+   "coveragePct": 35,
+   "pricedOutcomes": 14,
+   "totalOutcomes": 40,
+   "outcomes": [
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.4441,
+     "avgPrice": 0.48,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Non-foil Booster Fun common or uncommon",
+     "label": "Extended-art legendary uncommon (non-foil)",
+     "ev": 1.3462,
+     "avgPrice": 2.02,
+     "poolMatched": 41
+    },
+    {
+     "slot": "Traditional foil or surge foil Booster Fun common or uncommon",
+     "label": "Uncommon borderless character card (surge foil)",
+     "ev": 0.3123,
+     "avgPrice": 3.47,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil basic land",
+     "label": "Basic land (traditional foil)",
+     "ev": 0.5283,
+     "avgPrice": 0.53,
+     "poolMatched": 6
+    },
+    {
+     "slot": "Traditional foil default frame rare or mythic rare",
+     "label": "Default frame rare (traditional foil)",
+     "ev": 3.9598,
+     "avgPrice": 4.51,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil default frame rare or mythic rare",
+     "label": "Default frame mythic rare (traditional foil)",
+     "ev": 1.7717,
+     "avgPrice": 14.46,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Booster Fun rares or mythic rares",
+     "label": "Main set Booster Fun rare (non-foil)",
+     "ev": 1.0888,
+     "avgPrice": 1.57,
+     "poolMatched": 84
+    },
+    {
+     "slot": "Booster Fun rares or mythic rares",
+     "label": "Main set Booster Fun mythic rare (non-foil)",
+     "ev": 1.5113,
+     "avgPrice": 13.26,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Booster Fun rares or mythic rares",
+     "label": "Extended-art legendary rare (non-foil)",
+     "ev": 1.5529,
+     "avgPrice": 2.84,
+     "poolMatched": 44
+    },
+    {
+     "slot": "Booster Fun rares or mythic rares",
+     "label": "Extended-art legendary mythic rare (non-foil)",
+     "ev": 1.5984,
+     "avgPrice": 18.37,
+     "poolMatched": 14
+    },
+    {
+     "slot": "Booster Fun rares or mythic rares",
+     "label": "Extended-art Commander mythic rare (non-foil)",
+     "ev": 0.2038,
+     "avgPrice": 4.25,
+     "poolMatched": 8
+    },
+    {
+     "slot": "Booster Fun rares or mythic rares",
+     "label": "Extended-art Commander mythic rare (traditional foil)",
+     "ev": 0.3927,
+     "avgPrice": 16.36,
+     "poolMatched": 8
+    },
+    {
+     "slot": "Traditional foil, surge foil, or colorful chocobo rare or mythic rare",
+     "label": "Borderless character rare (surge foil)",
+     "ev": 5.463,
+     "avgPrice": 36.18,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil, surge foil, or colorful chocobo rare or mythic rare",
+     "label": "Borderless character mythic rare (surge foil)",
+     "ev": 7.3349,
+     "avgPrice": 244.5,
+     "poolMatched": 8
+    }
+   ]
+  }
+ ]
+}

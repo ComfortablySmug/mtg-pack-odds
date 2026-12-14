@@ -1,0 +1,174 @@
+{
+ "setCode": "FRA",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 1.47,
+   "evPerBox": 44.2,
+   "coveragePct": 31,
+   "pricedOutcomes": 11,
+   "totalOutcomes": 36,
+   "outcomes": [
+    {
+     "slot": "Uncommon card",
+     "label": "Uncommon braintwister series card",
+     "ev": 0.0084,
+     "avgPrice": 0.22,
+     "poolMatched": 109
+    },
+    {
+     "slot": "Common or uncommon card",
+     "label": "Common",
+     "ev": 0.033,
+     "avgPrice": 0.14,
+     "poolMatched": 86
+    },
+    {
+     "slot": "Common or uncommon card",
+     "label": "Uncommon braintwister series card",
+     "ev": 0.0066,
+     "avgPrice": 0.22,
+     "poolMatched": 109
+    },
+    {
+     "slot": "Echoed pairs cards",
+     "label": "Uncommon borderless echoed pairs card",
+     "ev": 0.0415,
+     "avgPrice": 0.81,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Echoed pairs cards",
+     "label": "Rare borderless echoed pairs card",
+     "ev": 0.0382,
+     "avgPrice": 1.27,
+     "poolMatched": 58
+    },
+    {
+     "slot": "Echoed pairs cards",
+     "label": "Mythic rare borderless echoed pairs card",
+     "ev": 0.2316,
+     "avgPrice": 7.72,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare",
+     "ev": 0.7101,
+     "avgPrice": 0.95,
+     "poolMatched": 65
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Common (traditional foil)",
+     "ev": 0.1022,
+     "avgPrice": 0.21,
+     "poolMatched": 86
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.1462,
+     "avgPrice": 0.36,
+     "poolMatched": 109
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Rare (traditional foil)",
+     "ev": 0.0699,
+     "avgPrice": 1.16,
+     "poolMatched": 65
+    },
+    {
+     "slot": "Traditional foil card",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 0.0855,
+     "avgPrice": 7.13,
+     "poolMatched": 29
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 4.11,
+   "evPerBox": 49.29,
+   "coveragePct": 29,
+   "pricedOutcomes": 10,
+   "totalOutcomes": 35,
+   "outcomes": [
+    {
+     "slot": "Traditional foil common cards",
+     "label": "Common (traditional foil)",
+     "ev": 0.826,
+     "avgPrice": 0.21,
+     "poolMatched": 86
+    },
+    {
+     "slot": "Traditional foil uncommon cards",
+     "label": "Uncommon braintwister series card (traditional foil)",
+     "ev": 0.0751,
+     "avgPrice": 0.36,
+     "poolMatched": 109
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Rare (traditional foil)",
+     "ev": 0.9678,
+     "avgPrice": 1.16,
+     "poolMatched": 65
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 1.2047,
+     "avgPrice": 7.13,
+     "poolMatched": 29
+    },
+    {
+     "slot": "Non-foil rare or mythic rare braintwister series or FRC card",
+     "label": "Mythic rare borderless FRC card (non-foil)",
+     "ev": 0.1798,
+     "avgPrice": 5.99,
+     "poolMatched": 24
+    },
+    {
+     "slot": "Non-foil rare or mythic rare braintwister series or FRC card",
+     "label": "Rare extended-art FRC card (non-foil)",
+     "ev": 0.2711,
+     "avgPrice": 0.57,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun cards",
+     "label": "Rare extended-art FRA card (non-foil)",
+     "ev": 0.1316,
+     "avgPrice": 0.57,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Booster Fun cards",
+     "label": "Mythic rare extended-art FRA card (non-foil)",
+     "ev": 0.2258,
+     "avgPrice": 6.64,
+     "poolMatched": 2
+    },
+    {
+     "slot": "Foil rare or mythic rare Booster Fun card",
+     "label": "Rare extended-art FRA card (traditional foil)",
+     "ev": 0.0917,
+     "avgPrice": 1.08,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare extended-art FRA card (traditional foil)",
+     "ev": 0.1336,
+     "avgPrice": 11.13,
+     "poolMatched": 2
+    }
+   ]
+  }
+ ]
+}

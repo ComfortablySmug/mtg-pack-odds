@@ -1,0 +1,321 @@
+{
+ "setCode": "SOS",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 3.19,
+   "evPerBox": 95.78,
+   "coveragePct": 58,
+   "pricedOutcomes": 25,
+   "totalOutcomes": 43,
+   "outcomes": [
+    {
+     "slot": "Uncommon cards",
+     "label": "Uncommon",
+     "ev": 0.645,
+     "avgPrice": 0.21,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.0583,
+     "avgPrice": 0.15,
+     "poolMatched": 91
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.0841,
+     "avgPrice": 0.21,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare (main set)",
+     "ev": 0.1737,
+     "avgPrice": 0.89,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare (main set)",
+     "ev": 0.0719,
+     "avgPrice": 3.78,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare borderless Elder Dragon, planeswalker, or dual land",
+     "ev": 0.0181,
+     "avgPrice": 1.81,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare borderless Elder Dragon, planeswalker, or dual land",
+     "ev": 0.068,
+     "avgPrice": 6.8,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare field notes card",
+     "ev": 0.0089,
+     "avgPrice": 0.89,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare field notes card",
+     "ev": 0.0378,
+     "avgPrice": 3.78,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 0.7349,
+     "avgPrice": 0.89,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (main set)",
+     "ev": 0.5335,
+     "avgPrice": 3.78,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare borderless Elder Dragon, planeswalker, or dual land",
+     "ev": 0.029,
+     "avgPrice": 1.81,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare borderless Elder Dragon, planeswalker, or dual land",
+     "ev": 0.1089,
+     "avgPrice": 6.8,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare field notes card",
+     "ev": 0.0107,
+     "avgPrice": 0.89,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare field notes card",
+     "ev": 0.0378,
+     "avgPrice": 3.78,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common (main set, traditional foil)",
+     "ev": 0.1254,
+     "avgPrice": 0.23,
+     "poolMatched": 91
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon (main set, traditional foil)",
+     "ev": 0.103,
+     "avgPrice": 0.31,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.0684,
+     "avgPrice": 1.02,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 0.0457,
+     "avgPrice": 4.15,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare borderless Elder Dragon, planeswalker, or dual land (traditional foil)",
+     "ev": 0.0252,
+     "avgPrice": 2.52,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare borderless Elder Dragon, planeswalker, or dual land (traditional foil)",
+     "ev": 0.0964,
+     "avgPrice": 9.64,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare field notes card (traditional foil)",
+     "ev": 0.0102,
+     "avgPrice": 1.02,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare field notes card (traditional foil)",
+     "ev": 0.0415,
+     "avgPrice": 4.15,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (non-foil)",
+     "ev": 0.0417,
+     "avgPrice": 0.16,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Default frame basic land (traditional foil)",
+     "ev": 0.0143,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 7.94,
+   "evPerBox": 95.23,
+   "coveragePct": 52,
+   "pricedOutcomes": 17,
+   "totalOutcomes": 33,
+   "outcomes": [
+    {
+     "slot": "Traditional foil uncommon cards",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.9198,
+     "avgPrice": 0.31,
+     "poolMatched": 100
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Rare (traditional foil)",
+     "ev": 0.8754,
+     "avgPrice": 1.02,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 0.594,
+     "avgPrice": 4.15,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Non-foil Commander (SOC) rare or mythic rare",
+     "label": "Mythic rare borderless Commander card (non-foil)",
+     "ev": 0.1017,
+     "avgPrice": 1.13,
+     "poolMatched": 10
+    },
+    {
+     "slot": "Non-foil Commander (SOC) rare or mythic rare",
+     "label": "Rare extended-art Commander card (non-foil)",
+     "ev": 1.646,
+     "avgPrice": 1.81,
+     "poolMatched": 48
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare card",
+     "label": "Extended-art rare (main set, non-foil)",
+     "ev": 0.85,
+     "avgPrice": 1.21,
+     "poolMatched": 49
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare card",
+     "label": "Extended-art mythic rare (main set, non-foil)",
+     "ev": 0.2773,
+     "avgPrice": 5.55,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare card",
+     "label": "Rare borderless Elder Dragon, planeswalker, or dual land (non-foil)",
+     "ev": 0.1287,
+     "avgPrice": 1.81,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare card",
+     "label": "Mythic rare borderless Elder Dragon, planeswalker, or dual land (non-foil)",
+     "ev": 0.3402,
+     "avgPrice": 6.8,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare card",
+     "label": "Rare field notes card (non-foil)",
+     "ev": 0.0766,
+     "avgPrice": 0.89,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Non-foil Booster Fun rare or mythic rare card",
+     "label": "Mythic rare field notes card (non-foil)",
+     "ev": 0.1627,
+     "avgPrice": 3.78,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Extended-art rare (main set, traditional foil)",
+     "ev": 0.8744,
+     "avgPrice": 1.46,
+     "poolMatched": 49
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Extended-art mythic rare (main set, traditional foil)",
+     "ev": 0.2929,
+     "avgPrice": 6.81,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Rare borderless Elder Dragon, planeswalker, or dual land (traditional foil)",
+     "ev": 0.1537,
+     "avgPrice": 2.52,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Mythic rare borderless Elder Dragon, planeswalker, or dual land (traditional foil)",
+     "ev": 0.4144,
+     "avgPrice": 9.64,
+     "poolMatched": 13
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Rare field notes card (traditional foil)",
+     "ev": 0.0746,
+     "avgPrice": 1.02,
+     "poolMatched": 60
+    },
+    {
+     "slot": "Foil Booster Fun rare or mythic rare card",
+     "label": "Mythic rare field notes card (traditional foil)",
+     "ev": 0.1537,
+     "avgPrice": 4.15,
+     "poolMatched": 20
+    }
+   ]
+  }
+ ]
+}

@@ -190,3 +190,17 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   exactly (5f60f0d49f0d3b9ab6f7871879e94c16, 91,170,712 bytes).
 - GitHub release v0.3.0: https://github.com/ComfortablySmug/mtg-pack-odds/releases/tag/v0.3.0
 - Drive (MTG folder): file 1xNQeq6e4A-gJdNJLk_xK88m5QOYjvx-I. Distribution hold LIFTED.
+
+## v0.4.0 — EV (BUILT Dec 14, 2026 ~12:05 AM)
+- New: expected value per pack and per box, shown on each set's pack view.
+  Pipeline: ev/build_ev.py fetches Scryfall printings per set family, classifies
+  pools (rarity / finish / treatment / bonus-sheet scope), matches published
+  outcomes to distinct-card pools (pool-size checked against the article's
+  stated pool), and prices them with Scryfall (TCGplayer market) prices.
+  Output in data-ev/, bundled as assets/ev/ (43 of 45 sets have priceable
+  categories; Doctor Who and Fallout published no priceable odds structure).
+- Honesty rules: an outcome is priced only with a known probability and a
+  verified pool match; every pack's EV carries a coverage % and the app labels
+  partial EV as partial, with the price date. Prices as of Dec 13, 2026.
+- Built on the Mac (md5 0d0032aab7099dfc038703b28874b23a), 43 EV files + 45 set
+  files verified inside the APK; copied to Mac ~/Documents/MTGPackOdds-0.4.0.apk.

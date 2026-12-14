@@ -68,10 +68,12 @@ fun PackOddsApp(
 ) {
     val context = LocalContext.current
     var sets by remember { mutableStateOf<List<OddsSet>>(emptyList()) }
+    var evBySet by remember { mutableStateOf<Map<String, EvSet>>(emptyMap()) }
     var screen by remember { mutableStateOf<Screen>(Screen.SetList) }
 
     LaunchedEffect(Unit) {
         sets = withContext(Dispatchers.IO) { OddsRepository.load(context) }
+        evBySet = withContext(Dispatchers.IO) { EvRepository.load(context) }
     }
 
     fun setByCode(code: String?): OddsSet? = sets.firstOrNull { it.setCode == code }
@@ -90,6 +92,7 @@ fun PackOddsApp(
             } else {
                 SetDetailScreen(
                     set = set,
+                    evSet = evBySet[set.setCode],
                     onBack = { screen = Screen.SetList },
                     onOpenOutcome = { pack, slot, outcome ->
                         screen = Screen.OutcomeDetail(set.setCode, pack.type, slot.name, outcome.label)
@@ -254,6 +257,7 @@ private fun SetListScreen(
 @Composable
 private fun SetDetailScreen(
     set: OddsSet,
+    evSet: EvSet?,
     onBack: () -> Unit,
     onOpenOutcome: (PackOdds, SlotOdds, OutcomeOdds) -> Unit,
     onOpenTracker: (PackOdds) -> Unit
@@ -292,6 +296,38 @@ private fun SetDetailScreen(
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp)
         ) {
             Text("Track a live ${pack.type} box")
+        }
+        val evPack = evSet?.packs?.firstOrNull { it.type == pack.type }
+        if (evPack != null) {
+            Card(
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+            ) {
+                Column(modifier = Modifier.padding(12.dp)) {
+                    Text(
+                        "Expected value",
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                    val boxText = evPack.evPerBox?.let { " · ${formatMoney(it)} per box" } ?: ""
+                    Text(
+                        "${formatMoney(evPack.evPerPack)} per pack$boxText",
+                        style = MaterialTheme.typography.bodyMedium
+                    )
+                    val partial = if (evPack.coveragePct < 100) {
+                        "Partial EV — covers ${evPack.coveragePct}% of categories " +
+                            "(${evPack.pricedOutcomes} of ${evPack.totalOutcomes}); the rest can't be " +
+                            "priced from the published odds. "
+                    } else {
+                        ""
+                    }
+                    Text(
+                        partial + "Scryfall prices as of ${evSet?.generatedAt ?: ""}.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
         }
         LazyColumn(modifier = Modifier.fillMaxSize().padding(horizontal = 16.dp, vertical = 8.dp)) {
             for (slot in pack.slots) {

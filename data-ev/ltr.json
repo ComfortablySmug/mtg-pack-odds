@@ -1,0 +1,87 @@
+{
+ "setCode": "LTR",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Collector Booster",
+   "evPerPack": 16.18,
+   "evPerBox": 194.2,
+   "coveragePct": 28,
+   "pricedOutcomes": 10,
+   "totalOutcomes": 36,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.0183,
+     "avgPrice": 0.34,
+     "poolMatched": 106
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.5748,
+     "avgPrice": 0.79,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Rare (traditional foil)",
+     "ev": 3.2296,
+     "avgPrice": 3.77,
+     "poolMatched": 66
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 1.8603,
+     "avgPrice": 13.01,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Extended-art rare or mythic rare (main set, non-foil)",
+     "label": "Extended-art mythic rare (non-foil)",
+     "ev": 2.8793,
+     "avgPrice": 20.71,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Extended-art rare or mythic rare (Commander, Jumpstart, or Starter Kit, non-foil)",
+     "label": "Extended-art mythic rare (non-foil)",
+     "ev": 1.2014,
+     "avgPrice": 20.71,
+     "poolMatched": 11
+    },
+    {
+     "slot": "Borderless, showcase Ring, or Realms and Relics card (non-foil)",
+     "label": "Realms and Relics mythic rare (non-foil)",
+     "ev": 3.815,
+     "avgPrice": 12.19,
+     "poolMatched": 22
+    },
+    {
+     "slot": "Borderless scene card (any rarity, non-foil)",
+     "label": "Borderless scene common (non-foil)",
+     "ev": 0.1196,
+     "avgPrice": 0.32,
+     "poolMatched": 9
+    },
+    {
+     "slot": "Traditional foil showcase Ring uncommon, borderless scene card, or Nazg\u00fbl",
+     "label": "Borderless scene common (traditional foil)",
+     "ev": 0.1937,
+     "avgPrice": 0.46,
+     "poolMatched": 9
+    },
+    {
+     "slot": "Traditional foil showcase Ring, borderless scene, borderless land, extended-art Commander, or surge foil Realms and Relics card",
+     "label": "Extended-art Commander mythic rare (traditional foil)",
+     "ev": 0.2914,
+     "avgPrice": 2.94,
+     "poolMatched": 8
+    }
+   ]
+  }
+ ]
+}

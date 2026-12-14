@@ -1,0 +1,121 @@
+{
+ "setCode": "STX",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Draft Booster",
+   "evPerPack": 1.84,
+   "evPerBox": 66.36,
+   "coveragePct": 60,
+   "pricedOutcomes": 3,
+   "totalOutcomes": 5,
+   "outcomes": [
+    {
+     "slot": "Mystical Archive card",
+     "label": "Mystical Archive uncommon",
+     "ev": 0.2274,
+     "avgPrice": 0.34,
+     "poolMatched": 18
+    },
+    {
+     "slot": "Mystical Archive card",
+     "label": "Mystical Archive rare",
+     "ev": 0.5651,
+     "avgPrice": 2.14,
+     "poolMatched": 30
+    },
+    {
+     "slot": "Mystical Archive card",
+     "label": "Mystical Archive mythic rare",
+     "ev": 1.0507,
+     "avgPrice": 15.92,
+     "poolMatched": 15
+    }
+   ]
+  },
+  {
+   "type": "Set Booster",
+   "evPerPack": 4.91,
+   "evPerBox": 147.2,
+   "coveragePct": 50,
+   "pricedOutcomes": 1,
+   "totalOutcomes": 2,
+   "outcomes": [
+    {
+     "slot": "Mystical Archive card",
+     "label": "Mystical Archive uncommon, rare, or mythic rare",
+     "ev": 4.9067,
+     "avgPrice": 4.91,
+     "poolMatched": 63
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 9.96,
+   "evPerBox": 119.56,
+   "coveragePct": 57,
+   "pricedOutcomes": 8,
+   "totalOutcomes": 14,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.1286,
+     "avgPrice": 0.23,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Traditional foil uncommons",
+     "label": "Uncommon (traditional foil)",
+     "ev": 0.859,
+     "avgPrice": 0.43,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil Lesson card",
+     "label": "Common or uncommon Lesson (traditional foil)",
+     "ev": 0.2595,
+     "avgPrice": 0.31,
+     "poolMatched": 190
+    },
+    {
+     "slot": "Traditional foil Lesson card",
+     "label": "Rare or mythic rare Lesson (traditional foil)",
+     "ev": 0.2575,
+     "avgPrice": 1.54,
+     "poolMatched": 90
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare (main set)",
+     "label": "Rare or mythic rare (traditional foil)",
+     "ev": 1.5421,
+     "avgPrice": 1.54,
+     "poolMatched": 90
+    },
+    {
+     "slot": "Extended-art Commander (2021 Edition) rare or mythic rare",
+     "label": "Extended-art Commander rare or mythic rare",
+     "ev": 4.0806,
+     "avgPrice": 4.08,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil Mystical Archive uncommon",
+     "label": "Mystical Archive uncommon (traditional foil)",
+     "ev": 0.6194,
+     "avgPrice": 0.62,
+     "poolMatched": 18
+    },
+    {
+     "slot": "Foil-etched Mystical Archive uncommon",
+     "label": "Mystical Archive uncommon (foil-etched)",
+     "ev": 1.2167,
+     "avgPrice": 1.22,
+     "poolMatched": 18
+    }
+   ]
+  }
+ ]
+}

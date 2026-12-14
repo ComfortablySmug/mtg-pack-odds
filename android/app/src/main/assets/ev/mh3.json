@@ -1,0 +1,209 @@
+{
+ "setCode": "MH3",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 2.53,
+   "evPerBox": 91.05,
+   "coveragePct": 40,
+   "pricedOutcomes": 12,
+   "totalOutcomes": 30,
+   "outcomes": [
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (incl. DFC planeswalkers)",
+     "ev": 1.1225,
+     "avgPrice": 8.63,
+     "poolMatched": 24
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Retro frame rare or mythic rare",
+     "ev": 0.1969,
+     "avgPrice": 9.37,
+     "poolMatched": 36
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Booster Fun borderless rare or mythic rare",
+     "ev": 0.6297,
+     "avgPrice": 12.35,
+     "poolMatched": 68
+    },
+    {
+     "slot": "New-to-Modern card",
+     "label": "Borderless frame break rare or mythic rare",
+     "ev": 0.0988,
+     "avgPrice": 12.35,
+     "poolMatched": 68
+    },
+    {
+     "slot": "New-to-Modern card",
+     "label": "Borderless profile rare or mythic rare",
+     "ev": 0.037,
+     "avgPrice": 12.35,
+     "poolMatched": 68
+    },
+    {
+     "slot": "New-to-Modern card",
+     "label": "Retro frame rare or mythic rare",
+     "ev": 0.0187,
+     "avgPrice": 9.37,
+     "poolMatched": 36
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common",
+     "ev": 0.0816,
+     "avgPrice": 0.2,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare (incl. DFC planeswalkers)",
+     "ev": 0.095,
+     "avgPrice": 8.63,
+     "poolMatched": 24
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Borderless rare or mythic rare",
+     "ev": 0.0494,
+     "avgPrice": 12.35,
+     "poolMatched": 68
+    },
+    {
+     "slot": "Land card or common",
+     "label": "Common",
+     "ev": 0.0979,
+     "avgPrice": 0.2,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Land card or common",
+     "label": "Full-art Eldrazi basic land (non-foil)",
+     "ev": 0.0548,
+     "avgPrice": 0.55,
+     "poolMatched": 6
+    },
+    {
+     "slot": "Land card or common",
+     "label": "Full-art Eldrazi basic land (traditional foil)",
+     "ev": 0.0467,
+     "avgPrice": 0.7,
+     "poolMatched": 6
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 18.24,
+   "evPerBox": 218.89,
+   "coveragePct": 25,
+   "pricedOutcomes": 14,
+   "totalOutcomes": 56,
+   "outcomes": [
+    {
+     "slot": "Traditional foil commons",
+     "label": "Common (traditional foil)",
+     "ev": 1.4089,
+     "avgPrice": 0.35,
+     "poolMatched": 85
+    },
+    {
+     "slot": "Traditional foil full-art Eldrazi land",
+     "label": "Full-art Eldrazi basic land (traditional foil)",
+     "ev": 0.6967,
+     "avgPrice": 0.7,
+     "poolMatched": 6
+    },
+    {
+     "slot": "Non-foil retro frame common or uncommon, or full-art Snow-Covered Wastes",
+     "label": "Retro frame MH3 common (non-foil)",
+     "ev": 0.1838,
+     "avgPrice": 0.6,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Non-foil retro frame common or uncommon, or full-art Snow-Covered Wastes",
+     "label": "Retro frame MH3 uncommon (non-foil)",
+     "ev": 0.2352,
+     "avgPrice": 0.74,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Traditional foil retro frame common or uncommon, or full-art Snow-Covered Wastes",
+     "label": "Retro frame MH3 common (traditional foil)",
+     "ev": 0.2162,
+     "avgPrice": 0.7,
+     "poolMatched": 7
+    },
+    {
+     "slot": "Traditional foil retro frame common or uncommon, or full-art Snow-Covered Wastes",
+     "label": "Retro frame MH3 uncommon (traditional foil)",
+     "ev": 0.3184,
+     "avgPrice": 1.01,
+     "poolMatched": 16
+    },
+    {
+     "slot": "Commander (M3C) mythic rare or Booster Fun Commander rare",
+     "label": "Commander mythic rare (foil-etched)",
+     "ev": 0.4217,
+     "avgPrice": 12.78,
+     "poolMatched": 10
+    },
+    {
+     "slot": "Commander (M3C) mythic rare or Booster Fun Commander rare",
+     "label": "Extended-art Commander rare (non-foil or traditional foil)",
+     "ev": 6.6907,
+     "avgPrice": 8.48,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Non-foil borderless, extended-art, or retro frame rares or mythic rares",
+     "label": "Extended-art rare (non-foil)",
+     "ev": 3.8499,
+     "avgPrice": 8.48,
+     "poolMatched": 20
+    },
+    {
+     "slot": "Non-foil borderless, extended-art, or retro frame rares or mythic rares",
+     "label": "Extended-art mythic rare (non-foil)",
+     "ev": 0.1626,
+     "avgPrice": 14.78,
+     "poolMatched": 1
+    },
+    {
+     "slot": "Non-foil borderless, extended-art, or retro frame rares or mythic rares",
+     "label": "Retro frame MH3 rare (non-foil)",
+     "ev": 2.4324,
+     "avgPrice": 8.56,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Non-foil borderless, extended-art, or retro frame rares or mythic rares",
+     "label": "Retro frame MH3 mythic rare (non-foil)",
+     "ev": 0.6958,
+     "avgPrice": 12.21,
+     "poolMatched": 9
+    },
+    {
+     "slot": "Traditional foil extended-art, borderless, or retro frame rare or mythic rare (or special)",
+     "label": "Foil-etched rare",
+     "ev": 0.4305,
+     "avgPrice": 4.63,
+     "poolMatched": 12
+    },
+    {
+     "slot": "Traditional foil extended-art, borderless, or retro frame rare or mythic rare (or special)",
+     "label": "Foil-etched mythic rare",
+     "ev": 0.4984,
+     "avgPrice": 12.78,
+     "poolMatched": 10
+    }
+   ]
+  }
+ ]
+}

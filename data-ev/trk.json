@@ -1,0 +1,391 @@
+{
+ "setCode": "TRK",
+ "generatedAt": "2026-12-13",
+ "source": "Scryfall prices (TCGplayer market via Scryfall)",
+ "packs": [
+  {
+   "type": "Play Booster",
+   "evPerPack": 5.35,
+   "evPerBox": 160.4,
+   "coveragePct": 41,
+   "pricedOutcomes": 26,
+   "totalOutcomes": 64,
+   "outcomes": [
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Common (main set)",
+     "ev": 0.0294,
+     "avgPrice": 0.14,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Uncommon (main set)",
+     "ev": 0.1328,
+     "avgPrice": 0.25,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare (main set)",
+     "ev": 0.2606,
+     "avgPrice": 1.56,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare (main set)",
+     "ev": 0.2433,
+     "avgPrice": 9.36,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare classic Enterprise card",
+     "ev": 0.0156,
+     "avgPrice": 1.56,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare classic Enterprise card",
+     "ev": 0.0936,
+     "avgPrice": 9.36,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Rare borderless land card",
+     "ev": 0.0739,
+     "avgPrice": 7.39,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Wildcard of any rarity",
+     "label": "Mythic rare borderless land card",
+     "ev": 0.3746,
+     "avgPrice": 37.46,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare (main set)",
+     "ev": 1.2501,
+     "avgPrice": 1.56,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare (main set)",
+     "ev": 1.1604,
+     "avgPrice": 9.36,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare classic Enterprise card",
+     "ev": 0.0234,
+     "avgPrice": 1.56,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare classic Enterprise card",
+     "ev": 0.0936,
+     "avgPrice": 9.36,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Rare borderless land card",
+     "ev": 0.0739,
+     "avgPrice": 7.39,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Rare or mythic rare card",
+     "label": "Mythic rare borderless land card",
+     "ev": 0.3746,
+     "avgPrice": 37.46,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Common (main set, traditional foil)",
+     "ev": 0.0983,
+     "avgPrice": 0.19,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Uncommon (main set, traditional foil)",
+     "ev": 0.1226,
+     "avgPrice": 0.35,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare (main set, traditional foil)",
+     "ev": 0.1195,
+     "avgPrice": 1.9,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare (main set, traditional foil)",
+     "ev": 0.1147,
+     "avgPrice": 11.47,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare classic Enterprise card (traditional foil)",
+     "ev": 0.019,
+     "avgPrice": 1.9,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare classic Enterprise card (traditional foil)",
+     "ev": 0.1147,
+     "avgPrice": 11.47,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Rare borderless land card (traditional foil)",
+     "ev": 0.0826,
+     "avgPrice": 8.26,
+     "poolMatched": 17
+    },
+    {
+     "slot": "Traditional foil card of any rarity",
+     "label": "Mythic rare borderless land card (traditional foil)",
+     "ev": 0.4461,
+     "avgPrice": 44.61,
+     "poolMatched": 15
+    },
+    {
+     "slot": "Land card",
+     "label": "Holodeck basic land (non-foil)",
+     "ev": 0.0111,
+     "avgPrice": 0.17,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Holodeck basic land (traditional foil)",
+     "ev": 0.0035,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Away team basic land (non-foil)",
+     "ev": 0.0111,
+     "avgPrice": 0.17,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Land card",
+     "label": "Away team basic land (traditional foil)",
+     "ev": 0.0035,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    }
+   ]
+  },
+  {
+   "type": "Collector Booster",
+   "evPerPack": 14.67,
+   "evPerBox": 176.01,
+   "coveragePct": 46,
+   "pricedOutcomes": 26,
+   "totalOutcomes": 56,
+   "outcomes": [
+    {
+     "slot": "Traditional foil common cards",
+     "label": "Common (traditional foil)",
+     "ev": 0.8543,
+     "avgPrice": 0.19,
+     "poolMatched": 96
+    },
+    {
+     "slot": "Traditional foil uncommon cards",
+     "label": "Uncommon (traditional foil)",
+     "ev": 1.0598,
+     "avgPrice": 0.35,
+     "poolMatched": 110
+    },
+    {
+     "slot": "Traditional foil basic land",
+     "label": "Away team basic land (traditional foil)",
+     "ev": 0.0693,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil basic land",
+     "label": "Away team basic land (surge foil)",
+     "ev": 0.2384,
+     "avgPrice": 0.72,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil basic land",
+     "label": "Holodeck basic land (traditional foil)",
+     "ev": 0.0693,
+     "avgPrice": 0.21,
+     "poolMatched": 5
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card (main set)",
+     "label": "Rare (traditional foil)",
+     "ev": 1.6405,
+     "avgPrice": 1.9,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Traditional foil rare or mythic rare card (main set)",
+     "label": "Mythic rare (traditional foil)",
+     "ev": 1.549,
+     "avgPrice": 11.47,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Commander Booster Fun card",
+     "label": "Rare extended-art Commander card (non-foil)",
+     "ev": 2.1969,
+     "avgPrice": 2.36,
+     "poolMatched": 197
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Commander Booster Fun card",
+     "label": "Mythic rare extended-art reprint (non-foil)",
+     "ev": 0.3623,
+     "avgPrice": 17.25,
+     "poolMatched": 8
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Commander Booster Fun card",
+     "label": "Rare borderless new-to-Magic Commander card (non-foil)",
+     "ev": 0.0831,
+     "avgPrice": 2.97,
+     "poolMatched": 18
+    },
+    {
+     "slot": "Non-foil rare or mythic rare Commander Booster Fun card",
+     "label": "Mythic rare borderless new-to-Magic Commander card (non-foil)",
+     "ev": 0.1197,
+     "avgPrice": 11.97,
+     "poolMatched": 8
+    },
+    {
+     "slot": "Rare or mythic rare Booster Fun cards",
+     "label": "Rare TRC Scene Box card (non-foil)",
+     "ev": 0.1436,
+     "avgPrice": 1.56,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Rare or mythic rare Booster Fun cards",
+     "label": "Rare borderless land (non-foil)",
+     "ev": 0.1287,
+     "avgPrice": 1.84,
+     "poolMatched": 12
+    },
+    {
+     "slot": "Rare or mythic rare Booster Fun cards",
+     "label": "Mythic rare borderless land (non-foil)",
+     "ev": 0.3031,
+     "avgPrice": 15.15,
+     "poolMatched": 8
+    },
+    {
+     "slot": "Rare or mythic rare Booster Fun cards",
+     "label": "Rare classic Enterprise card (non-foil)",
+     "ev": 0.2653,
+     "avgPrice": 1.56,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Rare or mythic rare Booster Fun cards",
+     "label": "Mythic rare classic Enterprise card (non-foil)",
+     "ev": 0.3931,
+     "avgPrice": 9.36,
+     "poolMatched": 25
+    },
+    {
+     "slot": "Rare or mythic rare Booster Fun cards",
+     "label": "Rare extended-art TRK card (non-foil)",
+     "ev": 0.4971,
+     "avgPrice": 1.16,
+     "poolMatched": 28
+    },
+    {
+     "slot": "Rare or mythic rare Booster Fun cards",
+     "label": "Mythic rare extended-art TRK card (non-foil)",
+     "ev": 1.0697,
+     "avgPrice": 17.25,
+     "poolMatched": 8
+    },
+    {
+     "slot": "Foil rare or mythic rare Booster Fun card",
+     "label": "Rare classic Enterprise card (traditional foil)",
+     "ev": 0.1859,
+     "avgPrice": 1.9,
+     "poolMatched": 80
+    },
+    {
+     "slot": "Foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare classic Enterprise card (traditional foil)",
+     "ev": 0.2754,
+     "avgPrice": 11.47,
+     "poolMatched": 26
+    },
+    {
+     "slot": "Foil rare or mythic rare Booster Fun card",
+     "label": "Rare classic Enterprise card (surge foil)",
+     "ev": 0.7825,
+     "avgPrice": 26.08,
+     "poolMatched": 37
+    },
+    {
+     "slot": "Foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare classic Enterprise card (surge foil)",
+     "ev": 0.6748,
+     "avgPrice": 67.48,
+     "poolMatched": 14
+    },
+    {
+     "slot": "Foil rare or mythic rare Booster Fun card",
+     "label": "Rare extended-art TRK card (traditional foil)",
+     "ev": 0.4999,
+     "avgPrice": 2.01,
+     "poolMatched": 28
+    },
+    {
+     "slot": "Foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare extended-art TRK card (traditional foil)",
+     "ev": 0.8448,
+     "avgPrice": 23.47,
+     "poolMatched": 8
+    },
+    {
+     "slot": "Foil rare or mythic rare Booster Fun card",
+     "label": "Rare borderless new-to-Magic Commander card (traditional foil)",
+     "ev": 0.1513,
+     "avgPrice": 2.85,
+     "poolMatched": 18
+    },
+    {
+     "slot": "Foil rare or mythic rare Booster Fun card",
+     "label": "Mythic rare borderless new-to-Magic Commander card (traditional foil)",
+     "ev": 0.2098,
+     "avgPrice": 11.65,
+     "poolMatched": 8
+    }
+   ]
+  }
+ ]
+}
