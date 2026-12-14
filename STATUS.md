@@ -204,3 +204,5 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   partial EV as partial, with the price date. Prices as of Dec 13, 2026.
 - Built on the Mac (md5 0d0032aab7099dfc038703b28874b23a), 43 EV files + 45 set
   files verified inside the APK; copied to Mac ~/Documents/MTGPackOdds-0.4.0.apk.
+- Distributed Dec 14, 2026: GitHub release v0.4.0 + Drive file
+  1OofEmzN_IFDuI4sMGnnr48qfIdgcHGwh (APK chunk-retrieved from the Mac, md5 verified).
