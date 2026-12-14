@@ -40,3 +40,21 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
 ## Pipeline
 - articles/ holds fetched HTML + stripped text per article (curl works from the sandbox).
 - Extraction: read each article's Product Details booster sections, transcribe to JSON.
+
+## v0.1.0 — BUILT & PUBLISHED Dec 13, 2026 ~11:15 PM
+- Package com.mtgpackodds, versionCode 1 / versionName "0.1.0". Scanner code stripped;
+  fresh sources: Model.kt (org.json parsing of the data schema), OddsMath.kt, App.kt
+  (set list, set detail, outcome detail, Live Box Tracker), MainActivity.kt.
+- Features shipped: set browser + search; slot-by-slot published odds; per-card odds;
+  per-box expected count + P(at least one); outcome detail (packs for 50%/90% on a
+  specific card); Live Box Tracker (persisted to filesDir/tracker.json; collated-model
+  next-pack odds + independent-model comparison, assumption labeled in-app).
+- Data bundled: FRA, TRK, FDN (complete). 42 sets still to extract.
+- EV not in v0.1.0 — lands once per-set Scryfall pool mapping is built.
+- Build fix: Kotlin compile OOMed at the default 512MiB heap; gradle.properties now sets
+  org.gradle.jvmargs=-Xmx3g (Mac builds; noted in the file).
+- APK: 54,395,244 bytes, md5 7bfa30d7a33b745db72b914e7515591a.
+  GitHub (public): https://github.com/ComfortablySmug/mtg-pack-odds
+  Release v0.1.0: https://github.com/ComfortablySmug/mtg-pack-odds/releases/tag/v0.1.0
+  Drive: MTGPackOdds-0.1.0.apk in the MTG folder. Mac: ~/Documents/MTGPackOdds-0.1.0.apk.
+- NOT installed or device-tested yet.
