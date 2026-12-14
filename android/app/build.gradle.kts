@@ -24,8 +24,8 @@ android {
         applicationId = "com.mtgpackodds"
         minSdk = 29
         targetSdk = 35
-        versionCode = 12
-        versionName = "0.2.10"
+        versionCode = 13
+        versionName = "0.2.11"
 
         // His phone (S24 Ultra) is arm64 — one ABI keeps the APK small.
         ndk {

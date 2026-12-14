@@ -156,3 +156,9 @@ Requested by Shashank Dec 13, 2026. Android app (Kotlin/Compose, same stack/buil
   articles; modeled only what the Collecting articles themselves publish.
 - Built on the Mac, 33 set files verified inside the APK (md5 2ef1b53f5ddd40df5aba1d339da86045),
   copied to Mac ~/Documents/MTGPackOdds-0.2.10.apk.
+
+## v0.2.11 — data batch 12 (BUILT Dec 13, 2026 ~12:50 AM; distribution still on hold)
+- Extracted: Streets of New Capenna (SNC), Adventures in the Forgotten Realms (AFR),
+  Commander Legends (CMR, full Collector slot list) — 36 sets.
+- Built on the Mac, 36 set files verified inside the APK (md5 38752b94c24fcdf6158ec7d54c367515),
+  copied to Mac ~/Documents/MTGPackOdds-0.2.11.apk.
